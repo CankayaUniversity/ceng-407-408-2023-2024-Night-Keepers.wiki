@@ -21,10 +21,10 @@ RTS (Real Time Strategy) games is a type of video game genre that combines strat
 
 The core elements of any RTS (Real Time Strategy) game are:
 
-* Real-Time Gameplay: Unlike turn-based gameplay in real-time gameplay players have to make decisions quickly.
-* Base Building: Building a base to collect resources, produce units, defend a structure, research and upgrade is a core part of any RTS game.
-* Resource Management: Players need to collect and manage resources such as minerals, currency and/or even units. 
-* Unit Control: Units can be military troops and/or workers/civilians. Effective unit management is key to success in RTS games.
+* **Real-Time Gameplay:** Unlike turn-based gameplay in real-time gameplay players have to make decisions quickly.
+* **Base Building:** Building a base to collect resources, produce units, defend a structure, research and upgrade is a core part of any RTS game.
+* **Resource Management:** Players need to collect and manage resources such as minerals, currency and/or even units. 
+* **Unit Control:** Units can be military troops and/or workers/civilians. Effective unit management is key to success in RTS games.
 
 Popular examples of RTS games include classics like “Age of Empires”, “StarCraft”, “Warcraft”. Even though it is not the most popular video game genre right now RTS games continues to hold a passionate player base to this day. This shows that the core elements of RTS genre is deep and engaging for the players
 

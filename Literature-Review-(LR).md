@@ -1,6 +1,6 @@
 # Night Keepers Literature Review
 
-_**Department of Computer Engineering, Çankaya University**_
+_Department of Computer Engineering, Çankaya University_
 ***
 * _**Emir Özçelik**_
 * _**Burakhan Altay**_

@@ -85,21 +85,21 @@ Real-time strategy (RTS) games have a rich history of evolution and development:
 
 **Early Influences:**
 
-* Utopia (1981) is considered an early ancestor with both turn-based and real-time elements.
-* Herzog Zwei (1989) is often cited as the first true RTS game.
+* _Utopia_ (1981) is considered an early ancestor with both turn-based and real-time elements.
+* _Herzog Zwei_ (1989) is often cited as the first true RTS game.
 
 **Key Developments in the 1990s:**
 
-* Dune II (1992) introduced core elements like mouse-based unit control and resource gathering.
-* Games like Warcraft and Command & Conquer gained popularity.
-* Total Annihilation (1997) brought 3D units and focused on macromanagement.
-* StarCraft (1998) became a benchmark for the genre.
+* _Dune II_ (1992) introduced core elements like mouse-based unit control and resource gathering.
+* Games like _Warcraft_ and _Command & Conquer_ gained popularity.
+* _Total Annihilation_ (1997) brought 3D units and focused on macromanagement.
+* _StarCraft_ (1998) became a benchmark for the genre.
 
 **Transition to 3D:**
 
 * In the late 1990s and early 2000s, 3D RTS games like Homeworld emerged.
 * Some games experimented with multi-layered maps and diversified map design.
-* Age of Mythology and Warcraft III set the standard for 3D RTS.
+* _Age of Mythology_ and _Warcraft III_ set the standard for 3D RTS.
 
 **Specialization and Evolution:**
 

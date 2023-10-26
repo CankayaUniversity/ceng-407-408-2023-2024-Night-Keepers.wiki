@@ -59,6 +59,107 @@ Game engines typically include these components :
 ### Game Engine samples
 
 * Unity
-* Unreal Engine,
+* Unreal 
 * CryEngine
 * Godot
+
+## Unity 
+
+Unity, developed by Unity Technologies, is a cross-platform game engine widely employed for the creation of video games on diverse platforms, including PCs, consoles, mobile devices, and websites. It encompasses critical built-in functionalities such as physics, 3D rendering, and collision detection, sparing developers the need to develop these components from scratch. Unity serves as a comprehensive game development solution, enabling users to construct both 2D and 3D games and various interactive content. The engine facilitates script development using C# and incorporates a visual scripting system. Unity extends support to desktop and mobile platforms, offering the advantage of developing games once and deploying them across a spectrum of platforms, including Windows, macOS, Linux, iOS, and Android, among others. Unity is a feature-rich engine encompassing 3D rendering, physics, animation, lighting, particle systems, audio, input, and an array of other functionalities as part of its core package. In summation, Unity stands as one of the foremost and comprehensive cross-platform game engines extensively embraced by game developers, ranging from large-scale enterprises to smaller entities, thereby facilitating a unified development process across a multitude of platforms.
+
+## What Is Real-Time Strategy (RTS)
+
+Real-time strategy (RTS) games are a subgenre of strategy games. In RTS games, events and actions unfold continuously, allowing players to make constant decisions in a dynamically changing game world. The key elements of RTS games include resource management, base construction, technology research, and unit production.
+
+Players must carefully allocate their resources, strategically expand their bases, research new technologies to gain an edge, and produce units to build and maintain their armies. The genre is renowned for its emphasis on real-time decision-making, requiring players to adapt to changing circumstances and respond swiftly to their opponents' moves. RTS games offer a unique blend of strategic planning and rapid execution, making them a compelling and engaging gaming experience for enthusiasts of the genre.
+
+## Real-Time Strategy History
+
+Real-time strategy (RTS) games have a rich history of evolution and development:
+
+**Origins of RTS:**
+
+* The RTS genre emerged from a period of evolution and refinement.
+* Early games that influenced the genre were not initially designed as such.
+* The genre's roots are traced back to separate developments in the UK, Japan, and North America.
+
+**Early Influences:**
+
+* Utopia (1981) is considered an early ancestor with both turn-based and real-time elements.
+* Herzog Zwei (1989) is often cited as the first true RTS game.
+
+**Key Developments in the 1990s:**
+
+* Dune II (1992) introduced core elements like mouse-based unit control and resource gathering.
+* Games like Warcraft and Command & Conquer gained popularity.
+* Total Annihilation (1997) brought 3D units and focused on macromanagement.
+* StarCraft (1998) became a benchmark for the genre.
+
+**Transition to 3D:**
+
+* In the late 1990s and early 2000s, 3D RTS games like Homeworld emerged.
+* Some games experimented with multi-layered maps and diversified map design.
+* Age of Mythology and Warcraft III set the standard for 3D RTS.
+
+**Specialization and Evolution:**
+
+* RTS games continued to refine existing concepts with larger unit caps and more unit types.
+* Some games introduced strategic control-point systems.
+* Others incorporated elements from different genres.
+
+**MOBA Subgenre:**
+
+* MOBA games originated as a subgenre of RTS but evolved to focus more on individual hero control and less on base management and unit production.
+* The RTS genre has evolved over time to cater to changing gaming preferences and technology, resulting in a diverse range of games within the genre.
+
+## Real-Time Strategy Examples
+
+Most Famous RTS games:
+
+* StarCraft: StarCraft games are focused on fast-paced competitive battles and are the frontiers of e-sports. The series has faded away recently but it is one of the most popular RTS titles of all time.
+
+* Command & Conquer: Command & Conquer is a popular RTS game series with large scale battles and cinematic storytelling.
+
+* Age of Empires: One of the most famous RTS games of all time if not the most famous. It allows players to build and progress civilizations throughout various historical periods.
+
+* Company of Heroes: This series focuses on tactical combat during World War II. It is knows for its realistic and immersive depiction of war.
+
+* Warcraft: One of the most influential RTS games of all time. Known for its fantasy setting, epic battles, and compelling storytelling.
+
+* The Lord of the Rings: The Battle for Middle-earth: This series are set in J.R.R. Tolkien's Middle-earth. It allows players to command armies from the world of The Lord of the Rings, engaging in large scale battles and campaigns inspired by the famous fantasy series.
+
+* Homeworld: The series is known for its space-based gameplay. It immerses players in commanding fleets of spacecraft across a 3D universe.
+
+**The top 10 best-selling RTS games**
+
+![best_seller](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/86933017/0b8ae37c-b743-4a23-9fe3-cb49d7fa2a4c)
+
+RTS and other games that inspired us for this project:
+
+* Diplomacy is Not an Option: This is a relatively new title and is loved by the fans of RTS genre. The simplistic yet appealing art direction inspired our own art direction and the resource gathering systems in this game inspired us to create our own unique system for our game.
+
+* Age of Empires: Being able to freely manage your population inspired us to make a population managing system that takes inspiration from the likes of Age of Empires.
+
+* Kingdom Rush: Although not a RTS game Kingdom Rush is a super popular Tower Defence game and it inspired us to design the wave defence system for our game.
+
+## Common Properties in RTS Games:
+
+There are multiple common key properties found in almost every RTS game such as
+
+* Resource Gathering: Resource gathering is a fundamental aspect of RTS games. Players typically need to collect resources like minerals, energy, or currency from the game world to finance their operations, construct buildings, and produce units.
+
+* Base Building: Base building involves constructing various buildings within your in-game base. These structures serve different purposes, such as resource collection, unit production, research, and defence.
+
+* Unit Production: Players have the ability to produce units, such as soldiers, vehicles, or other types of troops as well as workers. These units can be used for offense, defence, exploration, and achieving objectives.
+
+* Technology Tree: Many RTS games feature a technology tree, which represents the progression of research and development. As players advance through the technology tree, they gain access to more advanced units, upgrades, and abilities.
+
+* Objective-Based Gameplay: In most RTS games, players have specific objectives to complete, such as defeating an enemy faction, achieving a particular goal, or securing key locations.
+
+* Tactical And Real-Time Combat: Players must control their units in battle, making quick and efficient decisions about positioning, movement, and target selection all in real-time.
+
+## Why Are We Making an RTS Game?
+
+RTS games are by nature deep and hardcore games that appeal to a very passionate fanbase. We are also in that fanbase and we would like to put our own spin on this genre and create a unique experience that will appeal to old and new fans of the genre. The depth and freedom of strategy in RTS games is unmatched and the genres premise of ruling and developing your own base of operations is one that does not get old by time. We have played many RTS games over the years and loved many of them.
+
+On top of that RTS games have a very loyal and solid player base which makes it a great game genre for us to develop for our term project because we can further expand this project in the future and make it a commercial product for RTS fans to enjoy.

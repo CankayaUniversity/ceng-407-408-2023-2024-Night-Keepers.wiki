@@ -38,30 +38,30 @@ Game engines typically include these components :
 
 * **Graphics Rendering:** Game engines handle rendering 2D and 3D graphics, including the creation of 3D models, textures, lighting, and special effects. They often support different graphics APIs such as DirectX, OpenGL, Vulkan to run games on various platforms.
 
-* Physics Simulation: Many game engines incorporate physics engines to simulate realistic physical interactions within the game world, such as gravity, collision detection, and object behavior.
+* **Physics Simulation:** Many game engines incorporate physics engines to simulate realistic physical interactions within the game world, such as gravity, collision detection, and object behavior.
 
-* Audio System: Game engines manage sound effects, music, and other audio elements within a game. This includes handling 3D audio positioning and spatial audio for an immersive experience.
+* **Audio System:** Game engines manage sound effects, music, and other audio elements within a game. This includes handling 3D audio positioning and spatial audio for an immersive experience.
 
-* Input Handling: Game engines provide mechanisms for handling user input, whether it's from a keyboard, mouse, gamepad, touchscreen, or other input devices.
+* **Input Handling:** Game engines provide mechanisms for handling user input, whether it's from a keyboard, mouse, gamepad, touchscreen, or other input devices.
 
-* Scripting and Programming Tools: Game engines offer scripting languages or programming interfaces that allow developers to write code to define game logic, character behavior, and game rules.
+* **Scripting and Programming Tools:** Game engines offer scripting languages or programming interfaces that allow developers to write code to define game logic, character behavior, and game rules.
 
-* Artificial Intelligence: Game engines may include AI tools to create non-player character (NPC) behavior, pathfinding, and decision-making systems.
+* **Artificial Intelligence:** Game engines may include AI tools to create non-player character (NPC) behavior, pathfinding, and decision-making systems.
 
-* Networking: Many modern game engines have networking capabilities to enable multiplayer functionality, either through built-in features or integration with external networking libraries.
+* **Networking:** Many modern game engines have networking capabilities to enable multiplayer functionality, either through built-in features or integration with external networking libraries.
 
-* Asset Management: Game engines help manage game assets like textures, models, sound files, and other resources.
+* **Asset Management:** Game engines help manage game assets like textures, models, sound files, and other resources.
 
-* Cross-Platform Support: Some game engines are designed to target multiple platforms, such as PC, consoles, mobile devices, and the web, making it easier for developers to create games for a wide audience.
+* **Cross-Platform Support:** Some game engines are designed to target multiple platforms, such as PC, consoles, mobile devices, and the web, making it easier for developers to create games for a wide audience.
 
-* Editor Tools: Game engines often come with integrated development environments (IDEs) or editors that streamline the game creation process, allowing developers to design levels, characters, and gameplay elements visually.
+* **Editor Tools:** Game engines often come with integrated development environments (IDEs) or editors that streamline the game creation process, allowing developers to design levels, characters, and gameplay elements visually.
 
 ### Game Engine samples
 
-* Unity
-* Unreal 
-* CryEngine
-* Godot
+* [Unity](https://unity.com)
+* [Unreal](https://www.unrealengine.com/en-US)
+* [CryEngine](https://www.cryengine.com)
+* [Godot](https://godotengine.org)
 
 ## Unity 
 
@@ -116,19 +116,19 @@ Real-time strategy (RTS) games have a rich history of evolution and development:
 
 Most Famous RTS games:
 
-* StarCraft: StarCraft games are focused on fast-paced competitive battles and are the frontiers of e-sports. The series has faded away recently but it is one of the most popular RTS titles of all time.
+* **StarCraft:** StarCraft games are focused on fast-paced competitive battles and are the frontiers of e-sports. The series has faded away recently but it is one of the most popular RTS titles of all time.
 
-* Command & Conquer: Command & Conquer is a popular RTS game series with large scale battles and cinematic storytelling.
+* **Command & Conquer:** Command & Conquer is a popular RTS game series with large scale battles and cinematic storytelling.
 
-* Age of Empires: One of the most famous RTS games of all time if not the most famous. It allows players to build and progress civilizations throughout various historical periods.
+* **Age of Empires:** One of the most famous RTS games of all time if not the most famous. It allows players to build and progress civilizations throughout various historical periods.
 
-* Company of Heroes: This series focuses on tactical combat during World War II. It is knows for its realistic and immersive depiction of war.
+* **Company of Heroes:** This series focuses on tactical combat during World War II. It is knows for its realistic and immersive depiction of war.
 
-* Warcraft: One of the most influential RTS games of all time. Known for its fantasy setting, epic battles, and compelling storytelling.
+* **Warcraft:** One of the most influential RTS games of all time. Known for its fantasy setting, epic battles, and compelling storytelling.
 
-* The Lord of the Rings: The Battle for Middle-earth: This series are set in J.R.R. Tolkien's Middle-earth. It allows players to command armies from the world of The Lord of the Rings, engaging in large scale battles and campaigns inspired by the famous fantasy series.
+* **The Lord of the Rings: The Battle for Middle-earth:** This series are set in J.R.R. Tolkien's Middle-earth. It allows players to command armies from the world of The Lord of the Rings, engaging in large scale battles and campaigns inspired by the famous fantasy series.
 
-* Homeworld: The series is known for its space-based gameplay. It immerses players in commanding fleets of spacecraft across a 3D universe.
+* **Homeworld:** The series is known for its space-based gameplay. It immerses players in commanding fleets of spacecraft across a 3D universe.
 
 **The top 10 best-selling RTS games**
 
@@ -136,27 +136,27 @@ Most Famous RTS games:
 
 RTS and other games that inspired us for this project:
 
-* Diplomacy is Not an Option: This is a relatively new title and is loved by the fans of RTS genre. The simplistic yet appealing art direction inspired our own art direction and the resource gathering systems in this game inspired us to create our own unique system for our game.
+* **Diplomacy is Not an Option:** This is a relatively new title and is loved by the fans of RTS genre. The simplistic yet appealing art direction inspired our own art direction and the resource gathering systems in this game inspired us to create our own unique system for our game.
 
-* Age of Empires: Being able to freely manage your population inspired us to make a population managing system that takes inspiration from the likes of Age of Empires.
+* **Age of Empires:** Being able to freely manage your population inspired us to make a population managing system that takes inspiration from the likes of Age of Empires.
 
-* Kingdom Rush: Although not a RTS game Kingdom Rush is a super popular Tower Defence game and it inspired us to design the wave defence system for our game.
+* **Kingdom Rush:** Although not a RTS game Kingdom Rush is a super popular Tower Defence game and it inspired us to design the wave defence system for our game.
 
 ## Common Properties in RTS Games:
 
 There are multiple common key properties found in almost every RTS game such as
 
-* Resource Gathering: Resource gathering is a fundamental aspect of RTS games. Players typically need to collect resources like minerals, energy, or currency from the game world to finance their operations, construct buildings, and produce units.
+* **Resource Gathering:** Resource gathering is a fundamental aspect of RTS games. Players typically need to collect resources like minerals, energy, or currency from the game world to finance their operations, construct buildings, and produce units.
 
-* Base Building: Base building involves constructing various buildings within your in-game base. These structures serve different purposes, such as resource collection, unit production, research, and defence.
+* **Base Building:** Base building involves constructing various buildings within your in-game base. These structures serve different purposes, such as resource collection, unit production, research, and defence.
 
-* Unit Production: Players have the ability to produce units, such as soldiers, vehicles, or other types of troops as well as workers. These units can be used for offense, defence, exploration, and achieving objectives.
+* **Unit Production:** Players have the ability to produce units, such as soldiers, vehicles, or other types of troops as well as workers. These units can be used for offense, defence, exploration, and achieving objectives.
 
-* Technology Tree: Many RTS games feature a technology tree, which represents the progression of research and development. As players advance through the technology tree, they gain access to more advanced units, upgrades, and abilities.
+* **Technology Tree:** Many RTS games feature a technology tree, which represents the progression of research and development. As players advance through the technology tree, they gain access to more advanced units, upgrades, and abilities.
 
-* Objective-Based Gameplay: In most RTS games, players have specific objectives to complete, such as defeating an enemy faction, achieving a particular goal, or securing key locations.
+* **Objective-Based Gameplay:** In most RTS games, players have specific objectives to complete, such as defeating an enemy faction, achieving a particular goal, or securing key locations.
 
-* Tactical And Real-Time Combat: Players must control their units in battle, making quick and efficient decisions about positioning, movement, and target selection all in real-time.
+* **Tactical And Real-Time Combat:** Players must control their units in battle, making quick and efficient decisions about positioning, movement, and target selection all in real-time.
 
 ## Why Are We Making an RTS Game?
 

@@ -3,7 +3,7 @@
 _Department of Computer Engineering, Çankaya University_
 ***
 * _**Emir Özçelik**_
-* _**Burakhan Altay**_
+* **Burakhan Altay**
 * _**Muhammed Atmaca**_
 * _**Buğra Mutluer**_
 * _**Berkay Demir**_

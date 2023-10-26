@@ -36,11 +36,11 @@ A game engine is a software framework or platform designed to facilitate the cre
 
 Game engines typically include these components :
 
-* Graphics Rendering: Game engines handle rendering 2D and 3D graphics, including the creation of 3D models, textures, lighting, and special effects. They often support different graphics APIs such as DirectX, OpenGL, Vulkan to run games on various platforms.
+* **Graphics Rendering:** Game engines handle rendering 2D and 3D graphics, including the creation of 3D models, textures, lighting, and special effects. They often support different graphics APIs such as DirectX, OpenGL, Vulkan to run games on various platforms.
 
 * Physics Simulation: Many game engines incorporate physics engines to simulate realistic physical interactions within the game world, such as gravity, collision detection, and object behavior.
 
-*Audio System: Game engines manage sound effects, music, and other audio elements within a game. This includes handling 3D audio positioning and spatial audio for an immersive experience.
+* Audio System: Game engines manage sound effects, music, and other audio elements within a game. This includes handling 3D audio positioning and spatial audio for an immersive experience.
 
 * Input Handling: Game engines provide mechanisms for handling user input, whether it's from a keyboard, mouse, gamepad, touchscreen, or other input devices.
 

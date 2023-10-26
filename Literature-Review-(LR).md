@@ -5,6 +5,6 @@
 * _**Emir Özçelik**_
 * _**Burakhan Altay**_
 * _**Muhammed Atmaca**_
-*_**Buğra Mutluer **_
-*_**Berkay Demir**_
+* _**Buğra Mutluer **_
+* _**Berkay Demir**_
 ***

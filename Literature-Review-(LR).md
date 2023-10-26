@@ -163,3 +163,21 @@ There are multiple common key properties found in almost every RTS game such as
 RTS games are by nature deep and hardcore games that appeal to a very passionate fanbase. We are also in that fanbase and we would like to put our own spin on this genre and create a unique experience that will appeal to old and new fans of the genre. The depth and freedom of strategy in RTS games is unmatched and the genres premise of ruling and developing your own base of operations is one that does not get old by time. We have played many RTS games over the years and loved many of them.
 
 On top of that RTS games have a very loyal and solid player base which makes it a great game genre for us to develop for our term project because we can further expand this project in the future and make it a commercial product for RTS fans to enjoy.
+
+## AI in Gaming
+
+Artificial Intelligence (AI) in games refers to responsive and adaptive video game experiences. In the game development process, AI helps to make games richer, more dynamic and enjoyable. These AI-powered interactive experiences are often created through non-player characters, or NPCs (Non-Player Characters), who act intelligently or creatively as if they were being controlled by a human game player. Artificial Intelligence is the engine that determines an NPC's behavior in the game world [1]. AI offers game developers the ability to make games more engaging, more challenging and more fun.
+
+Artificial Intelligence (AI) plays many important roles in the game world. By using AI in games, we can create smarter and more interactive games. Here are some ways to do this:
+
+* **Enemies and Characters:** In games, enemies and game characters can be controlled by AI. This allows enemies to be more intelligent and strategic.
+
+* **Game Balancing:** AI can adjust the difficulty level of the game so that players play without getting bored and are challenged at the same time.
+
+* **Game Balancing:** AI can adjust the difficulty level of the game so that players play without getting bored and are challenged at the same time.
+
+* **Advice:** AI can be used to offer in-game tips or help to players.
+
+* **Sound and Vision:** Sound and visual effects in games, features such as characters' mouth movements, can be synchronized by AI.
+
+These help make our games more vibrant, more complex and more immersive. Game developers continue to use AI technologies as part of their games to provide better experiences for players.

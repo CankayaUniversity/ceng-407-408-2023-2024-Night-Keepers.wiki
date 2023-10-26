@@ -10,8 +10,8 @@ You can read all the documentation and follow the preparation process of our pro
 
 ## Team Members
 
-* [Emir ÖZÇELİK](https://github.com/Emir0zcelik) 201911050
-* [Burakhan ALTAY](https://github.com/altayburakhan) 201911006
-* [Muhammed ATMACA](https://github.com/C-atmaca) 202011401
-* [Buğra MUTLUER](https://github.com/BAYKO5) 201911040
-* [Berkay DEMİR](https://github.com/bberkayydemir) 201911022
+* [Emir ÖZÇELİK](https://github.com/Emir0zcelik)     - 201911050
+* [Burakhan ALTAY](https://github.com/altayburakhan) - 201911006
+* [Muhammed ATMACA](https://github.com/C-atmaca)     - 202011401
+* [Buğra MUTLUER](https://github.com/BAYKO5)         - 201911040
+* [Berkay DEMİR](https://github.com/bberkayydemir)   - 201911022

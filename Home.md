@@ -4,7 +4,7 @@ You can read all the documentation and follow the preparation process of our pro
 
 ## This Wiki Page Includes:
 
-* [CENG 407 Project Work Plan](https://docs.google.com/spreadsheets/d/1iUiLKALfGEBsVgxBHbsRatEANZ_k1ocguecw1Ud4qOI/edit?usp=sharing)
+* [CENG 407 Project Work Plan]()
 
 * [CENG 407 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/CENG-407-Project-Report)
 

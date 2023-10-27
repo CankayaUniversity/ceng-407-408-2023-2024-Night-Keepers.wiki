@@ -188,23 +188,45 @@ These help make our games more vibrant, more complex and more immersive. Game de
 
 ### AI in RTS Games
 
+In real-time strategy (RTS) games, AI strategies are approached using a variety of techniques, including hard-coded methods, planning, machine learning, case-based reasoning, scouting, tactics, reactive control, pathfinding, and holistic approaches. We will explain each of them shortly in this section.
+
 #### Hard-Coded Approaches
+
+Most commonly employed in commercial RTS games, hard-coded strategies use finite state machines (FSMs) to predefine AI behaviour. However, these approaches struggle to adapt to dynamic situations and are easy to exploit.
 
 #### Planning
 
+Planning techniques, such as real-time case-based planning and Hierarchical Task-Network (HTN) planning, offer more adaptability in AI strategies. But, they are limited by real-time constraints and often overlook timing and scheduling problems.
+
 #### Machine Learning
+
+AI in RTS games leverages machine learning methods, including data mining, Hidden Markov Models (HMM), Bayesian models, and evolutionary approaches. These techniques learn from historical game replays to predict strategies and openings. Real-time constraints and large state spaces can pose challenges. This approach is not very commonly used.
 
 #### Case-Based Reasoning
 
+Part of machine learning, case-based reasoning relies on past cases to make strategic decisions. It is used for dynamic plan retrieval, opponent modelling, goal selection, and army composition based on opponent actions.
+
 #### Scouting
+
+Scouting is crucial in RTS games due to partial observability caused by the "fog of war." While most RTS games assume perfect information for AI, some research has addressed the challenges of operating under partial information.
 
 #### Tactics
 
+Tactical reasoning includes spatial analysis and decision-making. Spatial reasoning involves terrain analysis and walling techniques for unit movement control. Decision-making can be based on machine learning or game tree search algorithms, depending on the level of abstraction.
+
 #### Reactive Control
+
+Reactive control methods encompass potential fields, influence maps, reinforcement learning, and game tree search to control units, avoid obstacles, and make real-time tactical decisions.
 
 #### Pathfinding
 
+Pathfinding is essential for unit movement in RTS games. Commonly used algorithms like A* and map simplification help units find optimal routes in dynamic game environments.
+
 #### Holistic Approaches
+
+Holistic approaches aim to address the entire RTS AI challenge using a unified method. However, due to the complexity of RTS games, decompositional approaches are more practical. Some efforts have been made to integrate reasoning at multiple levels of abstraction.
+
+AI techniques in RTS games consists of a wide range of methods, each with its own strengths and weaknesses. Developers continue to explore and develop approaches to enhance AI performance and adaptability in these intricate and fast-paced game scenarios to increase the challenge and enjoyment of the games.
 
 ## Game Mechanics of Night Keepers
 

@@ -1,11 +1,10 @@
 # 🏰 Welcome to the Night-Keepers wiki! 🏰
-
-
-You can read all the documentation and follow the preparation process of our project here.
-
+>
+> You can read all the documentation and follow the preparation process of our project here.
+>
 ## This Wiki Page Includes:
 >
-> * [CENG 407 Project Work Plan](https://docs.google.com/spreadsheets/d/1iUiLKALfGEBsVgxBHbsRatEANZ_k1ocguecw1Ud4qOI/edit#gid=0) <
+> * [CENG 407 Project Work Plan](https://docs.google.com/spreadsheets/d/1iUiLKALfGEBsVgxBHbsRatEANZ_k1ocguecw1Ud4qOI/edit#gid=0) 
 > 
 > * [CENG 407 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/CENG-407-Project-Report)
 >
@@ -14,19 +13,19 @@ You can read all the documentation and follow the preparation process of our pro
 > * [Literature Review (LR)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR))
 >
 > * [Software Requirement Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Software-Requirement-Specification-(SRS))
-
-* [Project Web Page](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Project-Web-Page)
-
-* [Software Design Description (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Software-Design-Description-(SDD))
+>
+> * [Project Web Page](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Project-Web-Page)
+>
+> * [Software Design Description (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Software-Design-Description-(SDD))
 
 ## Team Members
-
-* [Emir ÖZÇELİK](https://github.com/Emir0zcelik) - 201911050
-* [Burakhan ALTAY](https://github.com/altayburakhan) - 201911006
-* [Muhammed ATMACA](https://github.com/C-atmaca) - 202011401
-* [Buğra MUTLUER](https://github.com/BAYKO5) - 201911040
-* [Berkay DEMİR](https://github.com/bberkayydemir) - 201911022
-
+>
+> * [Emir ÖZÇELİK](https://github.com/Emir0zcelik) - 201911050
+> * [Burakhan ALTAY](https://github.com/altayburakhan) - 201911006
+> * [Muhammed ATMACA](https://github.com/C-atmaca) - 202011401
+> * [Buğra MUTLUER](https://github.com/BAYKO5) - 201911040
+> * [Berkay DEMİR](https://github.com/bberkayydemir) - 201911022
+>
 ## Advisor
-
-* Abdül Kadir GÖRÜR
+>
+> * Abdül Kadir GÖRÜR

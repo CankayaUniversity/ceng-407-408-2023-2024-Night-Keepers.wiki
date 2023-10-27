@@ -186,7 +186,7 @@ Artificial Intelligence (AI) plays many important roles in the game world. By us
 
 These help make our games more vibrant, more complex and more immersive. Game developers continue to use AI technologies as part of their games to provide better experiences for players.
 
-## AI In Night Keepers
+## AI in RTS Games
 
 ## Game Mechanics of Night Keepers
 

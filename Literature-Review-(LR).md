@@ -73,7 +73,7 @@ Unity, developed by Unity Technologies, is a cross-platform game engine widely e
 
 Real-time strategy (RTS) games are a subgenre of strategy games. In RTS games, events and actions unfold continuously, allowing players to make constant decisions in a dynamically changing game world. The key elements of RTS games include resource management, base construction, technology research, and unit production.
 
-Players must carefully allocate their resources, strategically expand their bases, research new technologies to gain an edge, and produce units to build and maintain their armies. The genre is renowned for its emphasis on real-time decision-making, requiring players to adapt to changing circumstances and respond swiftly to their opponents' moves. RTS games offer a unique blend of strategic planning and rapid execution, making them a compelling and engaging gaming experience for enthusiasts of the genre.
+Players must carefully allocate their resources, strategically expand their bases, research new technologies to gain an edge, and produce units to build and maintain their armies. The genre is renowned for its emphasis on real-time decision-making, requiring players to adapt to changing circumstances and respond swiftly to their opponents' moves. RTS games offer a unique blend of strategic planning and rapid execution, making them a compelling and engaging gaming experience for enthusiasts of the genre [n].
 
 ## Real-Time Strategy History
 
@@ -112,13 +112,13 @@ Real-time strategy (RTS) games have a rich history of evolution and development:
 **MOBA Subgenre:**
 
 * MOBA games originated as a subgenre of RTS but evolved to focus more on individual hero control and less on base management and unit production.
-* The RTS genre has evolved over time to cater to changing gaming preferences and technology, resulting in a diverse range of games within the genre.
+* The RTS genre has evolved over time to cater to changing gaming preferences and technology, resulting in a diverse range of games within the genre [n+1].
 
 ## Real-Time Strategy Examples
 
 ### The top 10 best-selling RTS games
 
-![best_seller](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/86933017/0b8ae37c-b743-4a23-9fe3-cb49d7fa2a4c)
+![best_seller](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/86933017/0b8ae37c-b743-4a23-9fe3-cb49d7fa2a4c)[n+2]
 
 Most Famous RTS games:
 
@@ -255,3 +255,7 @@ AI techniques in RTS games consists of a wide range of methods, each with its ow
 ## Conclusion
 
 ## References
+
+[n] https://en.wikipedia.org/wiki/Real-time_strategy
+[n+1] https://en.wikipedia.org/wiki/Strategy_video_game
+[n+2] https://en.wikipedia.org/wiki/List_of_best-selling_PC_games

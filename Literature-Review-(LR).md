@@ -186,7 +186,15 @@ Artificial Intelligence (AI) plays many important roles in the game world. By us
 
 These help make our games more vibrant, more complex and more immersive. Game developers continue to use AI technologies as part of their games to provide better experiences for players.
 
-## AI in RTS Games
+### AI in RTS Games
+
+Artificial Intelligence (AI) plays a crucial role in real-time strategy (RTS) games. To provide a competitive experience against players, AI needs to address key aspects such as unit control, states, and pathfinding.
+
+#### Unit Control
+
+#### States
+
+#### Pathfinding
 
 ## Game Mechanics of Night Keepers
 
@@ -209,8 +217,6 @@ These help make our games more vibrant, more complex and more immersive. Game de
 ## Physics
 
 ## GUI
-
-## Similarities with other RTS games
 
 ## Differences from other RTS games
 

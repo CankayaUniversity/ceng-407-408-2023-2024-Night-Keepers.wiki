@@ -236,6 +236,14 @@ The game loop of Night Keepers involves collecting resources during the day and 
 
 ### Battle Mechanics
 
+Battles take place at in game night time in Night Keepers. When night comes players will be alerted of which directions the enemy armies will attack. They have to place their troops that they trained during the day in any positions on the map they desire. 
+
+They can put archers on the walls and/or towers, put their war machines on the walls and/or inside the walls, they can choose to put their foot soldiers directly in front the enemies or behind the doors etc. They will have complete freedom to execute any strategy they want within the limitations of the game.
+
+After they place their troops on the battlefield the enemies will start attacking from the previously designated directions. After battle starts players will not have any control over the troops. Every type of unit will have its own unique set of characteristics and priorities. Units will act according to those characteristics and the battle will play out like a simulation with players being able to fully observe the battlefield.
+
+When all the enemies or the player is defeated the battle stage will be over and the game will continue accordingly.
+
 ### Building Construction
 
 #### Constructions

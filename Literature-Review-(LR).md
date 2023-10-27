@@ -135,7 +135,7 @@ Most Famous RTS games:
 * **The Lord of the Rings: The Battle for Middle-earth:** This series are set in J.R.R. Tolkien's Middle-earth. It allows players to command armies from the world of The Lord of the Rings, engaging in large scale battles and campaigns inspired by the famous fantasy series.
 
 * **Homeworld:** The series is known for its space-based gameplay. It immerses players in commanding fleets of spacecraft across a 3D universe.
-
+[[m+4]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references)
 ![famousRTSGames](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/86933017/3478d22c-33b9-419f-94cf-76dab1ecfb50)
 
 RTS and other games that inspired us for this project:
@@ -267,6 +267,8 @@ AI techniques in RTS games consists of a wide range of methods, each with its ow
 [m] https://waywardstrategy.com/2015/09/25/what-is-an-rts-game/
 
 [m+1] https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=4634237
+
+[m+4] https://ftw.usatoday.com/lists/best-rts-games
 
 [m+2] https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=03958c182d1203356726fc60c6804be27ea7ed3d
 

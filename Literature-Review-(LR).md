@@ -17,7 +17,7 @@ In recent years, the Game Industry has grown dramatically, estimated market size
 
 Game genres are a tool used to describe the characteristics and functions of games and the expectations of players. Game genres can be defined according to different theories and approaches. In the popular sense, game genres are usually categorized according to gameplay mechanics. In this classification, there are many game genres such as FPS (First Person Shooter), RTS (Real Time Strategy), Simulation, RPG (Role Playing Game), Platform and Open World. We emphasize that the concept of game genres is an important tool for game design, development, research and understanding the concept of games.
 
-RTS (Real Time Strategy) games is a type of video game genre that combines strategic thinking, resource management, and real-time action gameplay. Players take the role of a ruler/commander and can build a variety of structures and collect resources. They can create and control their own units and engage in real time strategic combat. Game play consists of fast and multiple actions requiring resource collection and control, base building, technology development, and military unit control[[m][m+1]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
+RTS (Real Time Strategy) games is a type of video game genre that combines strategic thinking, resource management, and real-time action gameplay. Players take the role of a ruler/commander and can build a variety of structures and collect resources. They can create and control their own units and engage in real time strategic combat. Game play consists of fast and multiple actions requiring resource collection and control, base building, technology development, and military unit control [[m][m+1]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
 
 The core elements of any RTS (Real Time Strategy) game are:
 
@@ -75,7 +75,7 @@ Real-time strategy (RTS) games are a subgenre of strategy games. In RTS games, e
 
 Players must carefully allocate their resources, strategically expand their bases, research new technologies to gain an edge, and produce units to build and maintain their armies. The genre is renowned for its emphasis on real-time decision-making, requiring players to adapt to changing circumstances and respond swiftly to their opponents' moves. RTS games offer a unique blend of strategic planning and rapid execution, making them a compelling and engaging gaming experience for enthusiasts of the genre [[n]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
 
-## Real-Time Strategy History
+### Real-Time Strategy History
 
 Real-time strategy (RTS) games have a rich history of evolution and development:
 
@@ -114,9 +114,9 @@ Real-time strategy (RTS) games have a rich history of evolution and development:
 * MOBA games originated as a subgenre of RTS but evolved to focus more on individual hero control and less on base management and unit production.
 * The RTS genre has evolved over time to cater to changing gaming preferences and technology, resulting in a diverse range of games within the genre [[n+1]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
 
-## Real-Time Strategy Examples
+### Real-Time Strategy Examples
 
-### The top 10 best-selling RTS games
+#### The top 10 best-selling RTS games
 
 ![best_seller](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/86933017/0b8ae37c-b743-4a23-9fe3-cb49d7fa2a4c)[[n+2]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references)
 
@@ -146,7 +146,7 @@ RTS and other games that inspired us for this project:
 
 * **Kingdom Rush:** Although not a RTS game Kingdom Rush is a super popular Tower Defence game and it inspired us to design the wave defence system for our game.
 
-## Common Properties in RTS Games:
+### Common Properties in RTS Games:
 
 ![commonRTS](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/86933017/57ec706d-ba3e-4b63-a8d3-ae4a7e59a891)
 
@@ -164,7 +164,7 @@ There are multiple common key properties found in almost every RTS game such as
 
 * **Tactical And Real-Time Combat:** Players must control their units in battle, making quick and efficient decisions about positioning, movement, and target selection all in real-time.
 
-## Why Are We Making an RTS Game?
+### Why Are We Making an RTS Game?
 
 RTS games are by nature deep and hardcore games that appeal to a very passionate fanbase. We are also in that fanbase and we would like to put our own spin on this genre and create a unique experience that will appeal to old and new fans of the genre. The depth and freedom of strategy in RTS games is unmatched and the genres premise of ruling and developing your own base of operations is one that does not get old by time. We have played many RTS games over the years and loved many of them.
 
@@ -188,7 +188,7 @@ These help make our games more vibrant, more complex and more immersive. Game de
 
 ### AI in RTS Games
 
-Artificial Intelligence (AI) techniques have been successfully applied to several computer games. However, in the majority of computer games, traditional AI methods struggle to perform at a human-like level due to the unique characteristics of these games. This makes traditional search-based techniques impractical. As a result, game developers are required to invest substantial efforts in manually coding specific strategies to ensure that the AI can play the game reasonably well each time a new game is developed[[m+2]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
+Artificial Intelligence (AI) techniques have been successfully applied to several computer games. However, in the majority of computer games, traditional AI methods struggle to perform at a human-like level due to the unique characteristics of these games. This makes traditional search-based techniques impractical. As a result, game developers are required to invest substantial efforts in manually coding specific strategies to ensure that the AI can play the game reasonably well each time a new game is developed [[m+2]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
 
 In real-time strategy (RTS) games, AI strategies are approached using a variety of techniques, including hard-coded methods, planning, machine learning, case-based reasoning, scouting, tactics, reactive control, pathfinding, and holistic approaches. We will explain each of them shortly in this section.
 

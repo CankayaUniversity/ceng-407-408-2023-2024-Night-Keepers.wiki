@@ -188,13 +188,23 @@ These help make our games more vibrant, more complex and more immersive. Game de
 
 ### AI in RTS Games
 
-Artificial Intelligence (AI) plays a crucial role in real-time strategy (RTS) games. To provide a competitive experience against players, AI needs to address key aspects such as unit control, states, and pathfinding.
+#### Hard-Coded Approaches
 
-#### Unit Control
+#### Planning
 
-#### States
+#### Machine Learning
+
+#### Case-Based Reasoning
+
+#### Scouting
+
+#### Tactics
+
+#### Reactive Control
 
 #### Pathfinding
+
+#### Holistic Approaches
 
 ## Game Mechanics of Night Keepers
 

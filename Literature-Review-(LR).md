@@ -17,7 +17,7 @@ In recent years, the Game Industry has grown dramatically, estimated market size
 
 Game genres are a tool used to describe the characteristics and functions of games and the expectations of players. Game genres can be defined according to different theories and approaches. In the popular sense, game genres are usually categorized according to gameplay mechanics. In this classification, there are many game genres such as FPS (First Person Shooter), RTS (Real Time Strategy), Simulation, RPG (Role Playing Game), Platform and Open World. We emphasize that the concept of game genres is an important tool for game design, development, research and understanding the concept of games.
 
-RTS (Real Time Strategy) games is a type of video game genre that combines strategic thinking, resource management, and real-time action gameplay. Players take the role of a ruler/commander and can build a variety of structures and collect resources. They can create and control their own units and engage in real time strategic combat. Game play consists of fast and multiple actions requiring resource collection and control, base building, technology development, and military unit control.[[m][m+1]]((https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references))
+RTS (Real Time Strategy) games is a type of video game genre that combines strategic thinking, resource management, and real-time action gameplay. Players take the role of a ruler/commander and can build a variety of structures and collect resources. They can create and control their own units and engage in real time strategic combat. Game play consists of fast and multiple actions requiring resource collection and control, base building, technology development, and military unit control[[m][m+1]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
 
 The core elements of any RTS (Real Time Strategy) game are:
 
@@ -188,7 +188,7 @@ These help make our games more vibrant, more complex and more immersive. Game de
 
 ### AI in RTS Games
 
-Artificial Intelligence (AI) techniques have been successfully applied to several computer games. However, in the majority of computer games, traditional AI methods struggle to perform at a human-like level due to the unique characteristics of these games. This makes traditional search-based techniques impractical. As a result, game developers are required to invest substantial efforts in manually coding specific strategies to ensure that the AI can play the game reasonably well each time a new game is developed.[[m+2]]((https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references))
+Artificial Intelligence (AI) techniques have been successfully applied to several computer games. However, in the majority of computer games, traditional AI methods struggle to perform at a human-like level due to the unique characteristics of these games. This makes traditional search-based techniques impractical. As a result, game developers are required to invest substantial efforts in manually coding specific strategies to ensure that the AI can play the game reasonably well each time a new game is developed[[m+2]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
 
 In real-time strategy (RTS) games, AI strategies are approached using a variety of techniques, including hard-coded methods, planning, machine learning, case-based reasoning, scouting, tactics, reactive control, pathfinding, and holistic approaches. We will explain each of them shortly in this section.
 
@@ -228,7 +228,7 @@ Pathfinding is essential for unit movement in RTS games. Commonly used algorithm
 
 Holistic approaches aim to address the entire RTS AI challenge using a unified method. However, due to the complexity of RTS games, decompositional approaches are more practical. Some efforts have been made to integrate reasoning at multiple levels of abstraction.
 
-AI techniques in RTS games consists of a wide range of methods, each with its own strengths and weaknesses. Developers continue to explore and develop approaches to enhance AI performance and adaptability in these intricate and fast-paced game scenarios to increase the challenge and enjoyment of the games.[[m+3]]((https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references))
+AI techniques in RTS games consists of a wide range of methods, each with its own strengths and weaknesses. Developers continue to explore and develop approaches to enhance AI performance and adaptability in these intricate and fast-paced game scenarios to increase the challenge and enjoyment of the games [[m+3]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
 
 ## Game Mechanics of Night Keepers
 

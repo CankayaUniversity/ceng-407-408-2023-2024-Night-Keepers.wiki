@@ -232,6 +232,8 @@ AI techniques in RTS games consists of a wide range of methods, each with its ow
 
 ## Game Mechanics of Night Keepers
 
+The game loop of "Night Keepers" consists of collecting resources during the day and managing these resources to create various soldiers/buildings. At night, it involves deploying the produced soldiers to engage in battles against invading enemies. The core mechanics of the game are Battle Mechanics, Building Construction, Unit Production, Strategic Positioning, and Resource Management.
+
 ### Battle Mechanics
 
 ### Building Construction

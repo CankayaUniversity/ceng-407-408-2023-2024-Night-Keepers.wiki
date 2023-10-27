@@ -32,6 +32,8 @@ Night Keepers is a real-time strategy game where we manage resources and build a
 
 ## What is a Game Engine 
 
+![gameEngines](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/86933017/e3e29890-54b5-4ca1-92d8-00b0d687d21c)
+
 A game engine is a software framework or platform designed to facilitate the creation and development of video games. It provides a set of tools, libraries, and systems that game developers can use to build, design, and manage various aspects of a video game, such as graphics, physics, sound, input, and more. Game engines are a crucial part of the game development process as they allow developers to focus on creating game content and gameplay mechanics without having to reinvent the wheel for every new game.
 
 Game engines typically include these components :
@@ -114,6 +116,10 @@ Real-time strategy (RTS) games have a rich history of evolution and development:
 
 ## Real-Time Strategy Examples
 
+### The top 10 best-selling RTS games
+
+![best_seller](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/86933017/0b8ae37c-b743-4a23-9fe3-cb49d7fa2a4c)
+
 Most Famous RTS games:
 
 * **StarCraft:** StarCraft games are focused on fast-paced competitive battles and are the frontiers of e-sports. The series has faded away recently but it is one of the most popular RTS titles of all time.
@@ -130,9 +136,7 @@ Most Famous RTS games:
 
 * **Homeworld:** The series is known for its space-based gameplay. It immerses players in commanding fleets of spacecraft across a 3D universe.
 
-**The top 10 best-selling RTS games**
-
-![best_seller](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/86933017/0b8ae37c-b743-4a23-9fe3-cb49d7fa2a4c)
+![famousRTSGames](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/86933017/3478d22c-33b9-419f-94cf-76dab1ecfb50)
 
 RTS and other games that inspired us for this project:
 
@@ -143,6 +147,8 @@ RTS and other games that inspired us for this project:
 * **Kingdom Rush:** Although not a RTS game Kingdom Rush is a super popular Tower Defence game and it inspired us to design the wave defence system for our game.
 
 ## Common Properties in RTS Games:
+
+![commonRTS](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/86933017/57ec706d-ba3e-4b63-a8d3-ae4a7e59a891)
 
 There are multiple common key properties found in almost every RTS game such as
 
@@ -181,3 +187,35 @@ Artificial Intelligence (AI) plays many important roles in the game world. By us
 * **Sound and Vision:** Sound and visual effects in games, features such as characters' mouth movements, can be synchronized by AI.
 
 These help make our games more vibrant, more complex and more immersive. Game developers continue to use AI technologies as part of their games to provide better experiences for players.
+
+## AI In Night Keepers
+
+## Game Mechanics of Night Keepers
+
+### Combat Mechanics
+
+### Building Construction
+
+#### Constructions
+
+### Unit Production
+
+#### Units
+
+### Strategic Positioning
+
+### Resource Management
+
+#### Resources
+
+## Physics
+
+## GUI
+
+## Similarities with other RTS games
+
+## Differences from other RTS games
+
+## Conclusion
+
+## References

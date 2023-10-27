@@ -180,8 +180,6 @@ Artificial Intelligence (AI) plays many important roles in the game world. By us
 
 * **Game Balancing:** AI can adjust the difficulty level of the game so that players play without getting bored and are challenged at the same time.
 
-* **Game Balancing:** AI can adjust the difficulty level of the game so that players play without getting bored and are challenged at the same time.
-
 * **Advice:** AI can be used to offer in-game tips or help to players.
 
 * **Sound and Vision:** Sound and visual effects in games, features such as characters' mouth movements, can be synchronized by AI.

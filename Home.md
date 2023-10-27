@@ -1,8 +1,10 @@
-## 🏰Welcome to the ceng-407-408-2023-2024-Night-Keepers wiki!
+# Welcome to the ceng-407-408-2023-2024-Night-Keepers wiki!
+
+# 🏰
 
 You can read all the documentation and follow the preparation process of our project here.
 
-### This Wiki Page Includes:
+## This Wiki Page Includes:
 
 * [CENG 407 Project Work Plan](https://docs.google.com/spreadsheets/d/1iUiLKALfGEBsVgxBHbsRatEANZ_k1ocguecw1Ud4qOI/edit#gid=0)
 
@@ -18,7 +20,7 @@ You can read all the documentation and follow the preparation process of our pro
 
 * [Software Design Description (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Software-Design-Description-(SDD))
 
-### Team Members
+## Team Members
 
 * [Emir ÖZÇELİK](https://github.com/Emir0zcelik) - 201911050
 * [Burakhan ALTAY](https://github.com/altayburakhan) - 201911006
@@ -26,6 +28,6 @@ You can read all the documentation and follow the preparation process of our pro
 * [Buğra MUTLUER](https://github.com/BAYKO5) - 201911040
 * [Berkay DEMİR](https://github.com/bberkayydemir) - 201911022
 
-### Advisor
+## Advisor
 
 * Abdül Kadir GÖRÜR

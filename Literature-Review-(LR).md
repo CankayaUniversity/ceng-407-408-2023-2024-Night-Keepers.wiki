@@ -17,7 +17,7 @@ In recent years, the Game Industry has grown dramatically, estimated market size
 
 Game genres are a tool used to describe the characteristics and functions of games and the expectations of players. Game genres can be defined according to different theories and approaches. In the popular sense, game genres are usually categorized according to gameplay mechanics. In this classification, there are many game genres such as FPS (First Person Shooter), RTS (Real Time Strategy), Simulation, RPG (Role Playing Game), Platform and Open World. We emphasize that the concept of game genres is an important tool for game design, development, research and understanding the concept of games.
 
-RTS (Real Time Strategy) games is a type of video game genre that combines strategic thinking, resource management, and real-time action gameplay. Players take the role of a ruler/commander and can build a variety of structures and collect resources. They can create and control their own units and engage in real time strategic combat. Game play consists of fast and multiple actions requiring resource collection and control, base building, technology development, and military unit control. 
+RTS (Real Time Strategy) games is a type of video game genre that combines strategic thinking, resource management, and real-time action gameplay. Players take the role of a ruler/commander and can build a variety of structures and collect resources. They can create and control their own units and engage in real time strategic combat. Game play consists of fast and multiple actions requiring resource collection and control, base building, technology development, and military unit control.[[m][m+1]]((https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references))
 
 The core elements of any RTS (Real Time Strategy) game are:
 
@@ -40,15 +40,15 @@ Game engines typically include these components :
 
 * **Graphics Rendering:** Game engines handle rendering 2D and 3D graphics, including the creation of 3D models, textures, lighting, and special effects. They often support different graphics APIs such as DirectX, OpenGL, Vulkan to run games on various platforms.
 
-* **Physics Simulation:** Many game engines incorporate physics engines to simulate realistic physical interactions within the game world, such as gravity, collision detection, and object behavior.
+* **Physics Simulation:** Many game engines incorporate physics engines to simulate realistic physical interactions within the game world, such as gravity, collision detection, and object behaviour.
 
 * **Audio System:** Game engines manage sound effects, music, and other audio elements within a game. This includes handling 3D audio positioning and spatial audio for an immersive experience.
 
 * **Input Handling:** Game engines provide mechanisms for handling user input, whether it's from a keyboard, mouse, gamepad, touchscreen, or other input devices.
 
-* **Scripting and Programming Tools:** Game engines offer scripting languages or programming interfaces that allow developers to write code to define game logic, character behavior, and game rules.
+* **Scripting and Programming Tools:** Game engines offer scripting languages or programming interfaces that allow developers to write code to define game logic, character behaviour, and game rules.
 
-* **Artificial Intelligence:** Game engines may include AI tools to create non-player character (NPC) behavior, pathfinding, and decision-making systems.
+* **Artificial Intelligence:** Game engines may include AI tools to create non-player character (NPC) behaviour, pathfinding, and decision-making systems.
 
 * **Networking:** Many modern game engines have networking capabilities to enable multiplayer functionality, either through built-in features or integration with external networking libraries.
 
@@ -172,7 +172,7 @@ On top of that RTS games have a very loyal and solid player base which makes it 
 
 ## AI in Gaming
 
-Artificial Intelligence (AI) in games refers to responsive and adaptive video game experiences. In the game development process, AI helps to make games richer, more dynamic and enjoyable. These AI-powered interactive experiences are often created through non-player characters, or NPCs (Non-Player Characters), who act intelligently or creatively as if they were being controlled by a human game player. Artificial Intelligence is the engine that determines an NPC's behavior in the game world [1]. AI offers game developers the ability to make games more engaging, more challenging and more fun.
+Artificial Intelligence (AI) in games refers to responsive and adaptive video game experiences. In the game development process, AI helps to make games richer, more dynamic and enjoyable. These AI-powered interactive experiences are often created through non-player characters, or NPCs (Non-Player Characters), who act intelligently or creatively as if they were being controlled by a human game player. Artificial Intelligence is the engine that determines an NPC's behaviour in the game world [1]. AI offers game developers the ability to make games more engaging, more challenging and more fun.
 
 Artificial Intelligence (AI) plays many important roles in the game world. By using AI in games, we can create smarter and more interactive games. Here are some ways to do this:
 
@@ -187,6 +187,8 @@ Artificial Intelligence (AI) plays many important roles in the game world. By us
 These help make our games more vibrant, more complex and more immersive. Game developers continue to use AI technologies as part of their games to provide better experiences for players.
 
 ### AI in RTS Games
+
+Artificial Intelligence (AI) techniques have been successfully applied to several computer games. However, in the majority of computer games, traditional AI methods struggle to perform at a human-like level due to the unique characteristics of these games. This makes traditional search-based techniques impractical. As a result, game developers are required to invest substantial efforts in manually coding specific strategies to ensure that the AI can play the game reasonably well each time a new game is developed.[[m+2]]((https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references))
 
 In real-time strategy (RTS) games, AI strategies are approached using a variety of techniques, including hard-coded methods, planning, machine learning, case-based reasoning, scouting, tactics, reactive control, pathfinding, and holistic approaches. We will explain each of them shortly in this section.
 
@@ -226,7 +228,7 @@ Pathfinding is essential for unit movement in RTS games. Commonly used algorithm
 
 Holistic approaches aim to address the entire RTS AI challenge using a unified method. However, due to the complexity of RTS games, decompositional approaches are more practical. Some efforts have been made to integrate reasoning at multiple levels of abstraction.
 
-AI techniques in RTS games consists of a wide range of methods, each with its own strengths and weaknesses. Developers continue to explore and develop approaches to enhance AI performance and adaptability in these intricate and fast-paced game scenarios to increase the challenge and enjoyment of the games.
+AI techniques in RTS games consists of a wide range of methods, each with its own strengths and weaknesses. Developers continue to explore and develop approaches to enhance AI performance and adaptability in these intricate and fast-paced game scenarios to increase the challenge and enjoyment of the games.[[m+3]]((https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references))
 
 ## Game Mechanics of Night Keepers
 
@@ -261,3 +263,11 @@ AI techniques in RTS games consists of a wide range of methods, each with its ow
 [n+1] https://en.wikipedia.org/wiki/Strategy_video_game
 
 [n+2] https://en.wikipedia.org/wiki/List_of_best-selling_PC_games
+
+[m] https://waywardstrategy.com/2015/09/25/what-is-an-rts-game/
+
+[m+1] https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=4634237
+
+[m+2] https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=03958c182d1203356726fc60c6804be27ea7ed3d
+
+[m+3] https://www.cs.mun.ca/~dchurchill/pdf/ecgg15_chapter-rts_ai.pdf

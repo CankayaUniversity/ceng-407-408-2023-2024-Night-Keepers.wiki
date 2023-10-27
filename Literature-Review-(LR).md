@@ -260,6 +260,20 @@ When all the enemies or the player is defeated the battle stage will be over and
 
 ## Physics
 
+Computer animation physics or game physics refer to the principles of physics applied within a simulation or video game, as well as the programming logic used to execute these principles. Game physics can vary in how closely they resemble real-world physics. In some cases, game physics aim to replicate real-world physics as accurately as possible to create a realistic experience for players or observers.
+
+Simulation physics consists of several components, including the physics engine, which is responsible for simulating Newtonian physics in the game's environment. Additionally, collision detection is employed to solve the challenge of determining when two or more physical objects in the game's environment intersect with one another [[n+3]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
+
+### Ragdoll Physics
+
+This is a technique used for procedural animation and simulation to depict a character's movement when they are killed. It involves representing the character's body as a set of rigid bones connected by joints. The simulation mimics how the body collapses when the character dies. To achieve more advanced and realistic physics in creature movement and collision interactions, it demands higher computational resources and a more precise simulation of solids, liquids, and hydrodynamics. The articulated systems that are modeled can then replicate the effects of a skeleton, muscles, tendons, and other physiological components [[n+4]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
+
+### Collision Detection
+
+### Projectile Motion
+
+### Particle systems
+
 ## GUI
 
 ## Differences from other RTS games
@@ -273,6 +287,10 @@ When all the enemies or the player is defeated the battle stage will be over and
 [n+1] https://en.wikipedia.org/wiki/Strategy_video_game
 
 [n+2] https://en.wikipedia.org/wiki/List_of_best-selling_PC_games
+
+[n+3] https://en.wikipedia.org/wiki/Game_physics
+
+[n+4] https://en.wikipedia.org/wiki/Ragdoll_physics
 
 [m] https://waywardstrategy.com/2015/09/25/what-is-an-rts-game/
 

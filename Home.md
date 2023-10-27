@@ -2,6 +2,11 @@
 >
 > You can read all the documentation and follow the preparation process of our project here.
 >
+
+## Project Description 
+>
+> Night Keepers is a real-time strategy game where we manage resources and build armies during the day, and at night, we engage in battles with enemy forces attempting to siege our fortress. The enemies we face are controlled by AI. The primary objective of the game is to defend our fortress successfully by managing resources effectively and preventing it from being besieged.
+>
 ## This Wiki Page Includes:
 >
 > * [CENG 407 Project Work Plan](https://docs.google.com/spreadsheets/d/1iUiLKALfGEBsVgxBHbsRatEANZ_k1ocguecw1Ud4qOI/edit#gid=0) 

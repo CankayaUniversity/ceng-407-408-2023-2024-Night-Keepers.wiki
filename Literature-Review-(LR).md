@@ -232,7 +232,7 @@ AI techniques in RTS games consists of a wide range of methods, each with its ow
 
 ## Game Mechanics of Night Keepers
 
-### Combat Mechanics
+### Battle Mechanics
 
 ### Building Construction
 

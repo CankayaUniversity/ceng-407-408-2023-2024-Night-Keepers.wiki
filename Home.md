@@ -1,6 +1,5 @@
-# Welcome to the ceng-407-408-2023-2024-Night-Keepers wiki!
+# 🏰 Welcome to the Night-Keepers wiki! 🏰
 
-# 🏰🏰🏰🏰🏰🏰🏰🏰🏰🏰🏰🏰🏰🏰🏰🏰🏰🏰🏰🏰🏰🏰🏰🏰🏰🏰🏰🏰🏰🏰🏰
 
 You can read all the documentation and follow the preparation process of our project here.
 

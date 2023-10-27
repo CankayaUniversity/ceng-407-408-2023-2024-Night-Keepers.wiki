@@ -79,37 +79,37 @@ Players must carefully allocate their resources, strategically expand their base
 
 Real-time strategy (RTS) games have a rich history of evolution and development:
 
-**Origins of RTS:**
+#### Origins of RTS
 
 * The RTS genre emerged from a period of evolution and refinement.
 * Early games that influenced the genre were not initially designed as such.
 * The genre's roots are traced back to separate developments in the UK, Japan, and North America.
 
-**Early Influences:**
+#### Early Influences
 
 * _Utopia_ (1981) is considered an early ancestor with both turn-based and real-time elements.
 * _Herzog Zwei_ (1989) is often cited as the first true RTS game.
 
-**Key Developments in the 1990s:**
+#### Key Developments in the 1990s
 
 * _Dune II_ (1992) introduced core elements like mouse-based unit control and resource gathering.
 * Games like _Warcraft_ and _Command & Conquer_ gained popularity.
 * _Total Annihilation_ (1997) brought 3D units and focused on macromanagement.
 * _StarCraft_ (1998) became a benchmark for the genre.
 
-**Transition to 3D:**
+#### Transition to 3D
 
 * In the late 1990s and early 2000s, 3D RTS games like Homeworld emerged.
 * Some games experimented with multi-layered maps and diversified map design.
 * _Age of Mythology_ and _Warcraft III_ set the standard for 3D RTS.
 
-**Specialization and Evolution:**
+#### Specialization and Evolution
 
 * RTS games continued to refine existing concepts with larger unit caps and more unit types.
 * Some games introduced strategic control-point systems.
 * Others incorporated elements from different genres.
 
-**MOBA Subgenre:**
+#### MOBA Subgenre
 
 * MOBA games originated as a subgenre of RTS but evolved to focus more on individual hero control and less on base management and unit production.
 * The RTS genre has evolved over time to cater to changing gaming preferences and technology, resulting in a diverse range of games within the genre [[n+1]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
@@ -120,7 +120,7 @@ Real-time strategy (RTS) games have a rich history of evolution and development:
 
 ![best_seller](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/86933017/0b8ae37c-b743-4a23-9fe3-cb49d7fa2a4c)[[n+2]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references)
 
-Most Famous RTS games:
+#### Most Famous RTS games
 
 * **StarCraft:** StarCraft games are focused on fast-paced competitive battles and are the frontiers of e-sports. The series has faded away recently but it is one of the most popular RTS titles of all time.
 
@@ -138,7 +138,7 @@ Most Famous RTS games:
 [[m+4]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references)
 ![famousRTSGames](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/86933017/3478d22c-33b9-419f-94cf-76dab1ecfb50)
 
-RTS and other games that inspired us for this project:
+#### RTS and other games that inspired us for this project
 
 * **Diplomacy is Not an Option:** This is a relatively new title and is loved by the fans of RTS genre. The simplistic yet appealing art direction inspired our own art direction and the resource gathering systems in this game inspired us to create our own unique system for our game.
 

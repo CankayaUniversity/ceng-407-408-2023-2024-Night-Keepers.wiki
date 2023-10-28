@@ -263,7 +263,13 @@ When all the enemies or the player is defeated the battle stage will be over and
 
 ### Building Construction
 
-#### Constructions
+#### Buildings
+
+* **Resource Buildings:** We gather specific in-game resources from these structures. Some of these buildings can be situated atop particular resource nodes. They are upgradeable constructions. Constructing these buildings requires an expenditure of a specific amount of resources.
+
+* **Civillian Buildings:** 
+
+* **Defense Buildings:** These buildings are essential for the defense of our stronghold. They serve as both military strength and defensive structures like walls, trap towers, and more. These buildings are also upgradeable structures. Constructing these buildings requires a specific amount of resources.
 
 ### Unit Production
 

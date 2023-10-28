@@ -118,6 +118,19 @@ Real-time strategy (RTS) games have a rich history of evolution and development:
 
 #### The top 10 best-selling RTS games
 
+| # | Game | Sales | Franchaise | Release Date | Genre | Developer/Publisher|
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | StarCraft  | 11 million | StarCraft   | March 31, 1998 | Real-time strategy | Blizzard Entertainment |
+| 2 | StarCraft II: Wings of Liberty | 6 million | StarCraft | July 27, 2010 | Real-time strategy | Blizzard Entertainment |
+| 3 | Warhammer 40,000: Dawn of War | 4 million | Warhammer  | September 20, 2014 | Real-time strategy | Relic Entertainment / THQ |
+| 4 | Command & Conquer | 3 million | Command & Conquer | August 31, 1995 | Real-time strategy | Westwood Studios / Virgin Interactive / Electronic Arts |
+| 5 | Command & Conquer: Red Alert | 3 million | N/A | October 31, 1996 | Real-time strategy | Westwood Studios / Virgin Interactive |
+| 6 | Age of Empires | 3 million | Age of Empires | October 15, 1997 | Real-time strategy | Ensemble Studios / Microsoft |
+| 7 | Warcraft III: Reign of Chaos | 3 million | Warcraft | July 3, 2002 | Real-time strategy | Blizzard Entertainment / Sierra Entertainment / Capcom |
+| 8 | Warcraft II: Tides of Darkness | 2 million | Warcraft | December 9, 1995 | Real-time strategy | Blizzard Entertainment |
+| 9 | Age of Empires II: The Age of Kings | 2 million | Age of Empires | September 30, 1999 | Real-time strategy | Ensemble Studios / Microsoft |
+| 10 | Stronghold: Cursader | 2 million | Stronghold | July 31, 2002 | Real-time strategy | FireFly Studios / Take-Two Interactive / Gathering of Developers |
+
 ![best_seller](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/86933017/0b8ae37c-b743-4a23-9fe3-cb49d7fa2a4c)[[n+2]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references)
 
 #### Most Famous RTS games

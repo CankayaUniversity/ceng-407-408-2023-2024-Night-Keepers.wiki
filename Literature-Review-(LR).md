@@ -34,7 +34,7 @@ Night Keepers is a real-time strategy game where we manage resources and build a
 
 ![gameEngines](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/86933017/e3e29890-54b5-4ca1-92d8-00b0d687d21c)
 
-A game engine is a software framework or platform designed to facilitate the creation and development of video games. It provides a set of tools, libraries, and systems that game developers can use to build, design, and manage various aspects of a video game, such as graphics, physics, sound, input, and more. Game engines are a crucial part of the game development process as they allow developers to focus on creating game content and gameplay mechanics without having to reinvent the wheel for every new game.
+A game engine is a software framework or platform designed to facilitate the creation and development of video games. It provides a set of tools, libraries, and systems that game developers can use to build, design, and manage various aspects of a video game, such as graphics, physics, sound, input, and more.[ğ] Game engines are a crucial part of the game development process as they allow developers to focus on creating game content and gameplay mechanics without having to reinvent the wheel for every new game.[ğ+1]
 
 Game engines typically include these components :
 
@@ -340,3 +340,9 @@ A particle system is a method in game physics, motion graphics, and computer gra
 [m+3] https://www.cs.mun.ca/~dchurchill/pdf/ecgg15_chapter-rts_ai.pdf
 
 [k] https://www.arm.com/glossary/ai-in-gaming
+
+[ğ] https://www.arm.com/glossary/gaming-engines
+
+[ğ+1] https://en.wikipedia.org/wiki/Game_engine
+
+[ğ+2] https://chat.openai.com/

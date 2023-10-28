@@ -239,6 +239,8 @@ Reactive control methods encompass potential fields, influence maps, reinforceme
 
 Pathfinding is essential for unit movement in RTS games. Commonly used algorithms like A* and map simplification help units find optimal routes in dynamic game environments.
 
+![pathfinding](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/86933017/f5eb5c4a-302f-49a1-b0ac-c11f01da8075)
+
 #### Holistic Approaches
 
 Holistic approaches aim to address the entire RTS AI challenge using a unified method. However, due to the complexity of RTS games, decompositional approaches are more practical. Some efforts have been made to integrate reasoning at multiple levels of abstraction.

@@ -15,7 +15,7 @@ This research delves into the core components of the real-time strategy (RTS) ga
 
 ## Introduction
 
-In recent years, the Game Industry has grown dramatically, estimated market size reaching 217.06 billion dollars even vastly overtaking Hollywood which is estimated at 42.5 billion dollars. With exponential growth in market size leading to technological advancements, Video Games managed to capture audiences of all ages and backgrounds. Among the diverse genres that have contributed to this expansion, strategy games hold a special place. Strategy games are characterized by their focus on critical thinking, resource management, and long-term planning. These games are not only entertaining but also challenging for players to strategize, make decisions, and adapt in ever-changing dynamic virtual worlds.
+In recent years, the Game Industry has grown dramatically, estimated market size reaching 159.3 billion dollars even vastly overtaking Hollywood which is estimated at 41.7 billion dollars [[j]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references). With exponential growth in market size leading to technological advancements, Video Games managed to capture audiences of all ages and backgrounds. Among the diverse genres that have contributed to this expansion, strategy games hold a special place. Strategy games are characterized by their focus on critical thinking, resource management, and long-term planning. These games are not only entertaining but also challenging for players to strategize, make decisions, and adapt in ever-changing dynamic virtual worlds.
 
 Game genres are a tool used to describe the characteristics and functions of games and the expectations of players. Game genres can be defined according to different theories and approaches. In the popular sense, game genres are usually categorized according to gameplay mechanics. In this classification, there are many game genres such as FPS (First Person Shooter), RTS (Real Time Strategy), Simulation, RPG (Role Playing Game), Platform and Open World. We emphasize that the concept of game genres is an important tool for game design, development, research and understanding the concept of games.
 
@@ -344,6 +344,8 @@ In conclusion, Night Keepers makes a distinctive contribution to the real-time s
 Night Keepers stands out with its features that distinguish it from traditional RTS games. Emphasizing time and population management, the game aims to provide an engaging and challenging gaming experience for both new and experienced players. With these attributes, Night Keepers reflects that strategic planning, adaptation, and base management remain timeless and enduring components of the genre, capturing the essence of RTS games.
 
 ## References
+
+[j] https://gamerhub.co.uk/gaming-industry-dominates-as-the-highest-grossing-entertainment-industry/#:~:text=To%20put%20that%20in%20perspective,much%20as%20the%20movie%20industry
 
 [n] https://en.wikipedia.org/wiki/Real-time_strategy
 

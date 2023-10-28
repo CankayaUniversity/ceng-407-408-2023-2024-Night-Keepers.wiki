@@ -323,6 +323,14 @@ A particle system is a method in game physics, motion graphics, and computer gra
 
 ## GUI
 
+The GUI (Graphical User Interface) is a critical aspect of our game, and it should prioritize simplicity and user-friendliness. We want to ensure that even someone who is playing the game for the first time can easily and intuitively navigate through it.
+
+To achieve this, we plan to implement various UI styles tailored to different in-game scenes. For instance, we will have distinct UI designs for the main menu, research tree, options menu, HUD, and the building interface.
+
+In the HUD (Heads-Up Display), we will prominently feature essential elements such as resources, allowing players to quickly assess their in-game assets. Additionally, we will include a sun element to indicate the time of day. This time indicator will provide players with valuable information about the in-game time and help them make strategic decisions.
+
+In summary, our goal is to create a GUI that not only complements the gameplay but also enhances the overall gaming experience by making it accessible and user-friendly for both new and experienced players.
+
 ## Differences from other RTS games
 
 One key differentiator that sets our game apart from others is the emphasis on time management and resource gathering, which plays a crucial role in ensuring the player's survival. In our game, time is not just a concept but a tangible resource that players must use as efficiently as possible. The day-and-night cycle is not just for aesthetics; it is a fundamental element of gameplay. The core challenge in our game lies in the necessity to gather essential resources during the daylight hours to prepare for the inevitable nightfall. As the sun sets, a formidable and relentless enemy emerges, and being unprepared when darkness descends can be fatal. This unique dynamic forces players to strategize, plan, and make the most of their time during the day to secure the resources they need for a successful defense at night. Another key differentiator that sets our game apart from others is the emphasis on population management. It makes our game stand out from other games because the player has to protect every citizen of the city that the player built so that they won't lose them forever. The player also needs to decide how to distribute the current population to various jobs to get the most efficient outcome. 

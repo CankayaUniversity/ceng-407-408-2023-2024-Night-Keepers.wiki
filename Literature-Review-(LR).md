@@ -267,19 +267,35 @@ When all the enemies or the player is defeated the battle stage will be over and
 
 * **Resource Buildings:** We gather specific in-game resources from these structures. Some of these buildings can be situated atop particular resource nodes. They are upgradeable constructions. Constructing these buildings requires an expenditure of a specific amount of resources.
 
-* **Civillian Buildings:** 
+* **Civillian Buildings:** These buildings provide one of the primary components of human management. They enable us to increase manpower and facilitate the management of our manpower. Constructing these buildings requires a specific amount of resources.
 
 * **Defense Buildings:** These buildings are essential for the defense of our stronghold. They serve as both military strength and defensive structures like walls, trap towers, and more. These buildings are also upgradeable structures. Constructing these buildings requires a specific amount of resources.
 
 ### Unit Production
 
-#### Units
+#### Unit Types
 
-### Strategic Positioning
+* **Villager:** Villagers are the basic type of units. You get more villagers by building more and better houses. Villagers can be transformed into other unit types.
+
+* **Worker:** Workers are the resource gathering villagers. You can have more workers by assigning villagers to their respectful resource gathering buildings.
+
+* **Soldier:** Soldiers are the defense units. You can have more of them by assigning villagers in the various buildings.
 
 ### Resource Management
 
 #### Resources
+
+* **Population:** Population is the resource of man power. Which you can use either on workers or soldiers. It can be increased by building and uprgrading houses and it can be lost by the result of night attacks.
+
+* **Wood:** Wood is one of the main resources of the game. Which can be used to do various buildings or upgrades. You can get wood from the forests.
+
+* **Stone:** Stone is one of the main resources of the game. Which can be used to do various buildings or upgrades. You can get stone from rock formations on the map.
+
+* **Iron:** Iron is one of the main resources of the game. Which can be used to do various buildings or upgrades. You can get iron from iron formations on the map.
+
+* **Research Point:** Can be used to unlock new technologies and new upgrades. It is gathered using the respectfull resource gathering buildings.
+
+* **Food:** Food is one of the main resources of the game. Which can be aquired from food resources on the map. It can be used for increasing population etc.
 
 ## Physics
 

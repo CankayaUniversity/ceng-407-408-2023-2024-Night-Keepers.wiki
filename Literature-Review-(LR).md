@@ -11,6 +11,8 @@ _Department of Computer Engineering, Çankaya University_
 
 ## Abstract
 
+This research delves into the core components of the real-time strategy (RTS) gaming genre, with a specific focus on the innovative Night Keepers game project. The analysis places emphasis on the game's intricate mechanics, with a particular spotlight on resource management, construction of buildings, unit production, and combat dynamics. Night Keepers distinguishes itself with a distinctive concept revolving around a day and night cycle, where the critical significance of resource accumulation and robust daytime defense mechanisms becomes apparent. This unique concept not only differentiates Night Keepers from other RTS games but also introduces a novel perspective to the genre.
+
 ## Introduction
 
 In recent years, the Game Industry has grown dramatically, estimated market size reaching 217.06 billion dollars even vastly overtaking Hollywood which is estimated at 42.5 billion dollars. With exponential growth in market size leading to technological advancements, Video Games managed to capture audiences of all ages and backgrounds. Among the diverse genres that have contributed to this expansion, strategy games hold a special place. Strategy games are characterized by their focus on critical thinking, resource management, and long-term planning. These games are not only entertaining but also challenging for players to strategize, make decisions, and adapt in ever-changing dynamic virtual worlds.

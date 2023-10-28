@@ -15,7 +15,7 @@ _Department of Computer Engineering, Çankaya University_
 
 In recent years, the Game Industry has grown dramatically, estimated market size reaching 217.06 billion dollars even vastly overtaking Hollywood which is estimated at 42.5 billion dollars. With exponential growth in market size leading to technological advancements, Video Games managed to capture audiences of all ages and backgrounds. Among the diverse genres that have contributed to this expansion, strategy games hold a special place. Strategy games are characterized by their focus on critical thinking, resource management, and long-term planning. These games are not only entertaining but also challenging for players to strategize, make decisions, and adapt in ever-changing dynamic virtual worlds.
 
-Game genres are a tool used to describe the characteristics and functions of games and the expectations of players. Game genres can be defined according to different theories and approaches. In the popular sense, game genres are usually categorized according to gameplay mechanics. In this classification, there are many game genres such as FPS (First Person Shooter), RTS (Real Time Strategy), Simulation, RPG (Role Playing Game), Platform and Open World. We emphasize that the concept of game genres is an important tool for game design, development, research and understanding the concept of games.
+
 
 RTS (Real Time Strategy) games is a type of video game genre that combines strategic thinking, resource management, and real-time action gameplay. Players take the role of a ruler/commander and can build a variety of structures and collect resources. They can create and control their own units and engage in real time strategic combat. Game play consists of fast and multiple actions requiring resource collection and control, base building, technology development, and military unit control [[m][m+1]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
 
@@ -187,19 +187,7 @@ On top of that RTS games have a very loyal and solid player base which makes it 
 
 ![ai-inworld-cover](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/86933017/c385cdcc-27c2-4d49-872d-e763e448de23)
 
-Artificial Intelligence (AI) in games refers to responsive and adaptive video game experiences. In the game development process, AI helps to make games richer, more dynamic and enjoyable. These AI-powered interactive experiences are often created through non-player characters, or NPCs (Non-Player Characters), who act intelligently or creatively as if they were being controlled by a human game player. Artificial Intelligence is the engine that determines an NPC's behaviour in the game world [k]. AI offers game developers the ability to make games more engaging, more challenging and more fun.
 
-Artificial Intelligence (AI) plays many important roles in the game world. By using AI in games, we can create smarter and more interactive games. Here are some ways to do this:
-
-* **Enemies and Characters:** In games, enemies and game characters can be controlled by AI. This allows enemies to be more intelligent and strategic.
-
-* **Game Balancing:** AI can adjust the difficulty level of the game so that players play without getting bored and are challenged at the same time.
-
-* **Advice:** AI can be used to offer in-game tips or help to players.
-
-* **Sound and Vision:** Sound and visual effects in games, features such as characters' mouth movements, can be synchronized by AI.
-
-These help make our games more vibrant, more complex and more immersive. Game developers continue to use AI technologies as part of their games to provide better experiences for players.
 
 ### AI in RTS Games
 
@@ -333,4 +321,3 @@ A particle system is a method in game physics, motion graphics, and computer gra
 
 [m+3] https://www.cs.mun.ca/~dchurchill/pdf/ecgg15_chapter-rts_ai.pdf
 
-[k] https://www.arm.com/glossary/ai-in-gaming

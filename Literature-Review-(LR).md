@@ -270,9 +270,15 @@ This is a technique used for procedural animation and simulation to depict a cha
 
 ### Collision Detection
 
+Collision detection is the process of identifying when two or more objects intersect with each other. It is a fundamental problem in computational geometry and finds practical applications in various computing domains, particularly in computer graphics, computer games, computer simulations, robotics, and computational physics [[n+5]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
+
 ### Projectile Motion
 
+Projectile motion is the type of motion observed when an object or particle, known as a projectile, is launched in a gravitational field, such as from the Earth's surface. It follows a curved trajectory influenced solely by gravity [[n+6]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references). 
+
 ### Particle systems
+
+A particle system is a method in game physics, motion graphics, and computer graphics where numerous small sprites, 3D models, or graphic objects are employed to replicate complex and difficult-to-render phenomena. These phenomena often involve chaos, natural occurrences, or processes resulting from chemical reactions [[n+7]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
 
 ## GUI
 
@@ -291,6 +297,12 @@ This is a technique used for procedural animation and simulation to depict a cha
 [n+3] https://en.wikipedia.org/wiki/Game_physics
 
 [n+4] https://en.wikipedia.org/wiki/Ragdoll_physics
+
+[n+5] https://en.wikipedia.org/wiki/Collision_detection
+
+[n+6] https://en.wikipedia.org/wiki/Projectile_motion
+
+[n+7] https://en.wikipedia.org/wiki/Particle_system
 
 [m] https://waywardstrategy.com/2015/09/25/what-is-an-rts-game/
 

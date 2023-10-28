@@ -263,7 +263,7 @@ When all the enemies or the player is defeated the battle stage will be over and
 
 ### Building Construction
 
-#### Buildings
+There are three types of buildings in the game. These are:
 
 * **Resource Buildings:** We gather specific in-game resources from these structures. Some of these buildings can be situated atop particular resource nodes. They are upgradeable constructions. Constructing these buildings requires an expenditure of a specific amount of resources.
 
@@ -273,7 +273,7 @@ When all the enemies or the player is defeated the battle stage will be over and
 
 ### Unit Production
 
-#### Unit Types
+There are three types of unit in the game. These are:
 
 * **Villager:** Villagers are the basic type of units. You get more villagers by building more and better houses. Villagers can be transformed into other unit types.
 
@@ -283,7 +283,7 @@ When all the enemies or the player is defeated the battle stage will be over and
 
 ### Resource Management
 
-#### Resources
+There are six types of resources in the game. These are:
 
 * **Population:** Population is the resource of man power. Which you can use either on workers or soldiers. It can be increased by building and uprgrading houses and it can be lost by the result of night attacks.
 

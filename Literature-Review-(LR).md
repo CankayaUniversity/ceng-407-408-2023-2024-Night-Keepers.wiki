@@ -34,7 +34,7 @@ Night Keepers is a real-time strategy game where we manage resources and build a
 
 ![gameEngines](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/86933017/e3e29890-54b5-4ca1-92d8-00b0d687d21c)
 
-A game engine is a software framework or platform designed to facilitate the creation and development of video games. It provides a set of tools, libraries, and systems that game developers can use to build, design, and manage various aspects of a video game, such as graphics, physics, sound, input, and more. Game engines are a crucial part of the game development process as they allow developers to focus on creating game content and gameplay mechanics without having to reinvent the wheel for every new game. [[ğ]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references)
+A game engine is a software framework or platform designed to facilitate the creation and development of video games. It provides a set of tools, libraries, and systems that game developers can use to build, design, and manage various aspects of a video game, such as graphics, physics, sound, input, and more. Game engines are a crucial part of the game development process as they allow developers to focus on creating game content and gameplay mechanics without having to reinvent the wheel for every new game [[ğ]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
 
 Game engines typically include these components :
 
@@ -56,7 +56,7 @@ Game engines typically include these components :
 
 * **Cross-Platform Support:** Some game engines are designed to target multiple platforms, such as PC, consoles, mobile devices, and the web, making it easier for developers to create games for a wide audience.
 
-* **Editor Tools:** Game engines often come with integrated development environments (IDEs) or editors that streamline the game creation process, allowing developers to design levels, characters, and gameplay elements visually. [[ğ+1]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references)
+* **Editor Tools:** Game engines often come with integrated development environments (IDEs) or editors that streamline the game creation process, allowing developers to design levels, characters, and gameplay elements visually [[ğ+1]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
 
 ### Game Engine samples
 

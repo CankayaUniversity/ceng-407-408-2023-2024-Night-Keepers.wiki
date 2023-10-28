@@ -187,7 +187,7 @@ On top of that RTS games have a very loyal and solid player base which makes it 
 
 ![ai-inworld-cover](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/86933017/c385cdcc-27c2-4d49-872d-e763e448de23)
 
-Artificial Intelligence (AI) in games refers to responsive and adaptive video game experiences. In the game development process, AI helps to make games richer, more dynamic and enjoyable. These AI-powered interactive experiences are often created through non-player characters, or NPCs (Non-Player Characters), who act intelligently or creatively as if they were being controlled by a human game player. Artificial Intelligence is the engine that determines an NPC's behaviour in the game world [1]. AI offers game developers the ability to make games more engaging, more challenging and more fun.
+Artificial Intelligence (AI) in games refers to responsive and adaptive video game experiences. In the game development process, AI helps to make games richer, more dynamic and enjoyable. These AI-powered interactive experiences are often created through non-player characters, or NPCs (Non-Player Characters), who act intelligently or creatively as if they were being controlled by a human game player. Artificial Intelligence is the engine that determines an NPC's behaviour in the game world [k]. AI offers game developers the ability to make games more engaging, more challenging and more fun.
 
 Artificial Intelligence (AI) plays many important roles in the game world. By using AI in games, we can create smarter and more interactive games. Here are some ways to do this:
 
@@ -332,3 +332,5 @@ A particle system is a method in game physics, motion graphics, and computer gra
 [m+2] https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=03958c182d1203356726fc60c6804be27ea7ed3d
 
 [m+3] https://www.cs.mun.ca/~dchurchill/pdf/ecgg15_chapter-rts_ai.pdf
+
+[k] https://www.arm.com/glossary/ai-in-gaming

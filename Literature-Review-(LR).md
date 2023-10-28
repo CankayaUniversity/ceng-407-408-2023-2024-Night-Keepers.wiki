@@ -15,11 +15,11 @@ This research delves into the core components of the real-time strategy (RTS) ga
 
 ## Introduction
 
-In recent years, the Game Industry has grown dramatically, estimated market size reaching 159.3 billion dollars even vastly overtaking Hollywood which is estimated at 41.7 billion dollars [[j]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references). With exponential growth in market size leading to technological advancements, Video Games managed to capture audiences of all ages and backgrounds. Among the diverse genres that have contributed to this expansion, strategy games hold a special place. Strategy games are characterized by their focus on critical thinking, resource management, and long-term planning. These games are not only entertaining but also challenging for players to strategize, make decisions, and adapt in ever-changing dynamic virtual worlds.
+In recent years, the Game Industry has grown dramatically, estimated market size reaching 159.3 billion dollars even vastly overtaking Hollywood which is estimated at 41.7 billion dollars [[1]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references). With exponential growth in market size leading to technological advancements, Video Games managed to capture audiences of all ages and backgrounds. Among the diverse genres that have contributed to this expansion, strategy games hold a special place. Strategy games are characterized by their focus on critical thinking, resource management, and long-term planning. These games are not only entertaining but also challenging for players to strategize, make decisions, and adapt in ever-changing dynamic virtual worlds.
 
 Game genres are a tool used to describe the characteristics and functions of games and the expectations of players. Game genres can be defined according to different theories and approaches. In the popular sense, game genres are usually categorized according to gameplay mechanics. In this classification, there are many game genres such as FPS (First Person Shooter), RTS (Real Time Strategy), Simulation, RPG (Role Playing Game), Platform and Open World. We emphasize that the concept of game genres is an important tool for game design, development, research and understanding the concept of games.
 
-RTS (Real Time Strategy) games is a type of video game genre that combines strategic thinking, resource management, and real-time action gameplay. Players take the role of a ruler/commander and can build a variety of structures and collect resources. They can create and control their own units and engage in real time strategic combat. Game play consists of fast and multiple actions requiring resource collection and control, base building, technology development, and military unit control [[m][m+1]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
+RTS (Real Time Strategy) games is a type of video game genre that combines strategic thinking, resource management, and real-time action gameplay. Players take the role of a ruler/commander and can build a variety of structures and collect resources. They can create and control their own units and engage in real time strategic combat. Game play consists of fast and multiple actions requiring resource collection and control, base building, technology development, and military unit control [[2][3]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
 
 The core elements of any RTS (Real Time Strategy) game are:
 
@@ -36,7 +36,7 @@ Night Keepers is a real-time strategy game where we manage resources and build a
 
 ![gameEngines](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/86933017/e3e29890-54b5-4ca1-92d8-00b0d687d21c)
 
-A game engine is a software framework or platform designed to facilitate the creation and development of video games. It provides a set of tools, libraries, and systems that game developers can use to build, design, and manage various aspects of a video game, such as graphics, physics, sound, input, and more. Game engines are a crucial part of the game development process as they allow developers to focus on creating game content and gameplay mechanics without having to reinvent the wheel for every new game [[ğ]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
+A game engine is a software framework or platform designed to facilitate the creation and development of video games. It provides a set of tools, libraries, and systems that game developers can use to build, design, and manage various aspects of a video game, such as graphics, physics, sound, input, and more. Game engines are a crucial part of the game development process as they allow developers to focus on creating game content and gameplay mechanics without having to reinvent the wheel for every new game [[4]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
 
 Game engines typically include these components :
 
@@ -58,7 +58,7 @@ Game engines typically include these components :
 
 * **Cross-Platform Support:** Some game engines are designed to target multiple platforms, such as PC, consoles, mobile devices, and the web, making it easier for developers to create games for a wide audience.
 
-* **Editor Tools:** Game engines often come with integrated development environments (IDEs) or editors that streamline the game creation process, allowing developers to design levels, characters, and gameplay elements visually [[ğ+1]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
+* **Editor Tools:** Game engines often come with integrated development environments (IDEs) or editors that streamline the game creation process, allowing developers to design levels, characters, and gameplay elements visually [[5]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
 
 ### Game Engine samples
 
@@ -75,7 +75,7 @@ Unity, developed by Unity Technologies, is a cross-platform game engine widely e
 
 Real-time strategy (RTS) games are a subgenre of strategy games. In RTS games, events and actions unfold continuously, allowing players to make constant decisions in a dynamically changing game world. The key elements of RTS games include resource management, base construction, technology research, and unit production.
 
-Players must carefully allocate their resources, strategically expand their bases, research new technologies to gain an edge, and produce units to build and maintain their armies. The genre is renowned for its emphasis on real-time decision-making, requiring players to adapt to changing circumstances and respond swiftly to their opponents' moves. RTS games offer a unique blend of strategic planning and rapid execution, making them a compelling and engaging gaming experience for enthusiasts of the genre [[n]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
+Players must carefully allocate their resources, strategically expand their bases, research new technologies to gain an edge, and produce units to build and maintain their armies. The genre is renowned for its emphasis on real-time decision-making, requiring players to adapt to changing circumstances and respond swiftly to their opponents' moves. RTS games offer a unique blend of strategic planning and rapid execution, making them a compelling and engaging gaming experience for enthusiasts of the genre [[6]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
 
 ### Real-Time Strategy History
 
@@ -114,7 +114,7 @@ Real-time strategy (RTS) games have a rich history of evolution and development:
 #### MOBA Subgenre
 
 * MOBA games originated as a subgenre of RTS but evolved to focus more on individual hero control and less on base management and unit production.
-* The RTS genre has evolved over time to cater to changing gaming preferences and technology, resulting in a diverse range of games within the genre [[n+1]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
+* The RTS genre has evolved over time to cater to changing gaming preferences and technology, resulting in a diverse range of games within the genre [[7]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
 
 ### Real-Time Strategy Examples
 
@@ -133,7 +133,7 @@ Real-time strategy (RTS) games have a rich history of evolution and development:
 | 9 | Age of Empires II: The Age of Kings | 2 million | Age of Empires | September 30, 1999 | Real-time strategy | Ensemble Studios / Microsoft |
 | 10 | Stronghold: Cursader | 2 million | Stronghold | July 31, 2002 | Real-time strategy | FireFly Studios / Take-Two Interactive / Gathering of Developers |
 
-[[n+2]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references)
+[[8]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references)
 
 #### Most Famous RTS games
 
@@ -150,7 +150,7 @@ Real-time strategy (RTS) games have a rich history of evolution and development:
 * **The Lord of the Rings: The Battle for Middle-earth:** This series are set in J.R.R. Tolkien's Middle-earth. It allows players to command armies from the world of The Lord of the Rings, engaging in large scale battles and campaigns inspired by the famous fantasy series.
 
 * **Homeworld:** The series is known for its space-based gameplay. It immerses players in commanding fleets of spacecraft across a 3D universe.
-[[m+4]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references)
+[[9]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references)
 ![famousRTSGames](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/86933017/3478d22c-33b9-419f-94cf-76dab1ecfb50)
 
 #### RTS and other games that inspired us for this project
@@ -189,7 +189,7 @@ On top of that RTS games have a very loyal and solid player base which makes it 
 
 ![ai-inworld-cover](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/86933017/c385cdcc-27c2-4d49-872d-e763e448de23)
 
-Artificial Intelligence (AI) in games refers to responsive and adaptive video game experiences. In the game development process, AI helps to make games richer, more dynamic and enjoyable. These AI-powered interactive experiences are often created through non-player characters, or NPCs (Non-Player Characters), who act intelligently or creatively as if they were being controlled by a human game player. Artificial Intelligence is the engine that determines an NPC's behaviour in the game world [[k]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references). AI offers game developers the ability to make games more engaging, more challenging and more fun.
+Artificial Intelligence (AI) in games refers to responsive and adaptive video game experiences. In the game development process, AI helps to make games richer, more dynamic and enjoyable. These AI-powered interactive experiences are often created through non-player characters, or NPCs (Non-Player Characters), who act intelligently or creatively as if they were being controlled by a human game player. Artificial Intelligence is the engine that determines an NPC's behaviour in the game world [[10]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references). AI offers game developers the ability to make games more engaging, more challenging and more fun.
 
 Artificial Intelligence (AI) plays many important roles in the game world. By using AI in games, we can create smarter and more interactive games. Here are some ways to do this:
 
@@ -205,7 +205,7 @@ These help make our games more vibrant, more complex and more immersive. Game de
 
 ### AI in RTS Games
 
-Artificial Intelligence (AI) techniques have been successfully applied to several computer games. However, in the majority of computer games, traditional AI methods struggle to perform at a human-like level due to the unique characteristics of these games. This makes traditional search-based techniques impractical. As a result, game developers are required to invest substantial efforts in manually coding specific strategies to ensure that the AI can play the game reasonably well each time a new game is developed [[m+2]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
+Artificial Intelligence (AI) techniques have been successfully applied to several computer games. However, in the majority of computer games, traditional AI methods struggle to perform at a human-like level due to the unique characteristics of these games. This makes traditional search-based techniques impractical. As a result, game developers are required to invest substantial efforts in manually coding specific strategies to ensure that the AI can play the game reasonably well each time a new game is developed [[11]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
 
 In real-time strategy (RTS) games, AI strategies are approached using a variety of techniques, including hard-coded methods, planning, machine learning, case-based reasoning, scouting, tactics, reactive control, pathfinding, and holistic approaches. We will explain each of them shortly in this section.
 
@@ -247,7 +247,7 @@ Pathfinding is essential for unit movement in RTS games. Commonly used algorithm
 
 Holistic approaches aim to address the entire RTS AI challenge using a unified method. However, due to the complexity of RTS games, decompositional approaches are more practical. Some efforts have been made to integrate reasoning at multiple levels of abstraction.
 
-AI techniques in RTS games consists of a wide range of methods, each with its own strengths and weaknesses. Developers continue to explore and develop approaches to enhance AI performance and adaptability in these intricate and fast-paced game scenarios to increase the challenge and enjoyment of the games [[m+3]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
+AI techniques in RTS games consists of a wide range of methods, each with its own strengths and weaknesses. Developers continue to explore and develop approaches to enhance AI performance and adaptability in these intricate and fast-paced game scenarios to increase the challenge and enjoyment of the games [[12]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
 
 ## Game Mechanics of Night Keepers
 
@@ -305,23 +305,23 @@ There are six types of resources in the game. These are:
 
 Computer animation physics or game physics refer to the principles of physics applied within a simulation or video game, as well as the programming logic used to execute these principles. Game physics can vary in how closely they resemble real-world physics. In some cases, game physics aim to replicate real-world physics as accurately as possible to create a realistic experience for players or observers.
 
-Simulation physics consists of several components, including the physics engine, which is responsible for simulating Newtonian physics in the game's environment. Additionally, collision detection is employed to solve the challenge of determining when two or more physical objects in the game's environment intersect with one another [[n+3]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
+Simulation physics consists of several components, including the physics engine, which is responsible for simulating Newtonian physics in the game's environment. Additionally, collision detection is employed to solve the challenge of determining when two or more physical objects in the game's environment intersect with one another [[13]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
 
 ### Ragdoll Physics
 
-This is a technique used for procedural animation and simulation to depict a character's movement when they are killed. It involves representing the character's body as a set of rigid bones connected by joints. The simulation mimics how the body collapses when the character dies. To achieve more advanced and realistic physics in creature movement and collision interactions, it demands higher computational resources and a more precise simulation of solids, liquids, and hydrodynamics. The articulated systems that are modeled can then replicate the effects of a skeleton, muscles, tendons, and other physiological components [[n+4]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
+This is a technique used for procedural animation and simulation to depict a character's movement when they are killed. It involves representing the character's body as a set of rigid bones connected by joints. The simulation mimics how the body collapses when the character dies. To achieve more advanced and realistic physics in creature movement and collision interactions, it demands higher computational resources and a more precise simulation of solids, liquids, and hydrodynamics. The articulated systems that are modeled can then replicate the effects of a skeleton, muscles, tendons, and other physiological components [[14]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
 
 ### Collision Detection
 
-Collision detection is the process of identifying when two or more objects intersect with each other. It is a fundamental problem in computational geometry and finds practical applications in various computing domains, particularly in computer graphics, computer games, computer simulations, robotics, and computational physics [[n+5]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
+Collision detection is the process of identifying when two or more objects intersect with each other. It is a fundamental problem in computational geometry and finds practical applications in various computing domains, particularly in computer graphics, computer games, computer simulations, robotics, and computational physics [[15]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
 
 ### Projectile Motion
 
-Projectile motion is the type of motion observed when an object or particle, known as a projectile, is launched in a gravitational field, such as from the Earth's surface. It follows a curved trajectory influenced solely by gravity [[n+6]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references). 
+Projectile motion is the type of motion observed when an object or particle, known as a projectile, is launched in a gravitational field, such as from the Earth's surface. It follows a curved trajectory influenced solely by gravity [[16]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references). 
 
 ### Particle systems
 
-A particle system is a method in game physics, motion graphics, and computer graphics where numerous small sprites, 3D models, or graphic objects are employed to replicate complex and difficult-to-render phenomena. These phenomena often involve chaos, natural occurrences, or processes resulting from chemical reactions [[n+7]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
+A particle system is a method in game physics, motion graphics, and computer graphics where numerous small sprites, 3D models, or graphic objects are employed to replicate complex and difficult-to-render phenomena. These phenomena often involve chaos, natural occurrences, or processes resulting from chemical reactions [[17]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).
 
 ## GUI
 
@@ -345,36 +345,36 @@ Night Keepers stands out with its features that distinguish it from traditional 
 
 ## References
 
-[j] https://gamerhub.co.uk/gaming-industry-dominates-as-the-highest-grossing-entertainment-industry/#:~:text=To%20put%20that%20in%20perspective,much%20as%20the%20movie%20industry
+[1] https://gamerhub.co.uk/gaming-industry-dominates-as-the-highest-grossing-entertainment-industry/#:~:text=To%20put%20that%20in%20perspective,much%20as%20the%20movie%20industry
 
-[n] https://en.wikipedia.org/wiki/Real-time_strategy
+[2] https://waywardstrategy.com/2015/09/25/what-is-an-rts-game/
 
-[n+1] https://en.wikipedia.org/wiki/Strategy_video_game
+[3] https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=4634237
 
-[n+2] https://en.wikipedia.org/wiki/List_of_best-selling_PC_games
+[4] https://www.arm.com/glossary/gaming-engines
 
-[n+3] https://en.wikipedia.org/wiki/Game_physics
+[5] https://en.wikipedia.org/wiki/Game_engine
 
-[n+4] https://en.wikipedia.org/wiki/Ragdoll_physics
+[6] https://en.wikipedia.org/wiki/Real-time_strategy
 
-[n+5] https://en.wikipedia.org/wiki/Collision_detection
+[7] https://en.wikipedia.org/wiki/Strategy_video_game
 
-[n+6] https://en.wikipedia.org/wiki/Projectile_motion
+[8] https://en.wikipedia.org/wiki/List_of_best-selling_PC_games
 
-[n+7] https://en.wikipedia.org/wiki/Particle_system
+[9] https://ftw.usatoday.com/lists/best-rts-games
 
-[m] https://waywardstrategy.com/2015/09/25/what-is-an-rts-game/
+[10] https://www.arm.com/glossary/ai-in-gaming
 
-[m+1] https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=4634237
+[11] https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=03958c182d1203356726fc60c6804be27ea7ed3d
 
-[m+4] https://ftw.usatoday.com/lists/best-rts-games
+[12] https://www.cs.mun.ca/~dchurchill/pdf/ecgg15_chapter-rts_ai.pdf
 
-[m+2] https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=03958c182d1203356726fc60c6804be27ea7ed3d
+[13] https://en.wikipedia.org/wiki/Game_physics
 
-[m+3] https://www.cs.mun.ca/~dchurchill/pdf/ecgg15_chapter-rts_ai.pdf
+[14] https://en.wikipedia.org/wiki/Ragdoll_physics
 
-[k] https://www.arm.com/glossary/ai-in-gaming
+[15] https://en.wikipedia.org/wiki/Collision_detection
 
-[ğ] https://www.arm.com/glossary/gaming-engines
+[16] https://en.wikipedia.org/wiki/Projectile_motion
 
-[ğ+1] https://en.wikipedia.org/wiki/Game_engine
+[17] https://en.wikipedia.org/wiki/Particle_system

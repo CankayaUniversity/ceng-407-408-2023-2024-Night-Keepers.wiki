@@ -325,6 +325,8 @@ A particle system is a method in game physics, motion graphics, and computer gra
 
 ## Differences from other RTS games
 
+One key differentiator that sets our game apart from others is the emphasis on time management and resource gathering, which plays a crucial role in ensuring the player's survival. In our game, time is not just a concept but a tangible resource that players must use as efficiently as possible. The day-and-night cycle is not just for aesthetics; it is a fundamental element of gameplay. The core challenge in our game lies in the necessity to gather essential resources during the daylight hours to prepare for the inevitable nightfall. As the sun sets, a formidable and relentless enemy emerges, and being unprepared when darkness descends can be fatal. This unique dynamic forces players to strategize, plan, and make the most of their time during the day to secure the resources they need for a successful defense at night. Another key differentiator that sets our game apart from others is the emphasis on population management. It makes our game stand out from other games because the player has to protect every citizen of the city that the player built so that they won't lose them forever. The player also needs to decide how to distribute the current population to various jobs to get the most efficient outcome. 
+
 ## Conclusion
 
 ## References

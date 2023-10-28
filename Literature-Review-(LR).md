@@ -131,7 +131,7 @@ Real-time strategy (RTS) games have a rich history of evolution and development:
 | 9 | Age of Empires II: The Age of Kings | 2 million | Age of Empires | September 30, 1999 | Real-time strategy | Ensemble Studios / Microsoft |
 | 10 | Stronghold: Cursader | 2 million | Stronghold | July 31, 2002 | Real-time strategy | FireFly Studios / Take-Two Interactive / Gathering of Developers |
 
-![best_seller](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/86933017/0b8ae37c-b743-4a23-9fe3-cb49d7fa2a4c)[[n+2]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references)
+[[n+2]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references)
 
 #### Most Famous RTS games
 

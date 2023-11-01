@@ -32,6 +32,44 @@ This document serves as a critical reference for all stakeholders involved in th
 
 ## Overview of the Document
 
+**Title I: Document Information**
+References:
+List of external sources, articles, and references used in the SRS.
+
+Glossary:
+Definitions of key terms and concepts used throughout the document.
+
+**Title II: Introduction to the System**
+System Overview:
+A high-level introduction to the Night Keepers system.
+
+Function Properties:
+Key functions and properties of the Night Keepers system.
+
+User Classes Characteristics:
+Description of the different types of users and their characteristics.
+
+System Requirements:
+High-level requirements for creating the Night Keepers system.
+
+**Title III: Detailed Requirements**
+External Interface Requirements:
+Details about the system's interactions with external elements.
+
+Functional Requirements:
+A comprehensive list of functions and features required for Night Keepers.
+
+Performance Requirements:
+Specifications related to system performance and responsiveness.
+
+Software System Attributes:
+Attributes like reliability, maintainability, and security.
+
+Safety Requirements:
+Any specific safety considerations for the system.
+
+This structure provides a clear and organized outline for the SRS document, making it easy for stakeholders to navigate and understand the content.
+
 # Overall Description
 
 ## Product Perspective

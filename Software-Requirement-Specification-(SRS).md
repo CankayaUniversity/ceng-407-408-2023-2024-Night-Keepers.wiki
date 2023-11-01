@@ -34,7 +34,7 @@ In our project, we have multiple resources regions and places where strongholds 
 
 ## Overview of the Document
 
-**Title I: Document Information**
+#### **Title I: Document Information**
 
 References:
 List of external sources, articles, and references used in the SRS.
@@ -42,7 +42,7 @@ List of external sources, articles, and references used in the SRS.
 Glossary:
 Definitions of key terms and concepts used throughout the document.
 
-**Title II: Introduction to the System**
+#### **Title II: Introduction to the System**
 
 System Overview:
 A high-level introduction to the Night Keepers system.
@@ -56,7 +56,7 @@ Description of the different types of users and their characteristics.
 System Requirements:
 High-level requirements for creating the Night Keepers system.
 
-**Title III: Detailed Requirements**
+#### **Title III: Detailed Requirements**
 
 External Interface Requirements:
 Details about the system's interactions with external elements.

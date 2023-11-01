@@ -28,6 +28,8 @@ This document serves as a critical reference for all stakeholders involved in th
 
 ## Scope of This Project
 
+In our project, we have multiple resources regions and places where strongholds can be built on a 3D virtual plane. The aim is to develop and strengthen this village. This game project is a single-player game that is played against an AI. In Our project the user needs to survive with a day-night cycle according to risk/time management and decisions made. The difficulty of the game affects the number and statistics of enemies. AI's battle tactics varies depending on the user's development level or the tactics they apply. We will combine multiple engineering disciplines to address these applications. We will use the Unity artificial intelligence library and algorithms when designing the opponent's brain. In order to increase replayability, the map creation will use procedural algorithms to place recourses on the map plane. Our target audience in this project is players who love Real-Time Strategy games and want to test their survival skills. With user-oriented design and a successful management process, we are trying to provide an easy-to-learn gaming experience for new players.
+
 ## Glossary
 
 ## Overview of the Document

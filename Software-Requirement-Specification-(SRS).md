@@ -39,38 +39,38 @@ In our project, we have multiple resources regions and places where strongholds 
 **References:**
 List of external sources, articles, and references used in the SRS.
 
-Glossary:
+**Glossary:**
 Definitions of key terms and concepts used throughout the document.
 
 #### **Title II: Introduction to the System**
 
-System Overview:
+**System Overview:**
 A high-level introduction to the Night Keepers system.
 
-Function Properties:
+**Function Properties:**
 Key functions and properties of the Night Keepers system.
 
-User Classes Characteristics:
+**User Classes Characteristics:**
 Description of the different types of users and their characteristics.
 
-System Requirements:
+**System Requirements:**
 High-level requirements for creating the Night Keepers system.
 
 #### **Title III: Detailed Requirements**
 
-External Interface Requirements:
+**External Interface Requirements:**
 Details about the system's interactions with external elements.
 
-Functional Requirements:
+**Functional Requirements:**
 A comprehensive list of functions and features required for Night Keepers.
 
-Performance Requirements:
+**Performance Requirements:**
 Specifications related to system performance and responsiveness.
 
-Software System Attributes:
+**Software System Attributes:**
 Attributes like reliability, maintainability, and security.
 
-Safety Requirements:
+**Safety Requirements:**
 Any specific safety considerations for the system.
 
 # Overall Description

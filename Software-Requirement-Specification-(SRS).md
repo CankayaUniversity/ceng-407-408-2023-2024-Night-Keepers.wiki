@@ -36,7 +36,7 @@ In our project, we have multiple resources regions and places where strongholds 
 
 #### **Title I: Document Information**
 
-References:
+**References:**
 List of external sources, articles, and references used in the SRS.
 
 Glossary:

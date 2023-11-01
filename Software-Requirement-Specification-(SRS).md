@@ -73,8 +73,6 @@ Attributes like reliability, maintainability, and security.
 Safety Requirements:
 Any specific safety considerations for the system.
 
-This structure provides a clear and organized outline for the SRS document, making it easy for stakeholders to navigate and understand the content.
-
 # Overall Description
 
 ## Product Perspective

@@ -22,6 +22,10 @@ Night Keepers stands out in the world of RTS games by offering an engaging and d
 
 ## Purpose of This Document
 
+The purpose of this Software Requirements Specification (SRS) document is to comprehensively define and describe the key components and unique features of the Night Keepers real-time strategy (RTS) game project. This SRS outlines the intricate mechanics of the game, including time and resource management, building construction, unit production, and battle dynamics, with a particular focus on the innovative day and night cycle concept. It highlights the importance of population management as a distinct feature of Night Keepers, setting it apart from traditional RTS games.
+
+This document serves as a critical reference for all stakeholders involved in the development of Night Keepers, providing a clear and detailed understanding of the game's objectives, functionalities, and design principles. It acts as a foundation for the development team to create a unique and engaging gaming experience that will resonate with both novice and experienced players, capturing the enduring essence of the RTS genre.
+
 ## Scope of This Project
 
 ## Glossary

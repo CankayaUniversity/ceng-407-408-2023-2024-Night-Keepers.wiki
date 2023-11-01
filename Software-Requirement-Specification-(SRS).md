@@ -42,7 +42,7 @@ List of external sources, articles, and references used in the SRS.
 Glossary:
 Definitions of key terms and concepts used throughout the document.
 
-#### Title II: Introduction to the System
+#### **Title II: Introduction to the System**
 
 System Overview:
 A high-level introduction to the Night Keepers system.

@@ -16,6 +16,10 @@ Night Keepers, a unique addition to the real-time strategy (RTS) gaming genre, o
 
 In Night Keepers, the day and night cycle serves as a fundamental gameplay element, demanding players' strategic skills to efficiently gather resources during the day time to fortify their defences, upgrade their buildings, learn new technologies and train more units for the challenging night raids. This concept adds an distinct layer of complexity to the game, creating a captivating gaming experience for all types of users.
 
+Furthermore, the game's population management mechanics require players to protect every citizen of their city, making their decisions and strategies critical to the survival and prosperity of their stronghold and their people.
+
+Night Keepers stands out in the world of RTS games by offering an engaging and distinctive gameplay experience, combining  time-sensitive decisions, population management, and resource management to challenge players in a fresh way.
+
 ## Purpose of This Document
 
 The purpose of this Software Requirements Specification (SRS) document is to comprehensively define and describe the key components and unique features of the Night Keepers real-time strategy (RTS) game project. This SRS outlines the intricate mechanics of the game, including time and resource management, building construction, unit production, and battle dynamics, with a particular focus on the innovative day and night cycle concept. It highlights the importance of population management as a distinct feature of Night Keepers, setting it apart from traditional RTS games.

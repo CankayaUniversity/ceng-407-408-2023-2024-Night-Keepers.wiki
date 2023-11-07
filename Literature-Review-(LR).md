@@ -113,7 +113,7 @@ Real-time strategy (RTS) games have a rich history of evolution and development:
 * Some games introduced strategic control-point systems.
 * Others incorporated elements from different genres.
 
-#### MOBA Subgenre
+#### MOBA(Multiplayer Online Battle Arena) Subgenre
 
 * MOBA games originated as a subgenre of RTS but evolved to focus more on individual hero control and less on base management and unit production.
 * The RTS genre has evolved over time to cater to changing gaming preferences and technology, resulting in a diverse range of games within the genre [[7]](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Literature-Review-(LR)#references).

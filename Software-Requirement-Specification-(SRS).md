@@ -70,6 +70,9 @@ A comprehensive list of non functional requirements for Night Keepers.
 **Performance Requirements:**
 Specifications related to system performance and responsiveness.
 
+**Testing & Quality Assurance Requirements**
+Testing etc.
+
 **Software System Attributes:**
 Attributes like reliability, maintainability, and security.
 

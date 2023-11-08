@@ -70,7 +70,7 @@ A comprehensive list of non functional requirements for Night Keepers.
 **Performance Requirements:**
 Specifications related to system performance and responsiveness.
 
-**Testing & Quality Assurance Requirements**
+**Testing & Quality Assurance Requirements:**
 Testing etc.
 
 **Software System Attributes:**
@@ -89,11 +89,15 @@ In this section we will go through the main features and requirements of Night K
 
 # Requirements Specification
 
-## External Interface Requirements
+## User Interface Requirements
 
 ## Functional Requirements
 
+## Non Functional Requirements
+
 ## Performance Requirement
+
+## Testing & Quality Assurance
 
 ## Software System Attributes
 

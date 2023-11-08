@@ -58,11 +58,14 @@ High-level requirements for creating the Night Keepers system.
 
 #### **Title III: Detailed Requirements**
 
-**External Interface Requirements:**
+**User Interface Requirements:**
 Details about the system's interactions with external elements.
 
 **Functional Requirements:**
 A comprehensive list of functions and features required for Night Keepers.
+
+**Non Functional Requirements:**
+A comprehensive list of non functional requirements for Night Keepers.
 
 **Performance Requirements:**
 Specifications related to system performance and responsiveness.

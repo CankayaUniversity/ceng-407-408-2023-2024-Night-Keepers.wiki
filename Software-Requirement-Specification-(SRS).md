@@ -210,7 +210,7 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 
 * **Graphics:** GeForce GTX 1060 / AMD Radeon RX 480
 
-* **Storage:** 7 GB available space
+* **Storage:** 5 GB available space
 
 ## Testing & Quality Assurance
 

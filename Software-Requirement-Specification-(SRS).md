@@ -157,7 +157,7 @@ Night Keepers is positioned as a standalone real-time strategy (RTS) game, offer
 
 * Storage: 5 GB available space
 
-#### RECOMMENDED:
+#### Recommended:
 
 * Requires a 64-bit processor and operating system
 

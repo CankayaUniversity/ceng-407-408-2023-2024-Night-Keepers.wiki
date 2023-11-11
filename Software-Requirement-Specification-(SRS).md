@@ -157,6 +157,18 @@ Night Keepers is positioned as a standalone real-time strategy (RTS) game, offer
 
 * Storage: 5 GB available space
 
+#### RECOMMENDED:
+
+* Requires a 64-bit processor and operating system
+
+* Operating System: Windows 7, 8, 10 64-bit
+
+* Processor: Intel Core i5 7400 / AMD Ryzen 3 2300X
+
+* Memory: 8 GB RAM
+
+* Graphics: GeForce GTX 1060 / AMD Radeon RX 480
+
 ## Testing & Quality Assurance
 
 ## Software System Attributes

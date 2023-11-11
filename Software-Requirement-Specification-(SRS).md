@@ -137,6 +137,47 @@ Night Keepers is positioned as a standalone Real-Time Strategy (RTS) game, offer
 
 ## Functional Requirements
 
+### Game Initialization:
+
+When the game starts a level, the system starts a game session initialization process. This involves creating a grid based terrain with required recourse nodes on that grid procedurally, loading the player's progress, acquired resources, ensuring a seamless continuation of their previous sessions if there is any. The system also sets up the day and night cycle from the start or the previous sessions time if there was a session. When a level starts for the first time the system will act accordingly and provide the necessary recourses to the player for their start of the level such as enough wood and population to start building a base. Initialization system may also consider to show tutorials or not depending on the progress the user has made.
+
+### Daytime Resource Management:
+
+Players are supposed to gather an array of resources during the daytime phase. These include wood, stone, iron, and research points, all crucial for the construction and upgrading of various in-game structures. Wood, stone and iron can be gathered by building the corresponding gathering buildings near or on top of the corresponding resource nodes on the map.  Research points can be acquired by building special research buildings. All these buildings can be upgraded to gather more resources and has to be protected from the invaders to keep gathering them.
+
+### Building Construction:
+
+In the expansive world of Night Keepers, players are tasked with the critical responsibility of resource gathering during the daylight phase. The five essential resources— food, wood, stone, iron, and research points—serve as the lifeblood for the construction and enhancement of various in-game structures, forming the backbone of the city's development. To harness these vital resources, players must strategically position and construct specialized gathering buildings adjacent to or directly atop corresponding resource nodes scattered across the map. Each resource type has its dedicated gathering facility.
+
+### Unit Production:
+
+In the game, unit production revolves around three distinct unit types: Villagers, Workers, and Soldiers. Each of these unit types serves a unique and integral role contributing to various facets of the player's strategic objectives. Villagers are the foundation of the in-game society and ensuring the growth and development of the Population. Workers, on the other hand, are specialized in construction research and efficient resource extraction, ensuring a steady supply of crucial materials. Soldiers, the third unit type, play a crucial role in defending the community from external threats. Each type of unique soldier units possesses its own set of distinct attributes, strengths, and weaknesses, adding depth to the strategic choices players make.
+
+### Population Management:
+
+In the game, players wield absolute authority over their population. The core of this control lies in the Population Management system, a pivotal element of gameplay. This system offers players the dynamic flexibility to strategically assign the population to diverse tasks and structures directly impacting the efficiency. From resource collection to construction and research, these decisions play a critical role in ensuring optimal resource utilization.
+
+### Day and Night Cycle:
+
+The game introduces a dynamic day and night cycle, significantly impacting gameplay dynamics. Daytime primarily focuses on resource management and strategic planning, while nighttime transitions into intense battles against enemy forces.
+
+
+### Night Time Battle Mechanics:
+
+Just before night time begins in the game the player will be alerted by the next wave of enemies and where they will come from on the map. During night time battles, the player has the responsibility to position their units on the map. This includes deploying archers, war machines, and foot soldiers etc. strategically to fend off enemy attacks and defend their fortress. Nigh time battles start after the player is done deploying their troops and defences. The battles will play out like a simulation and the player will have no control over their units once the battle starts.
+
+### Unit AI Control:
+
+This system effectively guides unit forces using A* algorithm to locate and engage opponents during night time battles. Additionally, depending on the unit type they can prioritize different targets based on their location and type. Some  unit types might prioritize attacking buildings or directly at other units. Unit AI will decide what each unit on the battlefield will do according to their stats, position and preferences.
+
+### Victory Conditions:
+
+Players strive for victory by successfully defending their fortress throughout the challenging nighttime battles. The primary objective is to prevent the fortress from being besieged, achieving triumph in the face of formidable enemy assaults.
+
+### Technology Tree:
+
+To enhance strategic depth, the game incorporates a comprehensive technology tree. This feature empowers players to unlock new technologies and upgrades using accumulated research points, providing a sense of progression and diversifying gameplay possibilities.
+
 ## Non Functional Requirements
 
 ## Performance Requirement

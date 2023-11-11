@@ -177,6 +177,12 @@ Night Keepers is positioned as a standalone real-time strategy (RTS) game, offer
 
 ## Safety Requirement
 
+### Visual Health:
+
+* Recommend adequate lighting in the gaming environment to reduce eye strain.
+* Suggest adjusting screen brightness and contrast for optimal viewing conditions.
+* Recommended to take breaks and focus on distant objects to reduce eye fatigue.
+
 # References
 
 

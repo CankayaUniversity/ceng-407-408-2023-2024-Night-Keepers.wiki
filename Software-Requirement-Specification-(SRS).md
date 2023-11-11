@@ -89,45 +89,45 @@ Night Keepers is positioned as a standalone real-time strategy (RTS) game, offer
 
 ## User Characteristic
 
-### **User Profiles:**
+### **User Profiles**
 
-#### End-Users (Gamers):
+**End-Users (Gamers):**
 
 * Responsibilities: Engage in real-time strategy gameplay, manage resources, build armies, and strategize defenses.
 
 * Tasks: Resource gathering, unit production, construction, and participating in night battles.
 
-### **User Goals and Objectives:**
+### **User Goals and Objectives**
 
-#### End-Users (Gamers):
+**End-Users (Gamers):**
 
 * Goals: Successfully defend the fortress during night battles, accumulate resources, and progress through the game levels.
 
 * Objectives: Efficiently manage resources, build a formidable army, and strategize against AI-controlled enemy forces.
 
-### **Skills and Experience:**
+### **Skills and Experience**
 
-#### End-Users (Gamers):
+**End-Users (Gamers):**
 
 * Skills: Basic proficiency in real-time strategy gameplay, familiarity with resource management mechanics.
 
 * Experience: Varied, from novice to experienced RTS gamers.
 
-### **Preferred User Environment:**
+### **Preferred User Environment**
 
 * Hardware: Standard gaming PC devices.
 
 * Software: Compatibility with a major operating system (Windows).
 
-### **Frequency of Use:**
+### **Frequency of Use**
 
-* End-Users: Frequent use, depending on individual gaming habits.
+* Frequent use, depending on individual gaming habits.
 
-### **Cultural and Language Considerations:**
+### **Cultural and Language Considerations**
 
 * Support for only English language to cater to a diverse player base.
 
-### **Training and Documentation Needs:**
+### **Training and Documentation Needs**
 
 * User-friendly tutorials within the game.
 

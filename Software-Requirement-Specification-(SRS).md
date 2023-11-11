@@ -85,6 +85,8 @@ In this section we will go through the main features and requirements of Night K
 
 ## Product Perspective
 
+Night Keepers is positioned as a standalone real-time strategy (RTS) game, offering a unique and innovative gaming experience within the RTS genre. Developed for PC platform.
+
 ## User Characteristic
 
 # Requirements Specification

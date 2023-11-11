@@ -85,7 +85,7 @@ In this section, we will go through the main features and requirements of Night 
 
 ## Product Perspective
 
-Night Keepers is positioned as a standalone real-time strategy (RTS) game, offering a fun gaming experience. Developed for PCs, the game is designed to captivate an audience of strategy game fans. Night Keepers is a self-contained gaming product and does not require integration with external systems or dependencies. It operates independently on the PC platform, providing easy to access gaming experience for players. Night Keepers is optimized to run on a range of hardware configurations, ensuring accessibility for a large audience of users. Minimum and recommended hardware requirements are specified to guide players in achieving optimal performance based on their system capabilities.
+Night Keepers is positioned as a standalone Real-Time Strategy (RTS) game, offering a fun gaming experience. Developed for PCs, the game is designed to captivate an audience of strategy game fans. Night Keepers is a self-contained gaming product and does not require integration with external systems or dependencies. It operates independently on the PC platform, providing easy to access gaming experience for players. Night Keepers is optimized to run on a range of hardware configurations, ensuring accessibility for a large audience of users. Minimum and recommended hardware requirements are specified to guide players in achieving optimal performance based on their system capabilities.
 
 ## User Characteristic
 

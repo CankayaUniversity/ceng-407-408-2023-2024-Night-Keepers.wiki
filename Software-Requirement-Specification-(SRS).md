@@ -81,7 +81,7 @@ Any specific safety considerations for the system.
 
 # Overall Description
 
-In this section we will go through the main features and requirements of Night Keepers game project.
+In this section, we will go through the main features and requirements of Night Keepers game project.
 
 ## Product Perspective
 

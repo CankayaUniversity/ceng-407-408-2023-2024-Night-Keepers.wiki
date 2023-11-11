@@ -89,44 +89,47 @@ Night Keepers is positioned as a standalone real-time strategy (RTS) game, offer
 
 ## User Characteristic
 
-**User Profiles:**
+### **User Profiles:**
 
-End-Users (Gamers):
-Responsibilities: Engage in real-time strategy gameplay, manage resources, build armies, and strategize defenses.
-Tasks: Resource gathering, unit production, construction, and participating in night battles.
+#### End-Users (Gamers):
 
-**User Goals and Objectives:**
+* Responsibilities: Engage in real-time strategy gameplay, manage resources, build armies, and strategize defenses.
 
-End-Users (Gamers):
-Goals: Successfully defend the fortress during night battles, accumulate resources, and progress through the game levels.
-Objectives: Efficiently manage resources, build a formidable army, and strategize against AI-controlled enemy forces.
+* Tasks: Resource gathering, unit production, construction, and participating in night battles.
 
-**Skills and Experience:**
+### **User Goals and Objectives:**
 
-End-Users (Gamers):
-Skills: Basic proficiency in real-time strategy gameplay, familiarity with resource management mechanics.
-Experience: Varied, from novice to experienced RTS gamers.
+#### End-Users (Gamers):
 
-**Accessibility Requirements:**
+* Goals: Successfully defend the fortress during night battles, accumulate resources, and progress through the game levels.
 
-Night Keepers should support common accessibility features, ensuring that players with disabilities can fully participate in the gaming experience.
+* Objectives: Efficiently manage resources, build a formidable army, and strategize against AI-controlled enemy forces.
 
-**Preferred User Environment:**
+### **Skills and Experience:**
 
-Hardware: Standard gaming PC devices.
-Software: Compatibility with a major operating system (Windows).
+#### End-Users (Gamers):
 
-**Frequency of Use:**
+* Skills: Basic proficiency in real-time strategy gameplay, familiarity with resource management mechanics.
 
-End-Users: Frequent use, depending on individual gaming habits.
+* Experience: Varied, from novice to experienced RTS gamers.
 
-**Cultural and Language Considerations:**
+### **Preferred User Environment:**
 
-Support for only English language to cater to a diverse player base.
+* Hardware: Standard gaming PC devices.
 
-**Training and Documentation Needs:**
+* Software: Compatibility with a major operating system (Windows).
 
-User-friendly tutorials within the game.
+### **Frequency of Use:**
+
+* End-Users: Frequent use, depending on individual gaming habits.
+
+### **Cultural and Language Considerations:**
+
+* Support for only English language to cater to a diverse player base.
+
+### **Training and Documentation Needs:**
+
+* User-friendly tutorials within the game.
 
 # Requirements Specification
 

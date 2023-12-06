@@ -279,8 +279,21 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Primary Actor | User |
 | Secondary Actor | System |
 | Description | This use case represents the player's interaction with the game interface to produce soldiers, vehicles, or other types of troops as well as workers units in his own castle. Producing units is crucial to developing the castle, strengthening the player's army, and preparing for potential night enemy attacks. |
-| Main Flow | • The player accesses the unit production menu or interface.<br />• The player chooses the specific type of unit they want to produce.<br />• The game system checks whether the player has sufficient resources (e.g. minerals, currency) to initiate unit production.<br />• If resources are available, the system drops the required resources from the player's inventory.<br />• The system starts the unit production process by displaying a progress indicator or timer.<br />• Once the production process is completed, the new unit becomes available to the player. |
+| Main Flow | • The player accesses the unit production menu or interface.<br />• The player chooses the specific type of unit they want to produce.<br />• The game system checks whether the player has sufficient resources to initiate unit production.<br />• If resources are available, the system drops the required resources from the player's inventory.<br />• The system starts the unit production process by displaying a progress indicator or timer.<br />• Once the production process is completed, the new unit becomes available to the player. |
 | Alternative Flow | If the player does not have enough resources, the system notifies the player and prevents the production process from starting. |
+| Special Requirements | The player must be in the daytime phase of the game. |
+| Related Use Cases | Example... |
+
+* #### Upgrade Unit Use Case Description
+
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-06, Upgrade Unit |
+| Primary Actor | User |
+| Secondary Actor | System |
+| Description | This use case represents the player's interaction with the game interface to upgrade existing units in their castle. Upgrading units increases their efficiency and is essential to maintaining a powerful and effective experience. |
+| Main Flow | • The player accesses the unit upgrade menu or interface.<br />• The player chooses the specific type of unit they want to upgrade.<br />• The game system checks whether the selected unit is eligible for upgrade and whether the player has sufficient  resources.<br />• If the unit is suitable and the resources are available, the system deducts the necessary upgrade resources from the player's inventory.<br />• The system initiates the unit upgrade process by displaying a progress indicator or timer.<br />• Once the upgrade process is complete, the selected unit gains enhanced attributes or abilities. |
+| Alternative Flow | If the selected unit is not eligible for an upgrade or the player lacks the necessary resources. |
 | Special Requirements | The player must be in the daytime phase of the game. |
 | Related Use Cases | Example... |
 

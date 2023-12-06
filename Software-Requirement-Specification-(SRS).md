@@ -247,8 +247,6 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 
 * **Storage:** 5 GB available space
 
-## Testing & Quality Assurance
-
 ## Software System Attributes
 
 ## Safety Requirement

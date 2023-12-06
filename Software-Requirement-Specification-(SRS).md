@@ -249,6 +249,10 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 
 ## Software System Attributes
 
+### Usability
+
+* The game will be user-friendly and provide an intuitive interface for players of varying skill levels.
+
 ### Security
 
 * Because there is no personal information collected or kept of the user, there are no security constraints.

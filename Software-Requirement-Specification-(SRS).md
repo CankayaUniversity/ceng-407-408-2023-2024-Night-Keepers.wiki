@@ -216,14 +216,15 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 ![Blank_diagram_1](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/83227273/6d5bd46c-a860-46ee-9bee-3642e618adda)
 
 ## Software System Attributes
-
-|Performance| 11 million | StarCraft   | March 31, 1998 | Real-Time Strategy | Blizzard Entertainment |
-|Usability| 6 million | StarCraft | July 27, 2010 | Real-Time Strategy | Blizzard Entertainment |
-|Adaptability| 4 million | Warhammer  | September 20, 2014 | Real-Time Strategy | Relic Entertainment / THQ |
-|Consistency| 3 million | Command & Conquer | August 31, 1995 | Real-Time Strategy | Westwood Studios / Virgin Interactive / Electronic Arts |
-|Security| 3 million | N/A | October 31, 1996 | Real-Time Strategy | Westwood Studios / Virgin Interactive |
-|Portability| 3 million | Age of Empires | October 15, 1997 | Real-Time Strategy | Ensemble Studios / Microsoft |
-|Scalability| 3 million | Warcraft | July 3, 2002 | Real-Time Strategy | Blizzard Entertainment / Sierra Entertainment / Capcom |
+| Attributes | Description |
+| --- | --- |
+| Performance | Blizzard Entertainment |
+| Usability | Blizzard Entertainment |
+| Adaptability | Relic Entertainment / THQ |
+| Consistency | Westwood Studios / Virgin Interactive / Electronic Arts |
+| Security | Westwood Studios / Virgin Interactive |
+| Portability | Ensemble Studios / Microsoft |
+| Scalability | Blizzard Entertainment / Sierra Entertainment / Capcom |
 
 ### Performance
 

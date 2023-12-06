@@ -263,12 +263,25 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Elements | Details |
 | --- | --- |
 | ID and Name | UC-04, Destroy Building |
-| Primary Actor | System|
-| Secondary Actor | None|
+| Primary Actor | System |
+| Secondary Actor | None |
 | Description | This use case represents the automated process triggered by the Enemy AI when launching an attack on a building. The attack results in the destruction of the targeted building, impacting the player's strategic resources and overall defence. |
 | Main Flow | • The Enemy AI selects a target building for attack.<br />• The attack is initiated.<br />• Once the enough dame taken by the building, the targeted building is destroyed. |
 | Alternative Flow | If the player successfully defends the building, the attack is repelled. The targeted building remains intact, and the player retains its benefits. |
 | Special Requirements | The player must be in the night-time phase of the game. |
+| Related Use Cases | Example... |
+
+* #### Produce Unit Use Case Description
+
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-05, Produce Unit |
+| Primary Actor | User |
+| Secondary Actor | System |
+| Description | This use case represents the player's interaction with the game interface to produce soldiers, vehicles, or other types of troops as well as workers units in his own castle. Producing units is crucial to developing the castle, strengthening the player's army, and preparing for potential night enemy attacks. |
+| Main Flow | • The player accesses the unit production menu or interface.<br />• The player chooses the specific type of unit they want to produce.<br />• The game system checks whether the player has sufficient resources (e.g. minerals, currency) to initiate unit production.<br />• If resources are available, the system drops the required resources from the player's inventory.<br />• The system starts the unit production process by displaying a progress indicator or timer.<br />• Once the production process is completed, the new unit becomes available to the player. |
+| Alternative Flow | If the player does not have enough resources, the system notifies the player and prevents the production process from starting. |
+| Special Requirements | The player must be in the daytime phase of the game. |
 | Related Use Cases | Example... |
 
 | Elements | Details |

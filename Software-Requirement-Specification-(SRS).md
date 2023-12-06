@@ -217,23 +217,36 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 
 | Elements | Details |
 | --- | --- |
-| ID and Name | UC-1, Place Building |
+| ID and Name | UC-01, Place Building |
 | Primary Actor | User |
 | Secondary Actor | System |
 | Description | This use case represents the player's interaction with the game interface to construct various types of buildings within their fortress during the daytime. The action is crucial for resource gathering, unit production, defence, and overall strategic planning. |
 | Main Flow | • The player accesses the building menu or interface.<br />• The player selects a specific building type they want to construct.<br />• The game interface switches to building placement mode.<br />• The player can freely navigate the camera to choose the desired location.<br />• The player clicks or taps on the chosen location to initiate the building placement.<br />• The resources needed for the building reduced from the players over all recourses. |
 | Alternative Flow | • If the selected location for building placement is invalid, the system notifies the player.<br />• If the player doesn't have the needed resource, the system notifies the player.  |
 | Special Requirements | • The player must have sufficient resources for the selected building.<br />• The player must be in the daytime phase of the game for specific buildings. |
+| Related Use Cases | Example... |
 
 | Elements | Details |
 | --- | --- |
-| ID and Name | UC-002, Remove Building |
+| ID and Name | UC-02, Remove Building |
 | Primary Actor | User |
 | Secondary Actor | System |
 | Description | This use case represents the player's interaction with the game interface to remove or dismantle a previously constructed building within their fortress. Removing a building is a strategic decision that allows the player to adjust their fortress layout or repurpose resources. |
 | Main Flow | • The player accesses the building management menu or interface.<br />• The player selects a specific building they want to remove.<br />• The game system presents a confirmation prompt to ensure the player's intent to remove the selected building.<br />• The system refunds a portion of the resources invested in the construction of the selected building.<br />• Once the dismantling time elapses, the building is successfully removed from the fortress.|
 | Alternative Flow | If the selected building is currently under construction or upgrade, the system notifies the player that removal is not possible at the moment. |
 | Special Requirements | The player must be in the daytime phase of the game. |
+| Related Use Cases | Example... |
+
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-03, Upgrade Building |
+| Primary Actor | User |
+| Secondary Actor | System |
+| Description | This use case represents the player's interaction with the game interface to upgrade an existing building within their fortress. Upgrading a building enhances its capabilities, providing the player with advanced features, increased efficiency, or additional benefits. |
+| Main Flow | • The player accesses the building management menu or interface.<br />• The player selects a specific building they want to remove.<br />• The game system presents a confirmation prompt to ensure the player's intent to remove the selected building.<br />• The system refunds a portion of the resources invested in the construction of the selected building.<br />• Once the dismantling time elapses, the building is successfully removed from the fortress.|
+| Alternative Flow | If the selected building is currently under construction or upgrade, the system notifies the player that removal is not possible at the moment. |
+| Special Requirements | The player must be in the daytime phase of the game. |
+| Related Use Cases | Example... |
 
 | Elements | Details |
 | --- | --- |

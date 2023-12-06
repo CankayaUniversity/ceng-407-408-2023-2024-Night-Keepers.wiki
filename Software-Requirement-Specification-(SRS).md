@@ -132,6 +132,12 @@ Night Keepers is positioned as a standalone Real-Time Strategy (RTS) game, offer
 
 ## User Interface Requirements
 
+### General UI Principles
+
+* The UI shall prioritize simplicity and user-friendliness to be clear to understand for players. Clear and key design principles will be applied throughout all UI components.
+* The UI elements across different in-game scenes, including the main menu, research tree, options menu, Heads-Up Display (HUD), and building interface, will maintain a consistent design language for a cohesive visual experience.
+* The UI will be responsive to different screen sizes and resolutions, ensuring an optimal viewing and interaction experience across a range of devices.
+
 ## Functional Requirements
 
 ### Game Initialization:

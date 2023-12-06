@@ -310,15 +310,19 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Special Requirements | This use case is specific to night-time attacks initiated by the enemy. Player units cannot be destroyed by the player; destruction is solely at the hands of the enemy AI.  |
 | Related Use Cases | Example... |
 
+* #### Gain Resource Use Case Description
+
 | Elements | Details |
 | --- | --- |
-| ID and Name | Example... |
-| Primary Actor | Example... |
-| Secondary Actor | Example... |
-| Description | Example... |
-| Main Flow | Example... |
-| Alternative Flow | Example... |
-| Special Requirements | Example... |
+| ID and Name | UC-08, Gain Resource |
+| Primary Actor | System |
+| Secondary Actor | None |
+| Description | This use case represents the player's action of gathering resources from various nodes on the game map. Resources are essential for building structures, producing units, and upgrading existing buildings. |
+| Main Flow | • The gathered resources are added to the player's over all resources. |
+| Alternative Flow | If any of the resource capacity is full, Player can't gather any further recourses. |
+| Special Requirements | The player must be in the daytime phase of the game.  |
+| Related Use Cases | Example... |
+
 
 ## Software System Attributes
 | Attributes | Description |

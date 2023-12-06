@@ -134,7 +134,7 @@ Night Keepers is positioned as a standalone Real-Time Strategy (RTS) game, offer
 
 ### General UI Principles
 
-* The UI shall prioritize simplicity and user-friendliness to be clear to understand for players. Clear and key design principles will be applied throughout all UI components.
+* The UI should prioritize simplicity and user-friendliness to be clear to understand for players. Clear and key design principles will be applied throughout all UI components.
 * The UI elements across different in-game scenes, including the main menu, research tree, options menu, Heads-Up Display (HUD), and building interface, will maintain a consistent design language for a cohesive visual experience.
 * The UI will be responsive to different screen sizes and resolutions, ensuring an optimal viewing and interaction experience across a range of devices.
 
@@ -220,9 +220,8 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | ID and Name | UC-1, Place Building |
 | Primary Actor | User |
 | Secondary Actor | System |
-| Description | This use case represents the player's interaction with the game interface to construct various types of buildings within their fortress during the daytime. The action is crucial for resource gathering, unit production, defense, and overall strategic planning. |
-| Main Flow | * The player accesses the building menu or interface. * The player selects a specific building type they want to construct. * The game interface switches to building placement mode. * The player can freely navigate the camera to choose the desired location.
-* The player clicks or taps on the chosen location to initiate the building placement. * The resources needed for the building reduced from the players over all recources. |
+| Description | This use case represents the player's interaction with the game interface to construct various types of buildings within their fortress during the daytime. The action is crucial for resource gathering, unit production, defence, and overall strategic planning. |
+| Main Flow | 1. The player accesses the building menu or interface. 2. The player selects a specific building type they want to construct. 3. The game interface switches to building placement mode. 4. The player can freely navigate the camera to choose the desired location. 5. The player clicks or taps on the chosen location to initiate the building placement. 6. The resources needed for the building reduced from the players over all recourses. |
 | Alternative Flow | * If the selected location for building placement is invalid, the system notifies the player. * If the player doesn't have the needed resource, the system notifies the player.  |
 | Special Requirements | * The player must have sufficient resources for the selected building. * The player must be in the daytime phase of the game for specific buildings. |
 

@@ -165,7 +165,7 @@ Night Keepers is positioned as a standalone Real-Time Strategy (RTS) game, offer
 
 ### Options Menu Interface
 
-* The options menu will include settings for graphics and sound volume options for players to change depending on their needs.
+* The options menu will include settings for graphics and sound volume options for players to change depending on their priorities.
 
 ## Functional Requirements
 

@@ -215,6 +215,9 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 ![Blank_diagram_4](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/83227273/5f62c75c-3c0f-44fd-a59c-cb048b7c27a9)
 ![Blank_diagram_1](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/83227273/6d5bd46c-a860-46ee-9bee-3642e618adda)
 
+### Use Case Descriptions
+
+#### Place Building Use Case Description
 
 | Elements | Details |
 | --- | --- |
@@ -227,6 +230,8 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Special Requirements | • The player must have sufficient resources for the selected building.<br />• The player must be in the daytime phase of the game for specific buildings. |
 | Related Use Cases | Example... |
 
+#### Remove Building Use Case Description
+
 | Elements | Details |
 | --- | --- |
 | ID and Name | UC-02, Remove Building |
@@ -237,6 +242,8 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Alternative Flow | If the selected building is currently under construction or upgrade, the system notifies the player that removal is not possible at the moment. |
 | Special Requirements | The player must be in the daytime phase of the game. |
 | Related Use Cases | Example... |
+
+#### Upgrade Building Use Case Description
 
 | Elements | Details |
 | --- | --- |
@@ -249,15 +256,17 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Special Requirements | The player must be in the daytime phase of the game. |
 | Related Use Cases | Example... |
 
+#### Destroy Building Use Case Description
+
 | Elements | Details |
 | --- | --- |
-| ID and Name | UC-03, Upgrade Building |
+| ID and Name | UC-04, Destroy Building |
 | Primary Actor | System|
 | Secondary Actor | None|
 | Description | This use case represents the automated process triggered by the Enemy AI when launching an attack on a building. The attack results in the destruction of the targeted building, impacting the player's strategic resources and overall defence. |
-| Main Flow | • The player accesses the building management menu or interface.<br />• The player selects a specific building they want to upgrade.<br />• The resources needed for the building reduced from the players over all recourses.<br />• Once the upgrade time elapses, the building is successfully upgraded to the next level. |
-| Alternative Flow | If the selected building is currently under construction or upgrade, the system notifies the player that removal is not possible at the moment. |
-| Special Requirements | The player must be in the daytime phase of the game. |
+| Main Flow | • The Enemy AI selects a target building for attack.<br />• The attack is initiated.<br />• Once the enough dame taken by the building, the targeted building is destroyed. |
+| Alternative Flow | If the player successfully defends the building, the attack is repelled. The targeted building remains intact, and the player retains its benefits. |
+| Special Requirements | The player must be in the night-time phase of the game. |
 | Related Use Cases | Example... |
 
 | Elements | Details |

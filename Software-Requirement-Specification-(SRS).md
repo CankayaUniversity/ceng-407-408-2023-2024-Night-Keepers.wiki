@@ -307,7 +307,7 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Description | This use case represents the scenario when the enemy AI destroys military units or buildings within the player's castle. Units can be destroyed by the enemy during night attacks and the player must adapt his defensive strategy against such threats. |
 | Main Flow | • The game system triggers night attacks launched by enemy AI.<br />• The enemy AI selects specific military units or buildings in the player's castle as targets for destruction and selected units are fighting enemy forces.<br />• If the player's units are overwhelmed the targeted units are destroyed. |
 | Alternative Flow | If the player's units successfully repel the enemy attack, no destruction occurs. |
-| Special Requirements | This use case is specific to night-time attacks initiated by the enemy. Player units cannot be destroyed by the player; destruction is solely at the hands of the enemy AI.  |
+| Special Requirements | This use case is specific to night-time attacks initiated by the enemy. |
 | Related Use Cases | Example... |
 
 * #### Gain Resource Use Case Description
@@ -333,6 +333,19 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Description | This use case represents the player's interaction with the game interface to acquire and apply new technological advancements. Gaining new technology provides the player with access to new features or improved capabilities. |
 | Main Flow | • The player accesses the technology research menu or interface.<br />• The player selects a specific technology tree or category they want to explore.<br />• The system displays available technologies within the selected category, indicating their resource requirements.<br />• The player chooses a particular technology to research and invests the required resources.<br />• Once the research is complete, the new technology becomes available for application. |
 | Alternative Flow | If the player lacks the required resources for a chosen technology, the system notifies them and prompts resource acquisition before allowing research initiation. |
+| Special Requirements | The player must be in the daytime phase of the game. |
+| Related Use Cases | Example... |
+
+* ####  Assign Role Use Case Description
+
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-xx, Assign Role |
+| Primary Actor | User |
+| Secondary Actor | System |
+| Description | This use case represents the player's interaction with the game interface to assign specific roles or responsibilities to units within their fortress. Assigning roles is crucial for optimizing resource management and strengthening the fortress's overall strategy. |
+| Main Flow | • The player accesses the role assignment menu or interface.<br />• The player selects a specific type of military unit or worker they want to assign a role to.<br />• The game system presents a list of available roles or responsibilities that the selected unit can undertake.<br />• The player chooses a role from the list and confirms the assignment.<br />• The assigned unit adapts its behaviour and actions based on the designated role. |
+| Alternative Flow | If the selected unit is currently engaged in a specific activity (e.g., construction, resource gathering), the system notifies the player that reassignment is not possible until the current task is completed. |
 | Special Requirements | The player must be in the daytime phase of the game. |
 | Related Use Cases | Example... |
 

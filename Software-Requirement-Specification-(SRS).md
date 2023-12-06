@@ -215,6 +215,7 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 ![Blank_diagram_4](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/83227273/5f62c75c-3c0f-44fd-a59c-cb048b7c27a9)
 ![Blank_diagram_1](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/83227273/6d5bd46c-a860-46ee-9bee-3642e618adda)
 
+
 | Elements | Details |
 | --- | --- |
 | ID and Name | UC-01, Place Building |
@@ -243,6 +244,17 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Primary Actor | User |
 | Secondary Actor | System |
 | Description | This use case represents the player's interaction with the game interface to upgrade an existing building within their fortress. Upgrading a building enhances its capabilities, providing the player with advanced features, increased efficiency, or additional benefits. |
+| Main Flow | • The player accesses the building management menu or interface.<br />• The player selects a specific building they want to upgrade.<br />• The resources needed for the building reduced from the players over all recourses.<br />• Once the upgrade time elapses, the building is successfully upgraded to the next level. |
+| Alternative Flow | If the selected building is currently under construction or upgrade, the system notifies the player that removal is not possible at the moment. |
+| Special Requirements | The player must be in the daytime phase of the game. |
+| Related Use Cases | Example... |
+
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-03, Upgrade Building |
+| Primary Actor | System|
+| Secondary Actor | None|
+| Description | This use case represents the automated process triggered by the Enemy AI when launching an attack on a building. The attack results in the destruction of the targeted building, impacting the player's strategic resources and overall defence. |
 | Main Flow | • The player accesses the building management menu or interface.<br />• The player selects a specific building they want to upgrade.<br />• The resources needed for the building reduced from the players over all recourses.<br />• Once the upgrade time elapses, the building is successfully upgraded to the next level. |
 | Alternative Flow | If the selected building is currently under construction or upgrade, the system notifies the player that removal is not possible at the moment. |
 | Special Requirements | The player must be in the daytime phase of the game. |

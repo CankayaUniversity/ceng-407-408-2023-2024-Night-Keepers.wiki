@@ -323,6 +323,18 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Special Requirements | The player must be in the daytime phase of the game.  |
 | Related Use Cases | Example... |
 
+* ####  Gain New Technology Use Case Description
+
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-10, Gain Resource |
+| Primary Actor | User |
+| Secondary Actor | System |
+| Description | This use case represents the player's interaction with the game interface to acquire and apply new technological advancements. Gaining new technology provides the player with access to new features or improved capabilities. |
+| Main Flow | • The player accesses the technology research menu or interface.<br />• The player selects a specific technology tree or category they want to explore.<br />• The system displays available technologies within the selected category, indicating their resource requirements.<br />• The player chooses a particular technology to research and invests the required resources.<br />• Once the research is complete, the new technology becomes available for application. |
+| Alternative Flow | If the player lacks the required resources for a chosen technology, the system notifies them and prompts resource acquisition before allowing research initiation. |
+| Special Requirements | The player must be in the daytime phase of the game. Sufficient resources corresponding to the chosen technology must be available. |
+| Related Use Cases | Example... |
 
 ## Software System Attributes
 | Attributes | Description |

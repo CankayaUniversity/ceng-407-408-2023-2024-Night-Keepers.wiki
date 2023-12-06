@@ -254,8 +254,7 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 
 # References
 
-
-
+We used IEEE Std 830™-1998(R2009) Recommended Practice for Software Requirements Specifications.
 
 
 

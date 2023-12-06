@@ -217,6 +217,14 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 
 ## Software System Attributes
 
+|Performance| 11 million | StarCraft   | March 31, 1998 | Real-Time Strategy | Blizzard Entertainment |
+|Usability| 6 million | StarCraft | July 27, 2010 | Real-Time Strategy | Blizzard Entertainment |
+|Adaptability| 4 million | Warhammer  | September 20, 2014 | Real-Time Strategy | Relic Entertainment / THQ |
+|Consistency| 3 million | Command & Conquer | August 31, 1995 | Real-Time Strategy | Westwood Studios / Virgin Interactive / Electronic Arts |
+|Security| 3 million | N/A | October 31, 1996 | Real-Time Strategy | Westwood Studios / Virgin Interactive |
+|Portability| 3 million | Age of Empires | October 15, 1997 | Real-Time Strategy | Ensemble Studios / Microsoft |
+|Scalability| 3 million | Warcraft | July 3, 2002 | Real-Time Strategy | Blizzard Entertainment / Sierra Entertainment / Capcom |
+
 ### Performance
 
 * The game should run smoothly with acceptable response times, even during resource-intensive tasks.

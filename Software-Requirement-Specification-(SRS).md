@@ -215,38 +215,6 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 ![Blank_diagram_1](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/83227273/6d5bd46c-a860-46ee-9bee-3642e618adda)
 ![Blank_diagram_4](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/83227273/5f62c75c-3c0f-44fd-a59c-cb048b7c27a9)
 
-## Performance Requirement
-
-### Windows
-
-#### Minimum Requirements:
-
-* 64-bit processor and operating system required
-
-* **Operating System:** Windows 7, 8, 10 64-bit
-
-* **Processor:** Intel Core i5 6400 / AMD X8 FX-8300
-
-* **Memory:** 6 GB RAM
-
-* **Graphics:** GeForce GTX 960 / AMD Radeon R9 280
-
-* **Storage:** 5 GB available space
-
-#### Recommended:
-
-* Requires a 64-bit processor and operating system
-
-* **Operating System:** Windows 7, 8, 10 64-bit
-
-* **Processor:** Intel Core i5 7400 / AMD Ryzen 3 2300X
-
-* **Memory:** 8 GB RAM
-
-* **Graphics:** GeForce GTX 1060 / AMD Radeon RX 480
-
-* **Storage:** 5 GB available space
-
 ## Software System Attributes
 
 ### Usability

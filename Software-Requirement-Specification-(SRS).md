@@ -323,11 +323,24 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Special Requirements | The player must be in the daytime phase of the game.  |
 | Related Use Cases | Example... |
 
+* #### Spend Resource Use Case Description
+
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-09, Spend Resource |
+| Primary Actor | System |
+| Secondary Actor | None |
+| Description | This use case represents the system's spend resources on various in-game activities, such as constructing buildings, recruiting units, or researching technologies. Spending resources is essential for the development. |
+| Main Flow | • The spend resources are decreased from the player's over all resources. |
+| Alternative Flow | If there are not enough resources, the resource can not be used. |
+| Special Requirements | The player must be in the daytime phase of the game. |
+| Related Use Cases | Example... |
+
 * ####  Gain New Technology Use Case Description
 
 | Elements | Details |
 | --- | --- |
-| ID and Name | UC-10, Gain Resource |
+| ID and Name | UC-10, Gain New Technology |
 | Primary Actor | User |
 | Secondary Actor | System |
 | Description | This use case represents the player's interaction with the game interface to acquire and apply new technological advancements. Gaining new technology provides the player with access to new features or improved capabilities. |
@@ -336,18 +349,6 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Special Requirements | The player must be in the daytime phase of the game. |
 | Related Use Cases | Example... |
 
-* ####  Assign Role Use Case Description
-
-| Elements | Details |
-| --- | --- |
-| ID and Name | UC-xx, Assign Role |
-| Primary Actor | User |
-| Secondary Actor | System |
-| Description | This use case represents the player's interaction with the game interface to assign specific roles or responsibilities to units within their fortress. Assigning roles is crucial for optimizing resource management and strengthening the fortress's overall strategy. |
-| Main Flow | • The player accesses the role assignment menu or interface.<br />• The player selects a specific type of military unit or worker they want to assign a role to.<br />• The game system presents a list of available roles or responsibilities that the selected unit can undertake.<br />• The player chooses a role from the list and confirms the assignment.<br />• The assigned unit adapts its behaviour and actions based on the designated role. |
-| Alternative Flow | If the selected unit is currently engaged in a specific activity (e.g., construction, resource gathering), the system notifies the player that reassignment is not possible until the current task is completed. |
-| Special Requirements | The player must be in the daytime phase of the game. |
-| Related Use Cases | Example... |
 
 ## Software System Attributes
 | Attributes | Description |

@@ -231,7 +231,6 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 
 ### Scalability
 
-* There is no scalability requirement the system has only a single user.
 * The architecture should be built in such a way that it is easy to update the game.
 
 ## Safety Requirement

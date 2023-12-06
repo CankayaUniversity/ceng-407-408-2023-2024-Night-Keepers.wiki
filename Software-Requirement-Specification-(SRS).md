@@ -249,6 +249,18 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 
 ## Software System Attributes
 
+### Security
+
+* Because there is no personal information collected or kept of the user, there are no security constraints.
+
+### Portability
+
+* Because the system will be developed on computer environment, it can work only on computer environment.
+
+### Scalability
+
+* There is no scalability requirement the system has only a single user.
+
 ## Safety Requirement
 
 ### Visual Health:

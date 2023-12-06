@@ -217,6 +217,10 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 
 ## Software System Attributes
 
+### Performance
+
+* The game should run smoothly with acceptable response times, even during resource-intensive tasks.
+
 ### Usability
 
 * The game will be user-friendly and provide an intuitive interface for players of varying skill levels.

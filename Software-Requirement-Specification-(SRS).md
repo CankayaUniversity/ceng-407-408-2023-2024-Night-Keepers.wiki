@@ -221,12 +221,8 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Primary Actor | User |
 | Secondary Actor | System |
 | Description | This use case represents the player's interaction with the game interface to construct various types of buildings within their fortress during the daytime. The action is crucial for resource gathering, unit production, defense, and overall strategic planning. |
-| Main Flow | * The player accesses the building menu or interface.
-* The player selects a specific building type they want to construct.
-* The game interface switches to building placement mode.
-* The player can freely navigate the camera to choose the desired location.
-* The player clicks or taps on the chosen location to initiate the building placement.
-* The resources needed for the building reduced from the players over all recources. |
+| Main Flow | * The player accesses the building menu or interface. * The player selects a specific building type they want to construct. * The game interface switches to building placement mode. * The player can freely navigate the camera to choose the desired location.
+* The player clicks or taps on the chosen location to initiate the building placement. * The resources needed for the building reduced from the players over all recources. |
 | Alternative Flow | * If the selected location for building placement is invalid, the system notifies the player. * If the player doesn't have the needed resource, the system notifies the player.  |
 | Special Requirements | * The player must have sufficient resources for the selected building. * The player must be in the daytime phase of the game for specific buildings. |
 

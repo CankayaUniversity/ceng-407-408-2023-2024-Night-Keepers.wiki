@@ -138,6 +138,12 @@ Night Keepers is positioned as a standalone Real-Time Strategy (RTS) game, offer
 * The UI elements across different in-game scenes, including the main menu, research tree, options menu, Heads-Up Display (HUD), and building interface, will maintain a consistent design language for a cohesive visual experience.
 * The UI will be responsive to different screen sizes and resolutions, ensuring an optimal viewing and interaction experience across a range of devices.
 
+### ### Resource Display Interface
+
+* The HUD will be used prominently display essential resources, including but not limited to Wood, Stone, Iron, Research Points, Food, and Population.
+* Resource indicators should be strategically placed for easy visibility without obstructing critical gameplay elements.
+* Resource values will be used update in real-time, providing players with immediate feedback on their in-game assets.
+
 ## Functional Requirements
 
 ### Game Initialization:

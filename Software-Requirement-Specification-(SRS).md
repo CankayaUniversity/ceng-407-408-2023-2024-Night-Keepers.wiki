@@ -178,8 +178,6 @@ Players strive for victory by successfully defending their fortress throughout t
 
 To enhance strategic depth, the game incorporates a comprehensive technology tree. This feature empowers players to unlock new technologies and upgrades using accumulated research points, providing a sense of progression and diversifying gameplay possibilities.
 
-## Non Functional Requirements
-
 ## Performance Requirement
 
 ### Windows

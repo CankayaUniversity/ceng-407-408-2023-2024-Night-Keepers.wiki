@@ -297,6 +297,19 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Special Requirements | The player must be in the daytime phase of the game. |
 | Related Use Cases | Example... |
 
+* #### Destroy Unit Use Case Description
+
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-07, Destroy Unit |
+| Primary Actor | System |
+| Secondary Actor | None |
+| Description | This use case represents the scenario when the enemy AI destroys military units or buildings within the player's castle. Units can be destroyed by the enemy during night attacks and the player must adapt his defensive strategy against such threats. |
+| Main Flow | • The game system triggers night attacks launched by enemy AI.<br />• The enemy AI selects specific military units or buildings in the player's castle as targets for destruction and selected units are fighting enemy forces.<br />• If the player's units are overwhelmed or the enemy successfully breaches the castle defences and destroys buildings, the targeted units are destroyed. |
+| Alternative Flow | If the player's units successfully repel the enemy attack, no destruction occurs. |
+| Special Requirements | This use case is specific to night-time attacks initiated by the enemy. Player units cannot be destroyed by the player; destruction is solely at the hands of the enemy AI.  |
+| Related Use Cases | Example... |
+
 | Elements | Details |
 | --- | --- |
 | ID and Name | Example... |

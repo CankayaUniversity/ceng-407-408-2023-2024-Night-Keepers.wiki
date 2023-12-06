@@ -163,6 +163,10 @@ Night Keepers is positioned as a standalone Real-Time Strategy (RTS) game, offer
 
 * The main menu UI should provide intuitive navigation, allowing players to access key features such as starting a new game, loading a saved game, accessing options, and exiting the game.
 
+### Options Menu Interface
+
+* The options menu will include settings for graphics and sound volume options for players to change depending on their needs.
+
 ## Functional Requirements
 
 ### Game Initialization:

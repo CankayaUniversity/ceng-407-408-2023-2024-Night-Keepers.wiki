@@ -229,6 +229,10 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 
 * The game should adapt to varying user tactics and preferences, providing a personalized experience.
 
+### Consistency:
+
+* Game elements and rules must remain consistent and provide players with a predictable experience.
+
 ### Security
 
 * Because there is no personal information collected or kept of the user, there are no security constraints.

@@ -154,6 +154,11 @@ Night Keepers is positioned as a standalone Real-Time Strategy (RTS) game, offer
 * The UI should present technology nodes in a clear and organized manner, ensuring players can easily understand the tech tree structure.
 * The UI should display the number of research points earned, providing players with real-time feedback on their progress.
 
+### Building Construction Display Interface
+
+* Icons representing different types of buildings will be clear and easily distinguishable, facilitating efficient selection by players.
+* The UI will have different sections for all the different building types to make it easy to find the desired buildings for players. 
+
 ### Main Menu Interface
 
 * The main menu UI should provide intuitive navigation, allowing players to access key features such as starting a new game, loading a saved game, accessing options, and exiting the game.

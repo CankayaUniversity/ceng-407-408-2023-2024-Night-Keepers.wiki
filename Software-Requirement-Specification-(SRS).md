@@ -218,41 +218,14 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 ## Software System Attributes
 | Attributes | Description |
 | --- | --- |
-| Performance | Blizzard Entertainment |
-| Usability | Blizzard Entertainment |
-| Adaptability | Relic Entertainment / THQ |
-| Consistency | Westwood Studios / Virgin Interactive / Electronic Arts |
-| Security | Westwood Studios / Virgin Interactive |
-| Portability | Ensemble Studios / Microsoft |
-| Scalability | Blizzard Entertainment / Sierra Entertainment / Capcom |
-
-### Performance
-
-* The game should run smoothly with acceptable response times, even during resource-intensive tasks.
-
-### Usability
-
-* The game will be user-friendly and provide an intuitive interface for players of varying skill levels.
-
-### Adaptability
-
-* The game should adapt to varying user tactics and preferences, providing a personalized experience.
-
-### Consistency:
-
-* Game elements and rules must remain consistent and provide players with a predictable experience.
-
-### Security
-
-* Because there is no personal information collected or kept of the user, there are no security constraints.
-
-### Portability
-
-* Because the system will be developed on computer environment, it can work only on computer environment.
-
-### Scalability
-
-* The architecture should be built in such a way that it is easy to update the game.
+| Performance | The game should run smoothly with acceptable response times, even during resource-intensive tasks. |
+| Usability | The game will be user-friendly and provide an intuitive interface for players of varying skill levels.
+ |
+| Adaptability | The game should adapt to varying user tactics and preferences, providing a personalized experience. |
+| Consistency | Game elements and rules must remain consistent and provide players with a predictable experience. |
+| Security | Because there is no personal information collected or kept of the user, there are no security constraints. |
+| Portability | Because the system will be developed on computer environment, it can work only on computer environment. |
+| Scalability | The architecture should be built in such a way that it is easy to update the game. |
 
 ## Safety Requirement
 

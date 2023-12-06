@@ -225,6 +225,10 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 
 * The game will be user-friendly and provide an intuitive interface for players of varying skill levels.
 
+### Adaptability
+
+* The game should adapt to varying user tactics and preferences, providing a personalized experience.
+
 ### Security
 
 * Because there is no personal information collected or kept of the user, there are no security constraints.

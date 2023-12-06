@@ -215,6 +215,16 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 ![Blank_diagram_4](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/83227273/5f62c75c-3c0f-44fd-a59c-cb048b7c27a9)
 ![Blank_diagram_1](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/83227273/6d5bd46c-a860-46ee-9bee-3642e618adda)
 
+| Use Case | Example... |
+| --- | --- |
+| ID and Name | Example... |
+| Primary Actor | Example... |
+| Secondary Actor | Example... |
+| Description | Example... |
+| Main Flow | Example... |
+| Alternative Flow | Example... |
+| Special Requirements | Example... |
+
 ## Software System Attributes
 | Attributes | Description |
 | --- | --- |

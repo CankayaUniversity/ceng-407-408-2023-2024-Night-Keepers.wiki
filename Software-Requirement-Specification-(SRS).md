@@ -219,7 +219,7 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 
 ### Use Case Descriptions
 
-#### Place Building Use Case Description
+* #### Place Building Use Case Description
 
 | Elements | Details |
 | --- | --- |
@@ -232,7 +232,7 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Special Requirements | • The player must have sufficient resources for the selected building.<br />• The player must be in the daytime phase of the game for specific buildings. |
 | Related Use Cases | Example... |
 
-#### Remove Building Use Case Description
+* #### Remove Building Use Case Description
 
 | Elements | Details |
 | --- | --- |
@@ -245,7 +245,7 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Special Requirements | The player must be in the daytime phase of the game. |
 | Related Use Cases | Example... |
 
-#### Upgrade Building Use Case Description
+* #### Upgrade Building Use Case Description
 
 | Elements | Details |
 | --- | --- |
@@ -258,7 +258,7 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Special Requirements | The player must be in the daytime phase of the game. |
 | Related Use Cases | Example... |
 
-#### Destroy Building Use Case Description
+* #### Destroy Building Use Case Description
 
 | Elements | Details |
 | --- | --- |

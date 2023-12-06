@@ -149,6 +149,10 @@ Night Keepers is positioned as a standalone Real-Time Strategy (RTS) game, offer
 * The HUD should include a sun element to visually represent the time of day, providing players in making strategic decisions based on the day-and-night cycle.
 * The day-and-night cycle indicator should serve as a crucial element, informing players of the impending nightfall and the need for strategic planning to survive the night
 
+### Main Menu Interface
+
+* The main menu UI should provide intuitive navigation, allowing players to access key features such as starting a new game, loading a saved game, accessing options, and exiting the game.
+
 ## Functional Requirements
 
 ### Game Initialization:

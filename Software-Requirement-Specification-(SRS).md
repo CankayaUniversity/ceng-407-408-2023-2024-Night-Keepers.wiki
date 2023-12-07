@@ -350,6 +350,19 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Special Requirements | The player must be in the daytime phase of the game. The player must have a sufficient population of available workers for assignments. Buildings may have maximum capacity limits for workers based on their type and level. |
 | Related Use Cases | Example... |
 
+* #### Increase Population Use Case Description
+
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-11, Increase Population |
+| Primary Actor | User |
+| Secondary Actor | System |
+| Description | This use case represents the player's interaction with the game interface to increase the population. Increasing population is necessary for economic growth, resource management, and the ability to field larger armies. The basic condition for population growth is to employ at least two workers in a building. |
+| Main Flow | • The player selects a specific building that can accommodate population growth (e.g., housing).<br />• The player assigns at least two workers to the selected building.<br />• The game system checks if the player has sufficient resources and available space to accommodate the population increase.<br />• If resources and space are available and at least two workers are assigned, the system deducts the required resources, and the population begins to grow.<br />• A progress indicator or timer displays the time required for the population increase to take effect.<br />• Once the process is complete, the population of the fortress is increased, providing additional villagers or potential military recruits. |
+| Alternative Flow | If the player assigns fewer than two workers to the selected building, the system notifies the player that a minimum of two workers is required for population growth. If the player lacks the necessary resources or available space, the system notifies the player that population increase is not possible at the moment. |
+| Special Requirements | The player must be in the daytime phase of the game. At least two workers must be assigned to the selected building for population increase. |
+| Related Use Cases | Example... |
+
 * ####  Gain New Technology Use Case Description
 
 | Elements | Details |

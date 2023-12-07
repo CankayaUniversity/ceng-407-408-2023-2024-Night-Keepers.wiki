@@ -12,7 +12,7 @@ _Department of Computer Engineering, Çankaya University_
 ***
 # Introduction
 
-Night Keepers, a unique addition to the real-time strategy (RTS) gaming genre, offers a special gaming experience that sets it apart from other traditional RTS titles. This game's innovative approach emphasises strong focus on time management, resource gathering, and population management within the time limit of a dynamic day-and-night cycle.
+Night Keepers, a unique addition to the real-time strategy (RTS) gaming genre, offers a special gaming experience that sets it apart from other traditional RTS titles. This game's innovative approach emphasises strong focus on time management, resource gathering, and population management within the time limit of a dynamic day-and-night cycle..
 
 In Night Keepers, the day and night cycle serves as a fundamental gameplay element, demanding players' strategic skills to efficiently gather resources during the day time to fortify their defences, upgrade their buildings, learn new technologies and train more units for the challenging night raids. This concept adds an distinct layer of complexity to the game, creating a captivating gaming experience for all types of users.
 

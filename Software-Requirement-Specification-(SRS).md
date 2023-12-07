@@ -191,7 +191,7 @@ In the game, players wield absolute authority over their population. The core of
 
 ### Day and Night Cycle:
 
-The game introduces a dynamic day and night cycle, significantly impacting gameplay dynamics. Daytime primarily focuses on resource management and strategic planning, while nighttime transitions into intense battles against enemy forces.
+The game introduces a dynamic day and night cycle, significantly impacting gameplay dynamics. Daytime primarily focuses on resource management and strategic planning, while night-time transitions into intense battles against enemy forces.
 
 
 ### Night Time Battle Mechanics:
@@ -231,7 +231,7 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Main Flow | • The player accesses the building menu or interface.<br />• The player selects a specific building type they want to construct.<br />• The game interface switches to building placement mode.<br />• The player can freely navigate the camera to choose the desired location.<br />• The player clicks or taps on the chosen location to initiate the building placement.<br />• The resources needed for the building reduced from the players over all recourses. |
 | Alternative Flow | If the selected location for building placement is invalid, the system notifies the player. If the player doesn't have the needed resource, the system notifies the player.  |
 | Special Requirements | The player must have sufficient resources for the selected building. The player must be in the daytime phase of the game for specific buildings. |
-| Related Use Cases | UC-09 |
+| Related Use Cases | UC-09, UC-08, UC-17|
 
 * #### Remove Building Use Case Description
 
@@ -244,7 +244,7 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Main Flow | • The player accesses the building management menu or interface.<br />• The player selects a specific building they want to remove.<br />• The game system presents a confirmation prompt to ensure the player's intent to remove the selected building.<br />• The system refunds a portion of the resources invested in the construction of the selected building.<br />• Once the dismantling time elapses, the building is successfully removed from the fortress. |
 | Alternative Flow | If the selected building is currently under construction or upgrade, the system notifies the player that removal is not possible at the moment. |
 | Special Requirements | The player must be in the daytime phase of the game. |
-| Related Use Cases | Example... |
+| Related Use Cases | UC-08, UC-17 |
 
 * #### Upgrade Building Use Case Description
 
@@ -257,7 +257,7 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Main Flow | • The player accesses the building management menu or interface.<br />• The player selects a specific building they want to upgrade.<br />• The resources needed for the building reduced from the players over all recourses.<br />• Once the upgrade time elapses, the building is successfully upgraded to the next level. |
 | Alternative Flow | If the selected building is currently under construction or upgrade, the system notifies the player that removal is not possible at the moment. |
 | Special Requirements | The player must be in the daytime phase of the game. |
-| Related Use Cases | Example... |
+| Related Use Cases | UC-09, UC-17 |
 
 * #### Destroy Building Use Case Description
 
@@ -270,7 +270,7 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Main Flow | • The Enemy AI selects a target building for attack.<br />• The attack is initiated.<br />• Once the enough dame taken by the building, the targeted building is destroyed. |
 | Alternative Flow | If the player successfully defends the building, the attack is repelled. The targeted building remains intact, and the player retains its benefits. |
 | Special Requirements | The player must be in the night-time phase of the game. |
-| Related Use Cases | Example... |
+| Related Use Cases | UC-14, UC-17 |
 
 * #### Produce Unit Use Case Description
 
@@ -283,7 +283,7 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Main Flow | • The player accesses the unit production menu or interface.<br />• The player chooses the specific type of unit they want to produce.<br />• The game system checks whether the player has sufficient resources to initiate unit production.<br />• If resources are available, the system drops the required resources from the player's inventory.<br />• The system starts the unit production process by displaying a progress indicator or timer.<br />• Once the production process is completed, the new unit becomes available to the player. |
 | Alternative Flow | If the player does not have enough resources, the system notifies the player and prevents the production process from starting. |
 | Special Requirements | The player must be in the daytime phase of the game. |
-| Related Use Cases | Example... |
+| Related Use Cases | UC-09, UC-17 |
 
 * #### Upgrade Unit Use Case Description
 
@@ -296,7 +296,7 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Main Flow | • The player accesses the unit upgrade menu or interface.<br />• The player chooses the specific type of unit they want to upgrade.<br />• The game system checks whether the selected unit is eligible for upgrade and whether the player has sufficient  resources.<br />• If the unit is suitable and the resources are available, the system deducts the necessary upgrade resources from the player's inventory.<br />• The system initiates the unit upgrade process by displaying a progress indicator or timer.<br />• Once the upgrade process is complete, the selected unit gains enhanced attributes or abilities. |
 | Alternative Flow | If the selected unit is not eligible for an upgrade or the player lacks the necessary resources. |
 | Special Requirements | The player must be in the daytime phase of the game. |
-| Related Use Cases | Example... |
+| Related Use Cases | UC-09, UC-17 |
 
 * #### Destroy Unit Use Case Description
 
@@ -309,7 +309,7 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Main Flow | • The game system triggers night attacks launched by enemy AI.<br />• The enemy AI selects specific military units or buildings in the player's castle as targets for destruction and selected units are fighting enemy forces.<br />• If the player's units are overwhelmed the targeted units are destroyed. |
 | Alternative Flow | If the player's units successfully repel the enemy attack, no destruction occurs. |
 | Special Requirements | This use case is specific to night-time attacks initiated by the enemy. |
-| Related Use Cases | Example... |
+| Related Use Cases | UC-14, UC-15, UC-17 |
 
 * #### Gain Resource Use Case Description
 
@@ -322,7 +322,7 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Main Flow | • The gathered resources are added to the player's over all resources. |
 | Alternative Flow | If any of the resource capacity is full, Player can't gather any further recourses. |
 | Special Requirements | The player must be in the daytime phase of the game.  |
-| Related Use Cases | Example... |
+| Related Use Cases | UC-01, UC-02, UC-17 |
 
 * #### Spend Resource Use Case Description
 
@@ -335,7 +335,7 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Main Flow | • The spend resources are decreased from the player's over all resources. |
 | Alternative Flow | If there are not enough resources, the resource can not be used. |
 | Special Requirements | The player must be in the daytime phase of the game. |
-| Related Use Cases | Example... |
+| Related Use Cases | UC-01, UC-03, UC-05, UC-06, UC-17 |
 
 * #### Assign to Building Use Case Description
 
@@ -348,7 +348,7 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Main Flow | • The player accesses the Unit assigning menu or interface by clicking the building.<br />• The game system displays the number of available villagers suitable for work. The player can see the current population of available workers.<br />• The player decides how many villagers they want to assign on to building.<br />• Once the number is selected, the new villagers added to selected building. |
 | Alternative Flow | If the player attempts to allocate more workers than available, the system notifies the player. |
 | Special Requirements | The player must be in the daytime phase of the game. The player must have a sufficient population of available workers for assignments. Buildings may have maximum capacity limits for workers based on their type and level. |
-| Related Use Cases | Example... |
+| Related Use Cases | UC-17 |
 
 * #### Increase Population Use Case Description
 
@@ -361,7 +361,7 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Main Flow | • The player selects a specific building that can accommodate population growth (e.g., housing).<br />• The player assigns at least two workers to the selected building.<br />• The game system checks if the player has sufficient resources and available space to accommodate the population increase.<br />• If resources and space are available and at least two workers are assigned, the system deducts the required resources, and the population begins to grow.<br />• A progress indicator or timer displays the time required for the population increase to take effect.<br />• Once the process is complete, the population of the fortress is increased, providing additional villagers or potential military recruits. |
 | Alternative Flow | If the player assigns fewer than two workers to the selected building, the system notifies the player that a minimum of two workers is required for population growth. If the player lacks the necessary resources or available space, the system notifies the player that population increase is not possible at the moment. |
 | Special Requirements | The player must be in the daytime phase of the game. At least two workers must be assigned to the selected building for population increase. |
-| Related Use Cases | Example... |
+| Related Use Cases | UC-09, UC-17 |
 
 * #### Decrease Population Use Case Description
 
@@ -374,7 +374,7 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Main Flow | • The game system triggers night attacks launched by enemy AI.<br />• The enemy AI selects specific units and buildings in the player's castle as targets for destruction.<br />• If the player's units or buildings are destroyed or the enemy successfully breaches the castle defences, the targeted units are killed and the population is reduced. |
 | Alternative Flow | If the player's units successfully repel the enemy attack, no population decrease occurs. |
 | Special Requirements | The player must be in the night-time phase of the game. Population decrease is solely a result of enemy attacks. |
-| Related Use Cases | Example... |
+| Related Use Cases | UC-17 |
 
 * #### Place Defences Use Case Description
 
@@ -387,7 +387,7 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Main Flow | • The game system displays the available defence structures and units that the player can place.<br />• The player enters the defence placement mode, where the environment grid is displayed.<br />• The player chooses specific locations on the grid, the player strategically places defence structures and units.<br />• The game system validates the placement of the defences and units. |
 | Alternative Flow | If there is a defence or unity that are already placed in the location user wants to place it user cant place the building. |
 | Special Requirements | The player must be in the night-time phase of the game. |
-| Related Use Cases | Example... |
+| Related Use Cases | UC-09, UC-17 |
 
 * #### Start Battle Use Case Description
 
@@ -400,7 +400,7 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Main Flow | • The player accesses the the button in the HUD that ends the day cycle.<br />• The system changes the day cycle to the night cycle. |
 | Alternative Flow | There is no alternative flow. |
 | Special Requirements | The player must be at the end of the daytime phase of the game. |
-| Related Use Cases | Example... |
+| Related Use Cases | UC-13, UC-17 |
 
 * ####  Unit AI Use Case Description
 
@@ -413,7 +413,7 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Main Flow | • At daytime workers focus on the task of gathering resources.<br />• At night-time units assigned to defensive roles actively engage enemies attempting to breach the fortress and enemies attack the fortress.<br />• Workers retreat to safe places  during night attacks. |
 | Alternative Flow | There is no alternative flow. |
 | Special Requirements | The AI behaviour is responsive to changes in the fortress environment, adapting to external threats. |
-| Related Use Cases | Example... |
+| Related Use Cases | UC-14, UC-17 |
 
 * ####  Gain New Technology Use Case Description
 
@@ -426,7 +426,7 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Main Flow | • The player accesses the technology research menu or interface.<br />• The player selects a specific technology tree or category they want to explore.<br />• The system displays available technologies within the selected category, indicating their resource requirements.<br />• The player chooses a particular technology to research and invests the required resources.<br />• Once the research is complete, the new technology becomes available for application. |
 | Alternative Flow | If the player lacks the required resources for a chosen technology, the system notifies them and prompts resource acquisition before allowing research initiation. |
 | Special Requirements | The player must be in the daytime phase of the game. |
-| Related Use Cases | Example... |
+| Related Use Cases | UC-09, UC-17 |
 
 
 ## Software System Attributes

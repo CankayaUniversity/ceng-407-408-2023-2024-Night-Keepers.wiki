@@ -373,14 +373,53 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Description | This use case represents the scenario where the population of the player decreases due to enemy attacks, resulting in the loss of units. |
 | Main Flow | • The game system triggers night attacks launched by enemy AI.<br />• The enemy AI selects specific units and buildings in the player's castle as targets for destruction.<br />• If the player's units or buildings are destroyed or the enemy successfully breaches the castle defences, the targeted units are killed and the population is reduced. |
 | Alternative Flow | If the player's units successfully repel the enemy attack, no population decrease occurs. |
-| Special Requirements | This use case is specific to night-time attacks initiated by the enemy. Population decrease is solely a result of enemy attacks. |
+| Special Requirements | The player must be in the night-time phase of the game. Population decrease is solely a result of enemy attacks. |
+| Related Use Cases | Example... |
+
+* #### Place Defences Use Case Description
+
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-13, Place Defences |
+| Primary Actor | User |
+| Secondary Actor | System |
+| Description | This use case represents the player's action of strategically placing both defensive structures and units. The goal is to create a unified and cohesive defence against night-time attacks. |
+| Main Flow | • The game system displays the available defence structures and units that the player can place.<br />• The player enters the defence placement mode, where the environment grid is displayed.<br />• The player chooses specific locations on the grid, the player strategically places defence structures and units.<br />• The game system validates the placement of the defences and units. |
+| Alternative Flow | If there is a defence or unity that are already placed in the location user wants to place it user cant place the building. |
+| Special Requirements | The player must be in the night-time phase of the game. |
+| Related Use Cases | Example... |
+
+* #### Start Battle Use Case Description
+
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-14, Start Battle |
+| Primary Actor | User |
+| Secondary Actor | System |
+| Description | This use case represents the player's interaction with the game interface to begin the night phase of the game. |
+| Main Flow | • The player accesses the the button in the HUD that ends the day cycle.<br />• The system changes the day cycle to the night cycle. |
+| Alternative Flow | There is no alternative flow. |
+| Special Requirements | The player must be in the night phase of the game. |
+| Related Use Cases | Example... |
+
+* ####  Unit AI Use Case Description
+
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-15, Unit AI |
+| Primary Actor | System |
+| Secondary Actor | None |
+| Description | This usage scenario outlines the behaviour of military units, villagers and enemies controlled by the game's artificial intelligence at different stages of the game, including both day and night. |
+| Main Flow | • At daytime workers focus on the task of gathering resources.<br />• At night-time units assigned to defensive roles actively engage enemies attempting to breach the fortress and enemies attack the fortress.<br />• Workers retreat to safe places  during night attacks. |
+| Alternative Flow | There is no alternative flow. |
+| Special Requirements | The AI behaviour is responsive to changes in the fortress environment, adapting to external threats. |
 | Related Use Cases | Example... |
 
 * ####  Gain New Technology Use Case Description
 
 | Elements | Details |
 | --- | --- |
-| ID and Name | UC-xx, Gain New Technology |
+| ID and Name | UC-16, Gain New Technology |
 | Primary Actor | User |
 | Secondary Actor | System |
 | Description | This use case represents the player's interaction with the game interface to acquire and apply new technological advancements. Gaining new technology provides the player with access to new features or improved capabilities. |

@@ -337,11 +337,24 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Special Requirements | The player must be in the daytime phase of the game. |
 | Related Use Cases | Example... |
 
+* #### Assign to Building Use Case Description
+
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-10, Assign to Building |
+| Primary Actor | User |
+| Secondary Actor | System |
+| Description | This use case represents the system's spend resources on various in-game activities, such as constructing buildings, recruiting units, or researching technologies. Spending resources is essential for the development. |
+| Main Flow | • The spend resources are decreased from the player's over all resources. |
+| Alternative Flow | If there are not enough resources, the resource can not be used. |
+| Special Requirements | The player must be in the daytime phase of the game. |
+| Related Use Cases | Example... |
+
 * ####  Gain New Technology Use Case Description
 
 | Elements | Details |
 | --- | --- |
-| ID and Name | UC-10, Gain New Technology |
+| ID and Name | UC-xx, Gain New Technology |
 | Primary Actor | User |
 | Secondary Actor | System |
 | Description | This use case represents the player's interaction with the game interface to acquire and apply new technological advancements. Gaining new technology provides the player with access to new features or improved capabilities. |

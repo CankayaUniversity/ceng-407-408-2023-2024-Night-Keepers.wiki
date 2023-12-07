@@ -363,6 +363,19 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Special Requirements | The player must be in the daytime phase of the game. At least two workers must be assigned to the selected building for population increase. |
 | Related Use Cases | Example... |
 
+* #### Decrease Population Use Case Description
+
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-12, Decrease Population |
+| Primary Actor | System |
+| Secondary Actor | None |
+| Description | This use case represents the scenario where the population of the player decreases due to enemy attacks, resulting in the loss of units. |
+| Main Flow | • The game system triggers night attacks launched by enemy AI.<br />• The enemy AI selects specific units and buildings in the player's castle as targets for destruction.<br />• If the player's units or buildings are destroyed or the enemy successfully breaches the castle defences, the targeted units are killed and the population is reduced. |
+| Alternative Flow | If the player's units successfully repel the enemy attack, no population decrease occurs. |
+| Special Requirements | This use case is specific to night-time attacks initiated by the enemy. Population decrease is solely a result of enemy attacks. |
+| Related Use Cases | Example... |
+
 * ####  Gain New Technology Use Case Description
 
 | Elements | Details |

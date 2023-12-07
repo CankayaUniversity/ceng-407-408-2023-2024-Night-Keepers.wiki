@@ -215,7 +215,8 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 ### Use Case Diagrams
 
 ![Blank_diagram_4](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/83227273/5f62c75c-3c0f-44fd-a59c-cb048b7c27a9)
-![Blank_diagram_1](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/83227273/6d5bd46c-a860-46ee-9bee-3642e618adda)
+![Blank board](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/83227273/ef7a0533-be0d-4bc8-a906-8983ced58005)
+
 
 ### Use Case Descriptions
 

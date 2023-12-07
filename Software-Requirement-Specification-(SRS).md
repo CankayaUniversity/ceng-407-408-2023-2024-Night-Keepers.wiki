@@ -231,7 +231,7 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Main Flow | • The player accesses the building menu or interface.<br />• The player selects a specific building type they want to construct.<br />• The game interface switches to building placement mode.<br />• The player can freely navigate the camera to choose the desired location.<br />• The player clicks or taps on the chosen location to initiate the building placement.<br />• The resources needed for the building reduced from the players over all recourses. |
 | Alternative Flow | If the selected location for building placement is invalid, the system notifies the player. If the player doesn't have the needed resource, the system notifies the player.  |
 | Special Requirements | The player must have sufficient resources for the selected building. The player must be in the daytime phase of the game for specific buildings. |
-| Related Use Cases | Example... |
+| Related Use Cases | UC-09 |
 
 * #### Remove Building Use Case Description
 

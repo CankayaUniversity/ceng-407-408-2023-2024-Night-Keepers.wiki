@@ -98,7 +98,7 @@ Night Keepers is positioned as a standalone Real-Time Strategy (RTS) game, offer
 
 **End-Users (Gamers):**
 
-* **Goals:** Successfully defend the fortress during night battles, accumulate resources, and progress through the game levels.
+* **Goals:** Successfully defend the base during night battles, accumulate resources, and progress through the game levels.
 
 * **Objectives:** Efficiently manage resources, build a formidable army, and strategize against AI-controlled enemy forces.
 
@@ -196,7 +196,7 @@ The game introduces a dynamic day and night cycle, significantly impacting gamep
 
 ### Night Time Battle Mechanics:
 
-Just before night time begins in the game the player will be alerted by the next wave of enemies and where they will come from on the map. During night time battles, the player has the responsibility to position their units on the map. This includes deploying archers, war machines, and foot soldiers etc. strategically to fend off enemy attacks and defend their fortress. Nigh time battles start after the player is done deploying their troops and defences. The battles will play out like a simulation and the player will have no control over their units once the battle starts.
+Just before night time begins in the game the player will be alerted by the next wave of enemies and where they will come from on the map. During night time battles, the player has the responsibility to position their units on the map. This includes deploying archers, war machines, and foot soldiers etc. strategically to fend off enemy attacks and defend their base. Nigh time battles start after the player is done deploying their troops and defences. The battles will play out like a simulation and the player will have no control over their units once the battle starts.
 
 ### Unit AI Control:
 
@@ -204,7 +204,7 @@ This system effectively guides unit forces using A* algorithm to locate and enga
 
 ### Victory Conditions:
 
-Players strive for victory by successfully defending their fortress throughout the challenging nighttime battles. The primary objective is to prevent the fortress from being besieged, achieving triumph in the face of formidable enemy assaults.
+Players strive for victory by successfully defending their base throughout the challenging night-time battles. The primary objective is to prevent the base from being besieged, achieving triumph in the face of formidable enemy assaults.
 
 ### Technology Tree:
 
@@ -227,7 +227,7 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | ID and Name | UC-01, Place Building |
 | Primary Actor | User |
 | Secondary Actor | System |
-| Description | This use case represents the player's interaction with the game interface to construct various types of buildings within their fortress during the daytime. The action is crucial for resource gathering, unit production, defence, and overall strategic planning. |
+| Description | This use case represents the player's interaction with the game interface to construct various types of buildings within their base during the daytime. The action is crucial for resource gathering, unit production, defence, and overall strategic planning. |
 | Main Flow | • The player accesses the building menu or interface.<br />• The player selects a specific building type they want to construct.<br />• The game interface switches to building placement mode.<br />• The player can freely navigate the camera to choose the desired location.<br />• The player clicks or taps on the chosen location to initiate the building placement.<br />• The resources needed for the building reduced from the players over all recourses. |
 | Alternative Flow | If the selected location for building placement is invalid, the system notifies the player. If the player doesn't have the needed resource, the system notifies the player.  |
 | Special Requirements | The player must have sufficient resources for the selected building. The player must be in the daytime phase of the game for specific buildings. |
@@ -240,8 +240,8 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | ID and Name | UC-02, Remove Building |
 | Primary Actor | User |
 | Secondary Actor | System |
-| Description | This use case represents the player's interaction with the game interface to remove or dismantle a previously constructed building within their fortress. Removing a building is a strategic decision that allows the player to adjust their fortress layout or repurpose resources. |
-| Main Flow | • The player accesses the building management menu or interface.<br />• The player selects a specific building they want to remove.<br />• The game system presents a confirmation prompt to ensure the player's intent to remove the selected building.<br />• The system refunds a portion of the resources invested in the construction of the selected building.<br />• Once the dismantling time elapses, the building is successfully removed from the fortress. |
+| Description | This use case represents the player's interaction with the game interface to remove or dismantle a previously constructed building within their base. Removing a building is a strategic decision that allows the player to adjust their base layout or repurpose resources. |
+| Main Flow | • The player accesses the building management menu or interface.<br />• The player selects a specific building they want to remove.<br />• The game system presents a confirmation prompt to ensure the player's intent to remove the selected building.<br />• The system refunds a portion of the resources invested in the construction of the selected building.<br />• Once the dismantling time elapses, the building is successfully removed from the base. |
 | Alternative Flow | If the selected building is currently under construction or upgrade, the system notifies the player that removal is not possible at the moment. |
 | Special Requirements | The player must be in the daytime phase of the game. |
 | Related Use Cases | UC-08, UC-17 |
@@ -253,7 +253,7 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | ID and Name | UC-03, Upgrade Building |
 | Primary Actor | User |
 | Secondary Actor | System |
-| Description | This use case represents the player's interaction with the game interface to upgrade an existing building within their fortress. Upgrading a building enhances its capabilities, providing the player with advanced features, increased efficiency, or additional benefits. |
+| Description | This use case represents the player's interaction with the game interface to upgrade an existing building within their base. Upgrading a building enhances its capabilities, providing the player with advanced features, increased efficiency, or additional benefits. |
 | Main Flow | • The player accesses the building management menu or interface.<br />• The player selects a specific building they want to upgrade.<br />• The resources needed for the building reduced from the players over all recourses.<br />• Once the upgrade time elapses, the building is successfully upgraded to the next level. |
 | Alternative Flow | If the selected building is currently under construction or upgrade, the system notifies the player that removal is not possible at the moment. |
 | Special Requirements | The player must be in the daytime phase of the game. |
@@ -279,7 +279,7 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | ID and Name | UC-05, Produce Unit |
 | Primary Actor | User |
 | Secondary Actor | System |
-| Description | This use case represents the player's interaction with the game interface to produce soldiers, vehicles, or other types of troops as well as workers units in his own castle. Producing units is crucial to developing the castle, strengthening the player's army, and preparing for potential night enemy attacks. |
+| Description | This use case represents the player's interaction with the game interface to produce soldiers, vehicles, or other types of troops as well as workers units in their own base. Producing units is crucial to developing the base, strengthening the player's army, and preparing for potential night enemy attacks. |
 | Main Flow | • The player accesses the unit production menu or interface.<br />• The player chooses the specific type of unit they want to produce.<br />• The game system checks whether the player has sufficient resources to initiate unit production.<br />• If resources are available, the system drops the required resources from the player's inventory.<br />• The system starts the unit production process by displaying a progress indicator or timer.<br />• Once the production process is completed, the new unit becomes available to the player. |
 | Alternative Flow | If the player does not have enough resources, the system notifies the player and prevents the production process from starting. |
 | Special Requirements | The player must be in the daytime phase of the game. |
@@ -292,7 +292,7 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | ID and Name | UC-06, Upgrade Unit |
 | Primary Actor | User |
 | Secondary Actor | System |
-| Description | This use case represents the player's interaction with the game interface to upgrade existing units in their castle. Upgrading units increases their efficiency and is essential to maintaining a powerful and effective experience. |
+| Description | This use case represents the player's interaction with the game interface to upgrade existing units in their base. Upgrading units increases their efficiency and is essential to maintaining a powerful and effective experience. |
 | Main Flow | • The player accesses the unit upgrade menu or interface.<br />• The player chooses the specific type of unit they want to upgrade.<br />• The game system checks whether the selected unit is eligible for upgrade and whether the player has sufficient  resources.<br />• If the unit is suitable and the resources are available, the system deducts the necessary upgrade resources from the player's inventory.<br />• The system initiates the unit upgrade process by displaying a progress indicator or timer.<br />• Once the upgrade process is complete, the selected unit gains enhanced attributes or abilities. |
 | Alternative Flow | If the selected unit is not eligible for an upgrade or the player lacks the necessary resources. |
 | Special Requirements | The player must be in the daytime phase of the game. |
@@ -305,8 +305,8 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | ID and Name | UC-07, Destroy Unit |
 | Primary Actor | System |
 | Secondary Actor | None |
-| Description | This use case represents the scenario when the enemy AI destroys military units or buildings within the player's castle. Units can be destroyed by the enemy during night attacks and the player must adapt his defensive strategy against such threats. |
-| Main Flow | • The game system triggers night attacks launched by enemy AI.<br />• The enemy AI selects specific military units or buildings in the player's castle as targets for destruction and selected units are fighting enemy forces.<br />• If the player's units are overwhelmed the targeted units are destroyed. |
+| Description | This use case represents the scenario when the enemy AI destroys military units or buildings within the player's base. Units can be destroyed by the enemy during night attacks and the player must adapt his defensive strategy against such threats. |
+| Main Flow | • The game system triggers night attacks launched by enemy AI.<br />• The enemy AI selects specific military units or buildings in the player's base as targets for destruction and selected units are fighting enemy forces.<br />• If the player's units are overwhelmed the targeted units are destroyed. |
 | Alternative Flow | If the player's units successfully repel the enemy attack, no destruction occurs. |
 | Special Requirements | This use case is specific to night-time attacks initiated by the enemy. |
 | Related Use Cases | UC-14, UC-15, UC-17 |
@@ -358,7 +358,7 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Primary Actor | User |
 | Secondary Actor | System |
 | Description | This use case represents the player's interaction with the game interface to increase the population. Increasing population is necessary for economic growth, resource management, and the ability to field larger armies. The basic condition for population growth is to employ at least two workers in a building. |
-| Main Flow | • The player selects a specific building that can accommodate population growth (e.g., housing).<br />• The player assigns at least two workers to the selected building.<br />• The game system checks if the player has sufficient resources and available space to accommodate the population increase.<br />• If resources and space are available and at least two workers are assigned, the system deducts the required resources, and the population begins to grow.<br />• A progress indicator or timer displays the time required for the population increase to take effect.<br />• Once the process is complete, the population of the fortress is increased, providing additional villagers or potential military recruits. |
+| Main Flow | • The player selects a specific building that can accommodate population growth (e.g., housing).<br />• The player assigns at least two workers to the selected building.<br />• The game system checks if the player has sufficient resources and available space to accommodate the population increase.<br />• If resources and space are available and at least two workers are assigned, the system deducts the required resources, and the population begins to grow.<br />• A progress indicator or timer displays the time required for the population increase to take effect.<br />• Once the process is complete, the population of the base is increased, providing additional villagers or potential military recruits. |
 | Alternative Flow | If the player assigns fewer than two workers to the selected building, the system notifies the player that a minimum of two workers is required for population growth. If the player lacks the necessary resources or available space, the system notifies the player that population increase is not possible at the moment. |
 | Special Requirements | The player must be in the daytime phase of the game. At least two workers must be assigned to the selected building for population increase. |
 | Related Use Cases | UC-09, UC-17 |
@@ -371,7 +371,7 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Primary Actor | System |
 | Secondary Actor | None |
 | Description | This use case represents the scenario where the population of the player decreases due to enemy attacks, resulting in the loss of units. |
-| Main Flow | • The game system triggers night attacks launched by enemy AI.<br />• The enemy AI selects specific units and buildings in the player's castle as targets for destruction.<br />• If the player's units or buildings are destroyed or the enemy successfully breaches the castle defences, the targeted units are killed and the population is reduced. |
+| Main Flow | • The game system triggers night attacks launched by enemy AI.<br />• The enemy AI selects specific units and buildings in the player's base as targets for destruction.<br />• If the player's units or buildings are destroyed or the enemy successfully breaches the base defences, the targeted units are killed and the population is reduced. |
 | Alternative Flow | If the player's units successfully repel the enemy attack, no population decrease occurs. |
 | Special Requirements | The player must be in the night-time phase of the game. Population decrease is solely a result of enemy attacks. |
 | Related Use Cases | UC-17 |
@@ -410,9 +410,9 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Primary Actor | System |
 | Secondary Actor | None |
 | Description | This usage scenario outlines the behaviour of military units, villagers and enemies controlled by the game's artificial intelligence at different stages of the game, including both day and night. |
-| Main Flow | • At daytime workers focus on the task of gathering resources.<br />• At night-time units assigned to defensive roles actively engage enemies attempting to breach the fortress and enemies attack the fortress.<br />• Workers retreat to safe places  during night attacks. |
+| Main Flow | • At daytime workers focus on the task of gathering resources.<br />• At night-time units assigned to defensive roles actively engage enemies attempting to breach the base and enemies attack the base.<br />• Workers retreat to safe places  during night attacks. |
 | Alternative Flow | There is no alternative flow. |
-| Special Requirements | The AI behaviour is responsive to changes in the fortress environment, adapting to external threats. |
+| Special Requirements | The AI behaviour is responsive to changes in player's base environment, adapting to external threats. |
 | Related Use Cases | UC-14, UC-17 |
 
 * ####  Gain New Technology Use Case Description
@@ -428,6 +428,19 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Special Requirements | The player must be in the daytime phase of the game. |
 | Related Use Cases | UC-09, UC-17 |
 
+
+* ####  Day and Night Cycle Use Case Description
+
+| Elements | Details |
+| --- | --- |
+| ID and Name | UC-17, Day and Night Cycle |
+| Primary Actor | System |
+| Secondary Actor | User |
+| Description | This use case describes the dynamic transition between day and night within the game. The day and night cycle is a fundamental aspect that influences gameplay, resource management, and enemy behaviour. |
+| Main Flow | • The game starts in the daytime phase, providing a bright and clear environment for players to manage resources, construct buildings, and strategize.<br />• Resources are collectible during this phase.<br />• Players can place and upgrade buildings, assign workers to buildings, and prepare defences for the upcoming night-time attacks.<br />• Night-time brings darkness and a sense of urgency. The player receives alerts about the directions from which enemy forces will attack.<br />• The player loses the ability to collect resources during the night-time phase.<br />• Unit AI for enemy units becomes active, launching attacks on the player's base.<br />• Defensive structures and units are automatically engaged in battles based on the player's placements. |
+| Alternative Flow | If the player's base is breached, there are consequences, including resource losses and potential damage to buildings. |
+| Special Requirements | The day and night cycle follows a predefined time ratio, providing a balanced gameplay experience. Certain in-game actions, such as placing defences and assigning workers, are restricted to the daytime phase. Unit AI behaviour for enemy units is on in the the night-time. |
+| Related Use Cases | All use cases |
 
 ## Software System Attributes
 | Attributes | Description |

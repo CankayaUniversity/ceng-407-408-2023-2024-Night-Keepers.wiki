@@ -344,10 +344,10 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | ID and Name | UC-10, Assign to Building |
 | Primary Actor | User |
 | Secondary Actor | System |
-| Description | This use case represents the system's spend resources on various in-game activities, such as constructing buildings, recruiting units, or researching technologies. Spending resources is essential for the development. |
-| Main Flow | • The spend resources are decreased from the player's over all resources. |
-| Alternative Flow | If there are not enough resources, the resource can not be used. |
-| Special Requirements | The player must be in the daytime phase of the game. |
+| Description | This use case represents the player's action of assigning worker to work on specific buildings. Assigning workers to different buildings serves the purpose of managing resources on that building. |
+| Main Flow | • The player accesses the Unit assigning menu or interface by clicking the building.<br />• The game system displays the number of available villagers suitable for work. The player can see the current population of available workers.<br />• The player decides how many villagers they want to assign on to building.<br />• Once the number is selected, the new villagers added to selected building. |
+| Alternative Flow | If the player attempts to allocate more workers than available, the system notifies the player. |
+| Special Requirements | The player must be in the daytime phase of the game. The player must have a sufficient population of available workers for assignments. Buildings may have maximum capacity limits for workers based on their type and level. |
 | Related Use Cases | Example... |
 
 * ####  Gain New Technology Use Case Description

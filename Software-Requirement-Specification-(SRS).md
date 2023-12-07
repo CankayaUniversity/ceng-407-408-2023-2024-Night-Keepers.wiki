@@ -399,7 +399,7 @@ To enhance strategic depth, the game incorporates a comprehensive technology tre
 | Description | This use case represents the player's interaction with the game interface to begin the night phase of the game. |
 | Main Flow | • The player accesses the the button in the HUD that ends the day cycle.<br />• The system changes the day cycle to the night cycle. |
 | Alternative Flow | There is no alternative flow. |
-| Special Requirements | The player must be in the night phase of the game. |
+| Special Requirements | The player must be at the end of the daytime phase of the game. |
 | Related Use Cases | Example... |
 
 * ####  Unit AI Use Case Description

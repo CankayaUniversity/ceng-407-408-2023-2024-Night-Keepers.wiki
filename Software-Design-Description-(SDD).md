@@ -14,7 +14,7 @@ This document outlines the scope and parameters guiding the design of Night Keep
 
 Furthermore, the scope extends to user-oriented design principles, ensuring an accessible yet challenging gameplay experience for both RTS enthusiasts and newcomers. It highlights the importance of Unity's AI library in crafting the opponent's behavior and emphasizes procedural algorithms for map creation. In essence, this document serves as a guide for developers and stakeholders, elucidating the design decisions and strategies essential for the creation of Night Keepers, a game that promises a distinctive and engaging RTS experience.   
 
-## Glossary (Definitions and Acronyms)
+## Glossary 
 
 * Player 
 

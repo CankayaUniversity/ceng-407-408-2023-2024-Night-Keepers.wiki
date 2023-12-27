@@ -34,8 +34,39 @@ Furthermore, the scope extends to user-oriented design principles, ensuring an a
 | Singleplayer  | A game mode in which only one player plays the game. |
 | Artificial Intelligence (AI) | The ability of a computer to perform tasks often associated with intelligent beings. |
 
-## Overview of This Document     
+## Overview of the Document
 
+#### **Title I: Document Information**
+
+1. **Glossary:**
+Definitions of key terms and concepts used throughout the document.
+
+#### **Title II: Introduction to the System**
+
+1. **Technologies Used:**
+Key functions and properties of the Night Keepers system.
+
+1. **Activity Diagram:**
+Description of the different types of users and their characteristics.
+
+1. **Class Diagram:**
+High-level requirements for creating the Night Keepers system. 
+
+1. **Sequence Diagram:**
+High-level requirements for creating the Night Keepers system. 
+  
+1. **Home Page:**
+High-level requirements for creating the Night Keepers system.
+
+1. **Main Menu:**
+High-level requirements for creating the Night Keepers system.   
+
+1. **Load Game Page:**
+High-level requirements for creating the Night Keepers system.   
+
+1. **Settings Page:**
+High-level requirements for creating the Night Keepers system.   
+   
 ## Motivation
 
 Night Keepers is fueled by our team seeking to redefine real-time strategy (RTS) gaming. Driven by a collective interest in strategic gameplay, our aim to break traditional boundaries and deliver a captivating experience. Motivated by the synergy of game design, artificial intelligence, and procedural algorithms, our team chose Unity for its familiarity. Night Keepers, driven by a commitment to excellence, stands out in the RTS genre, offering a fresh experience for both seasoned and new players.   

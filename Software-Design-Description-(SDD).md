@@ -27,21 +27,12 @@ Furthermore, the scope extends to user-oriented design principles, ensuring an a
 
 ## Glossary 
 
-* Player 
-
-   The person who plays the game.
-
-* Unity  
-
-   A cross-platform game engine developed by Unity Technologies.
-
-* Singleplayer 
-
-   A game mode in which only one player plays the game.
-
-* Artificial Intelligence (AI) 
-
-   The ability of a computer to perform tasks often associated with intelligent beings.
+| Elements | Details |
+| --- | --- |
+| Player | The person who plays the game. |
+| Unity | A cross-platform game engine developed by Unity Technologies. |
+| Singleplayer  | A game mode in which only one player plays the game. |
+| Artificial Intelligence (AI) | The ability of a computer to perform tasks often associated with intelligent beings. |
 
 ## Overview of This Document     
 

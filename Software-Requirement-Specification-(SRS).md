@@ -68,10 +68,6 @@ In our project, we have multiple resources regions and places where strongholds 
 
 18. **Research Points:** In-game currency used to unlock new technologies and upgrades in the technology tree.
 
-19. **UC (Use Case):** A detailed description of a specific interaction or action that a user (or system) can perform within the game, outlining the steps involved and potential variations.
-
-20. **SRS (Software Requirements Specification):** A comprehensive document outlining the key components, features, and requirements of the Night Keepers real-time strategy game.
-
 ## Overview of the Document
 
 #### **Title I: Document Information**

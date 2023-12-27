@@ -79,6 +79,8 @@ Night Keepers is fueled by our team seeking to redefine real-time strategy (RTS)
 
 ### Activity Diagram
 
+https://cdn.discordapp.com/attachments/1189614821990207708/1189624352212271184/ActivityDiagram.png?ex=659ed703&is=658c6203&hm=70f258f45dda04a27f200c91cdfd20ffc02710f03b05c3f5065caf097b404f3b&
+
 ### Class Diagram
 
 ### Sequence Diagram

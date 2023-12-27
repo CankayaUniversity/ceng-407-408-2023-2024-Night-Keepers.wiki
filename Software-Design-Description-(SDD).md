@@ -79,15 +79,15 @@ Night Keepers is fueled by our team seeking to redefine real-time strategy (RTS)
 
 ### Activity Diagram
 
-![](https://cdn.discordapp.com/attachments/1189614821990207708/1189624352212271184/ActivityDiagram.png?ex=659ed703&is=658c6203&hm=70f258f45dda04a27f200c91cdfd20ffc02710f03b05c3f5065caf097b404f3b&)
+![Activity](https://cdn.discordapp.com/attachments/1189614821990207708/1189624352212271184/ActivityDiagram.png?ex=659ed703&is=658c6203&hm=70f258f45dda04a27f200c91cdfd20ffc02710f03b05c3f5065caf097b404f3b&)
 
 ### Class Diagram
 
-https://cdn.discordapp.com/attachments/1189614821990207708/1189642304395423825/Blank_diagram_2.png?ex=659ee7bb&is=658c72bb&hm=21fa083e11e1873af12ddc5237dbcd0a631a1467ff2a2c652ec0e899e0627145&
+![Class](https://cdn.discordapp.com/attachments/1189614821990207708/1189642304395423825/Blank_diagram_2.png?ex=659ee7bb&is=658c72bb&hm=21fa083e11e1873af12ddc5237dbcd0a631a1467ff2a2c652ec0e899e0627145&)
 
 ### Sequence Diagram
 
-https://cdn.discordapp.com/attachments/1189614821990207708/1189634362233327677/Blank_diagram_1.png?ex=659ee056&is=658c6b56&hm=159b11f711868b982ab1976254e2103a84efd89045c3546bf8f25ed2424e7f12&
+![Sequence](https://cdn.discordapp.com/attachments/1189614821990207708/1189634362233327677/Blank_diagram_1.png?ex=659ee056&is=658c6b56&hm=159b11f711868b982ab1976254e2103a84efd89045c3546bf8f25ed2424e7f12&)
 
 ## User Interface Design
 

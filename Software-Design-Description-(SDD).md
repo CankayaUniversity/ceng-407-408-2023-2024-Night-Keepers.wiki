@@ -83,7 +83,11 @@ https://cdn.discordapp.com/attachments/1189614821990207708/1189624352212271184/A
 
 ### Class Diagram
 
+https://cdn.discordapp.com/attachments/1189614821990207708/1189642304395423825/Blank_diagram_2.png?ex=659ee7bb&is=658c72bb&hm=21fa083e11e1873af12ddc5237dbcd0a631a1467ff2a2c652ec0e899e0627145&
+
 ### Sequence Diagram
+
+https://cdn.discordapp.com/attachments/1189614821990207708/1189634362233327677/Blank_diagram_1.png?ex=659ee056&is=658c6b56&hm=159b11f711868b982ab1976254e2103a84efd89045c3546bf8f25ed2424e7f12&
 
 ## User Interface Design
 
@@ -91,8 +95,13 @@ https://cdn.discordapp.com/attachments/1189614821990207708/1189624352212271184/A
 
 ### Main Menu
 
+https://cdn.discordapp.com/attachments/1189614821990207708/1189624455664783492/image.png?ex=659ed71c&is=658c621c&hm=a7b4b2d521c28dd135d14a6515de0ca591fe3955fc717bd7bef74c6ac458f2cf&
+
 ### Load Game Page
+
+https://cdn.discordapp.com/attachments/1189614821990207708/1189635565679804506/image.png?ex=659ee175&is=658c6c75&hm=74bfdd54387bf51f50aca09ef35d4ec2cb0448f21b3f76bb5644e90c144a3973&
 
 ### Settings Page
 
-                     
+https://cdn.discordapp.com/attachments/1189614821990207708/1189631857738919946/image.png?ex=659ede01&is=658c6901&hm=046983f6295ae3d2c18db1776d5adb73cdef72336f9eb395a973cdf2dc3cc28e&
+                    

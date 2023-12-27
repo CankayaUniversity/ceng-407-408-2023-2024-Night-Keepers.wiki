@@ -32,6 +32,46 @@ In our project, we have multiple resources regions and places where strongholds 
 
 ## Glossary
 
+1. **Day and Night Cycle:** The recurring transition between daytime and nighttime within the game, influencing gameplay, resource management, and enemy behavior.
+
+2. **Resource Nodes:** Specific locations on the game map where players can gather essential resources such as wood, stone, iron, and research points.
+
+3. **Population Management:** The strategic control and allocation of the in-game population to various tasks, including resource collection, construction, and research.
+
+4. **Defence Structures:** Buildings and units strategically placed by the player to protect their base during night-time attacks.
+
+5. **Unit AI:** The artificial intelligence controlling the behavior of military units, villagers, and enemy units during different phases of the game.
+
+6. **Technology Tree:** A comprehensive system allowing players to unlock new technologies and upgrades using accumulated research points.
+
+7. **HUD (Heads-Up Display):** The graphical user interface element providing real-time information to the player, including resource indicators, day-and-night cycle status, and other essential details.
+
+8. **Unit Production:** The process of creating soldiers, vehicles, and other types of troops in the player's base to strengthen the army and prepare for potential night attacks.
+
+9. **Upgrade:** The action of enhancing the capabilities of buildings or units in the game, providing advanced features, increased efficiency, or additional benefits.
+
+10. **Night-Time Battles:** Intense battles that occur during the night phase of the game, where the player defends their base against enemy attacks.
+
+11. **Base Breach:** The undesirable outcome of an enemy successfully infiltrating the player's base during night-time attacks.
+
+12. **AI (Artificial Intelligence):** The automated system controlling various aspects of the game, including enemy behavior, unit actions, and strategic decision-making.
+
+13. **Progress Indicator:** A visual representation, often in the form of a timer, displaying the progression of an ongoing process, such as building construction or unit production.
+
+14. **Main Menu:** The primary interface allowing players to access key features of the game, including starting a new game, loading saved games, accessing options, and exiting the game.
+
+15. **Procedural Algorithms:** Algorithms used to generate random or semi-random content, such as map layouts, to enhance replayability.
+
+16. **Daytime Phase:** The period in the game where players focus on resource management, building construction, and strategic planning.
+
+17. **Night-Time Phase:** The period in the game characterized by darkness and intense battles, where players defend their base against enemy attacks.
+
+18. **Research Points:** In-game currency used to unlock new technologies and upgrades in the technology tree.
+
+19. **UC (Use Case):** A detailed description of a specific interaction or action that a user (or system) can perform within the game, outlining the steps involved and potential variations.
+
+20. **SRS (Software Requirements Specification):** A comprehensive document outlining the key components, features, and requirements of the Night Keepers real-time strategy game.
+
 ## Overview of the Document
 
 #### **Title I: Document Information**

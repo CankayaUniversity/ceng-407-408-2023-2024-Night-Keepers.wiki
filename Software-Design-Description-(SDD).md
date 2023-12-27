@@ -30,8 +30,34 @@ Furthermore, the scope extends to user-oriented design principles, ensuring an a
 
 * Artificial Intelligence (AI) 
 
-   The ability of a computer to perform tasks often associated with intelligent beings.     
+   The ability of a computer to perform tasks often associated with intelligent beings.
+
+## Overview of This Document     
 
 ## Motivation
 
-Night Keepers is fueled by our team seeking to redefine real-time strategy (RTS) gaming. Driven by a collective interest in strategic gameplay, our aim to break traditional boundaries and deliver a captivating experience. Motivated by the synergy of game design, artificial intelligence, and procedural algorithms, our team chose Unity for its familiarity. Night Keepers, driven by a commitment to excellence, stands out in the RTS genre, offering a fresh experience for both seasoned and new players.                        
+Night Keepers is fueled by our team seeking to redefine real-time strategy (RTS) gaming. Driven by a collective interest in strategic gameplay, our aim to break traditional boundaries and deliver a captivating experience. Motivated by the synergy of game design, artificial intelligence, and procedural algorithms, our team chose Unity for its familiarity. Night Keepers, driven by a commitment to excellence, stands out in the RTS genre, offering a fresh experience for both seasoned and new players.   
+
+# System Design
+
+## Architectural Design
+
+### Technologies Used
+
+### Activity Diagram
+
+### Class Diagram
+
+### Sequence Diagram
+
+## User Interface Design
+
+### Home Page
+
+### Main Menu
+
+### Load Game Page
+
+### Settings Page
+
+                     

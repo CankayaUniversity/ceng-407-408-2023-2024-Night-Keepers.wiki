@@ -27,7 +27,7 @@ Furthermore, the scope extends to user-oriented design principles, ensuring an a
 
 ## Glossary 
 
-| Elements | Details |
+| Term | Definiton |
 | --- | --- |
 | Player | The person who plays the game. |
 | Unity | A cross-platform game engine developed by Unity Technologies. |

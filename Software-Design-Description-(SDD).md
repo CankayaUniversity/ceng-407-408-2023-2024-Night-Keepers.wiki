@@ -12,7 +12,21 @@ In this project, we serves as a comprehensive guide, detailing the intricate arc
 
 This document outlines the scope and parameters guiding the design of Night Keepers, a Real-Time Strategy (RTS) game. It delves into the architectural considerations, engineering methodologies, and strategic elements employed in the game's development. The scope encompasses the utilization of Unity's artificial intelligence library and procedural algorithms for opponent behavior, as well as procedural map generation for heightened replayability. Night Keepers is a single-player experience pitting users against an AI adversary, set within a 3D virtual plane with multiple resource regions and stronghold locations. The game revolves around survival during a dynamic day-and-night cycle, demanding strategic resource management and population protection. The document provides insights into the integration of various engineering disciplines to address these challenges.  
 
-Furthermore, the scope extends to user-oriented design principles, ensuring an accessible yet challenging gameplay experience for both RTS enthusiasts and newcomers. It highlights the importance of Unity's AI library in crafting the opponent's behavior and emphasizes procedural algorithms for map creation. In essence, this document serves as a guide for developers and stakeholders, elucidating the design decisions and strategies essential for the creation of Night Keepers, a game that promises a distinctive and engaging RTS experience.       
+Furthermore, the scope extends to user-oriented design principles, ensuring an accessible yet challenging gameplay experience for both RTS enthusiasts and newcomers. It highlights the importance of Unity's AI library in crafting the opponent's behavior and emphasizes procedural algorithms for map creation. In essence, this document serves as a guide for developers and stakeholders, elucidating the design decisions and strategies essential for the creation of Night Keepers, a game that promises a distinctive and engaging RTS experience.   
+
+Glossary (Definitions and Acronyms)
+
+* Player 
+   The person who plays the game.
+
+* Unity  
+   A cross-platform game engine developed by Unity Technologies.
+
+* Singleplayer 
+   A game mode in which only one player plays the game.
+
+* Artificial Intelligence (AI) 
+   The ability of a computer to perform tasks often associated with intelligent beings.     
 
 ## Motivation
 

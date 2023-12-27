@@ -95,13 +95,13 @@ Night Keepers is fueled by our team seeking to redefine real-time strategy (RTS)
 
 ### Main Menu
 
-https://cdn.discordapp.com/attachments/1189614821990207708/1189624455664783492/image.png?ex=659ed71c&is=658c621c&hm=a7b4b2d521c28dd135d14a6515de0ca591fe3955fc717bd7bef74c6ac458f2cf&
+![MainMenu](https://cdn.discordapp.com/attachments/1189614821990207708/1189624455664783492/image.png?ex=659ed71c&is=658c621c&hm=a7b4b2d521c28dd135d14a6515de0ca591fe3955fc717bd7bef74c6ac458f2cf&)
 
 ### Load Game Page
 
-https://cdn.discordapp.com/attachments/1189614821990207708/1189635565679804506/image.png?ex=659ee175&is=658c6c75&hm=74bfdd54387bf51f50aca09ef35d4ec2cb0448f21b3f76bb5644e90c144a3973&
+![LoadGame](https://cdn.discordapp.com/attachments/1189614821990207708/1189635565679804506/image.png?ex=659ee175&is=658c6c75&hm=74bfdd54387bf51f50aca09ef35d4ec2cb0448f21b3f76bb5644e90c144a3973&)
 
 ### Settings Page
 
-https://cdn.discordapp.com/attachments/1189614821990207708/1189631857738919946/image.png?ex=659ede01&is=658c6901&hm=046983f6295ae3d2c18db1776d5adb73cdef72336f9eb395a973cdf2dc3cc28e&
+![Settings](https://cdn.discordapp.com/attachments/1189614821990207708/1189631857738919946/image.png?ex=659ede01&is=658c6901&hm=046983f6295ae3d2c18db1776d5adb73cdef72336f9eb395a973cdf2dc3cc28e&)
                     

@@ -38,36 +38,9 @@ Furthermore, the scope extends to user-oriented design principles, ensuring an a
 
 ## Overview of the Document
 
-#### **Title I: Document Information**
+#### Title I: Document Information
 
-1. **Glossary:**
-Definitions of key terms and concepts used throughout the document.
-
-#### **Title II: Introduction to the System**
-
-1. **Technologies Used:**
-Key functions and properties of the Night Keepers system.
-
-1. **Activity Diagram:**
-Description of the different types of users and their characteristics.
-
-1. **Class Diagram:**
-High-level requirements for creating the Night Keepers system. 
-
-1. **Sequence Diagram:**
-High-level requirements for creating the Night Keepers system. 
-  
-1. **Home Page:**
-High-level requirements for creating the Night Keepers system.
-
-1. **Main Menu:**
-High-level requirements for creating the Night Keepers system.   
-
-1. **Load Game Page:**
-High-level requirements for creating the Night Keepers system.   
-
-1. **Settings Page:**
-High-level requirements for creating the Night Keepers system.   
+#### Title II: Introduction to the System
    
 ## Motivation
 
@@ -78,6 +51,13 @@ Night Keepers is fueled by our team seeking to redefine real-time strategy (RTS)
 ## Architectural Design
 
 ### Technologies Used
+
+* Unity Engine
+* Autodesk Maya
+* Substance Painter
+* Visual Studio
+* C#
+* Adobe XD
 
 ### Activity Diagram
 
@@ -92,6 +72,8 @@ Night Keepers is fueled by our team seeking to redefine real-time strategy (RTS)
 ![Sequence](https://cdn.discordapp.com/attachments/1189614821990207708/1189634362233327677/Blank_diagram_1.png?ex=659ee056&is=658c6b56&hm=159b11f711868b982ab1976254e2103a84efd89045c3546bf8f25ed2424e7f12&)
 
 ## User Interface Design
+
+In this section, we will state our designs for possible use cases and explain what features are included for each UI screen.
 
 ### Home Page
 

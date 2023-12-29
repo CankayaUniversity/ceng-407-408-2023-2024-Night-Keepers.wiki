@@ -75,8 +75,6 @@ Night Keepers is fueled by our team seeking to redefine real-time strategy (RTS)
 
 In this section, we will state our designs for possible use cases and explain what features are included for each UI screen.
 
-### Home Page
-
 ### Main Menu
 
 ![MainMenu](https://cdn.discordapp.com/attachments/1189614821990207708/1189624455664783492/image.png?ex=659ed71c&is=658c621c&hm=a7b4b2d521c28dd135d14a6515de0ca591fe3955fc717bd7bef74c6ac458f2cf&)

@@ -23,8 +23,10 @@ The user can personalize system performance and gameplay tuning here by adjustin
 
 # In-Game # 
 The screen that appears when you start the game. 
+
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/54476824/66a98eaa-3aa1-41f7-b701-efb3d4be5622)
 
 HUD display adjusted to be easier to understand and accessible to users
+
 ![Untitled](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/54476824/62d5926a-bbf3-474c-b8c7-3ec8cbbc284b)
 

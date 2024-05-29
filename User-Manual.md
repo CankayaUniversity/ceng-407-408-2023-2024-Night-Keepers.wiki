@@ -1,9 +1,9 @@
 # System Requirements # 
 ### Minimum Requirements:
-**Operating System:** Windows XP
-**Processor:** Intel Core i3-10100
-**Memory:** 4GB RAM
-**Storage:** At least 900 MB of free disk space
+* **Operating System:** Windows XP
+* **Processor:** Intel Core i3-10100
+* **Memory:** 4GB RAM
+* **Storage:** At least 900 MB of free disk space
 
 ### Recommended Requirements:
  **Operating System:** Windows 8

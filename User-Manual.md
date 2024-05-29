@@ -30,7 +30,13 @@ HUD display adjusted to be easier to understand and accessible to users
 
 ![Untitled](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/54476824/62d5926a-bbf3-474c-b8c7-3ec8cbbc284b)
 
-## Settings ##
+## Resarch Tree ##
 A simplified Research tree for easy understanding
 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/54476824/ab1f0b56-3739-4259-ada5-969e12f086f9)
+
+## Building ##
+Showing the building to be preview in advance makes it easier for the user to position it strategically.
+
+![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/54476824/5759b6a5-ca41-410a-9244-20ac143f6f39)
+

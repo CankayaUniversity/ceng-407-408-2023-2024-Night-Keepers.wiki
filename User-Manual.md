@@ -15,5 +15,8 @@
 When the game is started, the UI that appears before the player on the main screen includes the options of starting the game, settings and exiting the game.
 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/54476824/858fe8c7-424d-4f57-8b36-eba40bb9889a)
+
 ## Settings ##
+The user can personalize system performance and gameplay tuning here by adjusting game preferences on this screen.
+
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/54476824/6fcaced6-c770-4094-80da-d57ef3e409c4)

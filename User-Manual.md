@@ -6,10 +6,10 @@
 * **Storage:** At least 900 MB of free disk space
 
 ### Recommended Requirements:
- **Operating System:** Windows 8
- **Processor:** Intel Core i5-9400F
- **Memory:** 6GB RAM
- **Storage:** At least 1 GB of free disk space
+*  **Operating System:** Windows 8
+*  **Processor:** Intel Core i5-9400F
+*  **Memory:** 6GB RAM
+*  **Storage:** At least 1 GB of free disk space
 
 # Main Menu #  
 When the game is started, the UI that appears before the player on the main screen includes the options of starting the game, settings and exiting the game.

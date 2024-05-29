@@ -39,4 +39,7 @@ A simplified Research tree for easy understanding
 Showing the building to be preview in advance makes it easier for the user to position it strategically.
 
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/54476824/5759b6a5-ca41-410a-9244-20ac143f6f39)
+## Enemies ##
+The location of the enemies is determined by the indicator at the edges of the game screen.
 
+![Untitled](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/assets/54476824/7222d095-0247-48c2-b7ab-3e3d4b5cdb63)

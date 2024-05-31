@@ -24,7 +24,7 @@
 > * [Software Design Description (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Software-Design-Description-(SDD))
 > * [User Manual](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/User-Manual)
 >
-> * [Project Demo Video](https://www.youtube.com/watch?v=u31qwQUeGuM)
+> * [Project Demo Video](https://www.youtube.com/watch?v=LDlVeoMXcQI)
 
 ## Team Members
 >

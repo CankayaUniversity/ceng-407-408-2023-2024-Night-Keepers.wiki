@@ -265,7 +265,7 @@ Light source which falls from a direction on all objects in the game scene.
 | **Dependency** | None                                                                                                                                    |
 | **Procedure**  | To optimize the models, we reduced the number of polygons of 3D Assets away from the camera using the Level of Detail method, and by combining multiple similar models, we reduced the number of Batches and increased our game from 30 fps avg. before optimization to 300 fps after optimization. |
 
-### GP.FPS.02
+### 7.2 GP.FPS.02
 
 | TC_ID    | GP.FPS.02  |
 |----------|-------------|
@@ -275,7 +275,7 @@ Light source which falls from a direction on all objects in the game scene.
 | **Dependency** | None |
 | **Procedure** | We calculated the sun angle in our scene and applied subsurface in a way that is opposite to this angle. |
 
-### GP.FPS.03
+### 7.3 GP.FPS.03
 
 | TC_ID    | GP.FPS.03  |
 |----------|-------------|
@@ -285,7 +285,7 @@ Light source which falls from a direction on all objects in the game scene.
 | **Dependency** | None |
 | **Procedure** | We solved this problem using a plane model with 2 triangles. |
 
-### GP.FPS.04
+### 7.4 GP.FPS.04
 
 | TC_ID    | GP.FPS.04  |
 |----------|-------------|
@@ -295,7 +295,7 @@ Light source which falls from a direction on all objects in the game scene.
 | **Dependency** | None |
 | **Procedure** | We turned off the shader casting of the models of the grids. |
 
-### GP.SQ.01
+### 7.5 GP.SQ.01
 
 | TC_ID    | GP.SQ.01  |
 |----------|-------------|
@@ -305,7 +305,7 @@ Light source which falls from a direction on all objects in the game scene.
 | **Dependency** | None |
 | **Procedure** | We created a smooth alpha map using trigonometric functions in the custom shader and used this alpha map as a vertex displacement in our model. |
 
-### GP.SQ.02
+### 7.6 GP.SQ.02
 
 | TC_ID    | GP.SQ.02  |
 |----------|-------------|
@@ -315,7 +315,7 @@ Light source which falls from a direction on all objects in the game scene.
 | **Dependency** | None |
 | **Procedure** | We calculated the sun angle in our scene and applied subsurface in a way that is opposite to this angle. |
 
-### GP.SQ.03
+### 7.7 GP.SQ.03
 
 | TC_ID    | GP.SQ.03  |
 |----------|-------------|
@@ -325,7 +325,7 @@ Light source which falls from a direction on all objects in the game scene.
 | **Dependency** | None |
 | **Procedure** | By calculating the sun angle in our scene, we made our models more prominent by using an emissive map correctly for this angle. |
 
-### GP.SQ.04
+### 7.8 GP.SQ.04
 
 | TC_ID    | GP.SQ.04  |
 |----------|-------------|
@@ -335,7 +335,7 @@ Light source which falls from a direction on all objects in the game scene.
 | **Dependency** | None |
 | **Procedure** | Using a noise alpha map and position, we animated the model to dissolve from top to bottom. |
 
-### AIB.PF.01
+### 7.9 AIB.PF.01
 
 | TC_ID    | AIB.PF.01  |
 |----------|-------------|
@@ -345,7 +345,7 @@ Light source which falls from a direction on all objects in the game scene.
 | **Dependency** | None |
 | **Procedure** | Unity Navmesh agent uses A* to find a path. |
 
-### AIB.PF.02
+### 7.10 AIB.PF.02
 
 | TC_ID    | AIB.PF.02  |
 |----------|-------------|
@@ -355,7 +355,7 @@ Light source which falls from a direction on all objects in the game scene.
 | **Dependency** | None |
 | **Procedure** | Unity Navmesh agent uses A* to find a path without hitting buildings. |
 
-### AIB.SM.01
+### 7.11 AIB.SM.01
 
 | TC_ID    | AIB.SM.01  |
 |----------|-------------|
@@ -365,7 +365,7 @@ Light source which falls from a direction on all objects in the game scene.
 | **Dependency** | None |
 | **Procedure** | Units are using state machine to switch between different behaviours. |
 
-### AIB.SM.02
+### 7.12 AIB.SM.02
 
 | TC_ID    | AIB.SM.02  |
 |----------|-------------|
@@ -375,7 +375,7 @@ Light source which falls from a direction on all objects in the game scene.
 | **Dependency** | None |
 | **Procedure** | Units use physics cast to identify enemy unit. |
 
-### UI.MM.01
+### 7.13 UI.MM.01
 
 | TC_ID    | UI.MM.01  |
 |----------|-------------|
@@ -385,7 +385,7 @@ Light source which falls from a direction on all objects in the game scene.
 | **Dependency** | None |
 | **Procedure** | Main Menu script has been created to start the game. |
 
-### UI.MM.02
+### 7.14 UI.MM.02
 
 | TC_ID    | UI.MM.02  |
 |----------|-------------|
@@ -395,7 +395,7 @@ Light source which falls from a direction on all objects in the game scene.
 | **Dependency** | None |
 | **Procedure** | Options Menu script has been created to set the settings of the game. |
 
-### UI.MM.03
+### 7.15 UI.MM.03
 
 | TC_ID    | UI.MM.03  |
 |----------|-------------|
@@ -405,7 +405,7 @@ Light source which falls from a direction on all objects in the game scene.
 | **Dependency** | None |
 | **Procedure** | Quit function has been used to exit the game. |
 
-### UI.BUI.01
+### 7.16 UI.BUI.01
 
 | TC_ID    | UI.BUI.01  |
 |----------|-------------|
@@ -415,7 +415,7 @@ Light source which falls from a direction on all objects in the game scene.
 | **Dependency** | None |
 | **Procedure** | Buttons were created for buildings and assigned to these buttons. |
 
-### UI.BUI.02
+### 7.17 UI.BUI.02
 
 | TC_ID    | UI.BUI.02  |
 |----------|-------------|
@@ -425,7 +425,7 @@ Light source which falls from a direction on all objects in the game scene.
 | **Dependency** | None |
 | **Procedure** | A return button has been created. |
 
-### UI.DNU.01
+### 7.18 UI.DNU.01
 
 | TC_ID    | UI.DNU.01  |
 |----------|-------------|
@@ -435,7 +435,7 @@ Light source which falls from a direction on all objects in the game scene.
 | **Dependency** | None |
 | **Procedure** | An asset showing the day and night cycle was created. |
 
-### UI.PM.01
+### 7.19 UI.PM.01
 
 | TC_ID    | UI.PM.01  |
 |----------|-------------|
@@ -445,7 +445,7 @@ Light source which falls from a direction on all objects in the game scene.
 | **Dependency** | None |
 | **Procedure** | Stop button has been created. |
 
-### UI.PM.02
+### 7.20 UI.PM.02
 
 | TC_ID    | UI.PM.02  |
 |----------|-------------|
@@ -455,7 +455,7 @@ Light source which falls from a direction on all objects in the game scene.
 | **Dependency** | None |
 | **Procedure** | Stop button has been created. |
 
-### REC.RP.01
+### 7.21 REC.RP.01
 
 | TC_ID    | REC.RP.01  |
 |----------|-------------|
@@ -465,7 +465,7 @@ Light source which falls from a direction on all objects in the game scene.
 | **Dependency** | None |
 | **Procedure** | Research buildings gather research points with time. |
 
-### REC.UB.01
+### 7.22 REC.UB.01
 
 | TC_ID    | REC.UB.01  |
 |----------|-------------|
@@ -475,7 +475,7 @@ Light source which falls from a direction on all objects in the game scene.
 | **Dependency** | None |
 | **Procedure** | By spending research points, you can acquire new upgrades. |
 
-### REC.UNB.01
+### 7.23 REC.UNB.01
 
 | TC_ID    | REC.UNB.01  |
 |----------|-------------|
@@ -485,7 +485,7 @@ Light source which falls from a direction on all objects in the game scene.
 | **Dependency** | None |
 | **Procedure** | By spending research points, you can unlock new buildings. |
 
-### RG.RC.01
+### 7.24 RG.RC.01
 
 | TC_ID    | RG.RC.01  |
 |----------|-------------|
@@ -495,7 +495,7 @@ Light source which falls from a direction on all objects in the game scene.
 | **Dependency** | None |
 | **Procedure** | Limiting the max number of resources keeps the balance. |
 
-### RG.RC.02
+### 7.25 RG.RC.02
 
 | TC_ID    | RG.RC.02  |
 |----------|-------------|
@@ -505,7 +505,7 @@ Light source which falls from a direction on all objects in the game scene.
 | **Dependency** | None |
 | **Procedure** | Construct costs are set in a way that is balanced. |
 
-### RG.RC.03
+### 7.26 RG.RC.03
 
 | TC_ID    | RG.RC.03  |
 |----------|-------------|
@@ -515,7 +515,7 @@ Light source which falls from a direction on all objects in the game scene.
 | **Dependency** | None |
 | **Procedure** | Every resource building has its own visual model. |
 
-### MG.GC.01
+### 7.27 MG.GC.01
 
 | TC_ID    | MG.GC.01  |
 |----------|-------------|
@@ -525,7 +525,7 @@ Light source which falls from a direction on all objects in the game scene.
 | **Dependency** | None |
 | **Procedure** | Resources are allocated by probability. |
 
-### MG.GC.02
+### 7.28 MG.GC.02
 
 | TC_ID    | MG.GC.02  |
 |----------|-------------|
@@ -535,7 +535,7 @@ Light source which falls from a direction on all objects in the game scene.
 | **Dependency** | None |
 | **Procedure** | Unity random function is used with a seed. |
 
-### DNC.RC.01
+### 7.29 DNC.RC.01
 
 | TC_ID    | DNC.RC.01  |
 |----------|-------------|
@@ -545,7 +545,7 @@ Light source which falls from a direction on all objects in the game scene.
 | **Dependency** | None |
 | **Procedure** | Player cannot earn at night. |
 
-### DNC.DL.01
+### 7.30 DNC.DL.01
 
 | TC_ID    | DNC.DL.01  |
 |----------|-------------|
@@ -555,7 +555,7 @@ Light source which falls from a direction on all objects in the game scene.
 | **Dependency** | None |
 | **Procedure** | Directional Light rotates to mimic sun movement. |
 
-### DNC.DL.02
+### 7.31 DNC.DL.02
 
 | TC_ID    | DNC.DL.02  |
 |----------|-------------|

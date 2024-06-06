@@ -255,7 +255,8 @@ Light source which falls from a direction on all objects in the game scene.
 
 # 7. Detailed Test Cases
 
-## 7.1 GP.FPS.01
+### 7.1 GP.FPS.01
+
 | TC_ID       | GP.FPS.01                                                                                                                                   |
 |-------------|---------------------------------------------------------------------------------------------------------------------------------------------|
 | **Purpose** | Due to the polygon count of 3D assets and the large number of models, it led to an increase in the number of Batches in our Scene, resulting in a large fps loss. |
@@ -263,6 +264,310 @@ Light source which falls from a direction on all objects in the game scene.
 | **Priority**  | High                                                                                                                                       |
 | **Dependency** | None                                                                                                                                    |
 | **Procedure**  | To optimize the models, we reduced the number of polygons of 3D Assets away from the camera using the Level of Detail method, and by combining multiple similar models, we reduced the number of Batches and increased our game from 30 fps avg. before optimization to 300 fps after optimization. |
+
+### GP.FPS.02
+
+| TC_ID    | GP.FPS.02  |
+|----------|-------------|
+| **Purpose** | To apply subsurface scattering, we needed to calculate the thickness of these models in our vegetation, but calculating the thickness of all models at runtime had a negative impact on our fps. |
+| **Requirements** | 3.1.1 |
+| **Priority** | High |
+| **Dependency** | None |
+| **Procedure** | We calculated the sun angle in our scene and applied subsurface in a way that is opposite to this angle. |
+
+### GP.FPS.03
+
+| TC_ID    | GP.FPS.03  |
+|----------|-------------|
+| **Purpose** | We created the grids we created using the Unity Default plane, but the Unity default grid was increasing the number of batches due to the high polygon. |
+| **Requirements** | 3.1.1 |
+| **Priority** | Medium |
+| **Dependency** | None |
+| **Procedure** | We solved this problem using a plane model with 2 triangles. |
+
+### GP.FPS.04
+
+| TC_ID    | GP.FPS.04  |
+|----------|-------------|
+| **Purpose** | The grid shaders we created were decreasing our fps due to shadow casting. |
+| **Requirements** | 3.1.1 |
+| **Priority** | Medium |
+| **Dependency** | None |
+| **Procedure** | We turned off the shader casting of the models of the grids. |
+
+### GP.SQ.01
+
+| TC_ID    | GP.SQ.01  |
+|----------|-------------|
+| **Purpose** | We saw that there is no wind simulation for vegetation in Unity Default shaders. |
+| **Requirements** | 3.1.2 |
+| **Priority** | High |
+| **Dependency** | None |
+| **Procedure** | We created a smooth alpha map using trigonometric functions in the custom shader and used this alpha map as a vertex displacement in our model. |
+
+### GP.SQ.02
+
+| TC_ID    | GP.SQ.02  |
+|----------|-------------|
+| **Purpose** | We saw that there is no subsurface scattering for vegetation in Unity Default shaders. |
+| **Requirements** | 3.1.2 |
+| **Priority** | High |
+| **Dependency** | None |
+| **Procedure** | We calculated the sun angle in our scene and applied subsurface in a way that is opposite to this angle. |
+
+### GP.SQ.03
+
+| TC_ID    | GP.SQ.03  |
+|----------|-------------|
+| **Purpose** | We saw that there is no rim lighting in Unity Default shaders. |
+| **Requirements** | 3.1.2 |
+| **Priority** | High |
+| **Dependency** | None |
+| **Procedure** | By calculating the sun angle in our scene, we made our models more prominent by using an emissive map correctly for this angle. |
+
+### GP.SQ.04
+
+| TC_ID    | GP.SQ.04  |
+|----------|-------------|
+| **Purpose** | In the Unity Default shader, we saw that there is no shader for us to make the dissolve animation of our buildings. |
+| **Requirements** | 3.1.2 |
+| **Priority** | Low |
+| **Dependency** | None |
+| **Procedure** | Using a noise alpha map and position, we animated the model to dissolve from top to bottom. |
+
+### AIB.PF.01
+
+| TC_ID    | AIB.PF.01  |
+|----------|-------------|
+| **Purpose** | Units can find their way around the map. |
+| **Requirements** | 3.2.1 |
+| **Priority** | High |
+| **Dependency** | None |
+| **Procedure** | Unity Navmesh agent uses A* to find a path. |
+
+### AIB.PF.02
+
+| TC_ID    | AIB.PF.02  |
+|----------|-------------|
+| **Purpose** | Units can find their way around the map without crashing into buildings. |
+| **Requirements** | 3.2.1 |
+| **Priority** | High |
+| **Dependency** | None |
+| **Procedure** | Unity Navmesh agent uses A* to find a path without hitting buildings. |
+
+### AIB.SM.01
+
+| TC_ID    | AIB.SM.01  |
+|----------|-------------|
+| **Purpose** | Units are successfully shifting from chase behavior to attack behavior. |
+| **Requirements** | 3.2.2 |
+| **Priority** | High |
+| **Dependency** | None |
+| **Procedure** | Units are using state machine to switch between different behaviours. |
+
+### AIB.SM.02
+
+| TC_ID    | AIB.SM.02  |
+|----------|-------------|
+| **Purpose** | Units can identify enemy units. |
+| **Requirements** | 3.2.2 |
+| **Priority** | High |
+| **Dependency** | None |
+| **Procedure** | Units use physics cast to identify enemy unit. |
+
+### UI.MM.01
+
+| TC_ID    | UI.MM.01  |
+|----------|-------------|
+| **Purpose** | Tested the launch button to start the game. |
+| **Requirements** | 3.3.1 |
+| **Priority** | High |
+| **Dependency** | None |
+| **Procedure** | Main Menu script has been created to start the game. |
+
+### UI.MM.02
+
+| TC_ID    | UI.MM.02  |
+|----------|-------------|
+| **Purpose** | Tested options button to change and adjust the game's settings. |
+| **Requirements** | 3.3.1 |
+| **Priority** | High |
+| **Dependency** | None |
+| **Procedure** | Options Menu script has been created to set the settings of the game. |
+
+### UI.MM.03
+
+| TC_ID    | UI.MM.03  |
+|----------|-------------|
+| **Purpose** | The quit button to exit the game was tested. |
+| **Requirements** | 3.3.1 |
+| **Priority** | High |
+| **Dependency** | None |
+| **Procedure** | Quit function has been used to exit the game. |
+
+### UI.BUI.01
+
+| TC_ID    | UI.BUI.01  |
+|----------|-------------|
+| **Purpose** | Buildings are selected by pressing on their respective buttons. |
+| **Requirements** | 3.3.2 |
+| **Priority** | High |
+| **Dependency** | None |
+| **Procedure** | Buttons were created for buildings and assigned to these buttons. |
+
+### UI.BUI.02
+
+| TC_ID    | UI.BUI.02  |
+|----------|-------------|
+| **Purpose** | Navigate the menu by pressing the menu and back buttons. |
+| **Requirements** | 3.3.2 |
+| **Priority** | Medium |
+| **Dependency** | None |
+| **Procedure** | A return button has been created. |
+
+### UI.DNU.01
+
+| TC_ID    | UI.DNU.01  |
+|----------|-------------|
+| **Purpose** | The interface shows whether it is day or night. |
+| **Requirements** | 3.3.3 |
+| **Priority** | High |
+| **Dependency** | None |
+| **Procedure** | An asset showing the day and night cycle was created. |
+
+### UI.PM.01
+
+| TC_ID    | UI.PM.01  |
+|----------|-------------|
+| **Purpose** | Tested pause button to stop the game. |
+| **Requirements** | 3.3.4 |
+| **Priority** | High |
+| **Dependency** | None |
+| **Procedure** | Stop button has been created. |
+
+### UI.PM.02
+
+| TC_ID    | UI.PM.02  |
+|----------|-------------|
+| **Purpose** | Tested pause button to open the menu. |
+| **Requirements** | 3.3.4 |
+| **Priority** | High |
+| **Dependency** | None |
+| **Procedure** | Stop button has been created. |
+
+### REC.RP.01
+
+| TC_ID    | REC.RP.01  |
+|----------|-------------|
+| **Purpose** | Research points acquired after building the research building. |
+| **Requirements** | 3.4.1 |
+| **Priority** | High |
+| **Dependency** | None |
+| **Procedure** | Research buildings gather research points with time. |
+
+### REC.UB.01
+
+| TC_ID    | REC.UB.01  |
+|----------|-------------|
+| **Purpose** | Buildings can be upgraded via research tree. |
+| **Requirements** | 3.4.2 |
+| **Priority** | High |
+| **Dependency** | None |
+| **Procedure** | By spending research points, you can acquire new upgrades. |
+
+### REC.UNB.01
+
+| TC_ID    | REC.UNB.01  |
+|----------|-------------|
+| **Purpose** | Buildings can be unlocked via research tree. |
+| **Requirements** | 3.4.3 |
+| **Priority** | High |
+| **Dependency** | None |
+| **Procedure** | By spending research points, you can unlock new buildings. |
+
+### RG.RC.01
+
+| TC_ID    | RG.RC.01  |
+|----------|-------------|
+| **Purpose** | The number of resources gained in the building should be sufficient for the player to continue the game, but not more than necessary. |
+| **Requirements** | 3.5.1 |
+| **Priority** | High |
+| **Dependency** | None |
+| **Procedure** | Limiting the max number of resources keeps the balance. |
+
+### RG.RC.02
+
+| TC_ID    | RG.RC.02  |
+|----------|-------------|
+| **Purpose** | Buildings, e.g. Farm Building, Stone Building, Lumberjack Building, etc., do not have too much or too little construction material. |
+| **Requirements** | 3.5.1 |
+| **Priority** | High |
+| **Dependency** | None |
+| **Procedure** | Construct costs are set in a way that is balanced. |
+
+### RG.RC.03
+
+| TC_ID    | RG.RC.03  |
+|----------|-------------|
+| **Purpose** | Having visual models specific to a resource so that players can understand where that resource is located. |
+| **Requirements** | 3.5.1 |
+| **Priority** | Medium |
+| **Dependency** | None |
+| **Procedure** | Every resource building has its own visual model. |
+
+### MG.GC.01
+
+| TC_ID    | MG.GC.01  |
+|----------|-------------|
+| **Purpose** | Propagation algorithm should be made to make resource allocations smoother. |
+| **Requirements** | 3.6.1 |
+| **Priority** | High |
+| **Dependency** | None |
+| **Procedure** | Resources are allocated by probability. |
+
+### MG.GC.02
+
+| TC_ID    | MG.GC.02  |
+|----------|-------------|
+| **Purpose** | Seed algorithm must be made so that the generated map can be generated again. |
+| **Requirements** | 3.6.1 |
+| **Priority** | High |
+| **Dependency** | None |
+| **Procedure** | Unity random function is used with a seed. |
+
+### DNC.RC.01
+
+| TC_ID    | DNC.RC.01  |
+|----------|-------------|
+| **Purpose** | Restrict player resource spending and earning to daytime. |
+| **Requirements** | 3.7.1 |
+| **Priority** | High |
+| **Dependency** | None |
+| **Procedure** | Player cannot earn at night. |
+
+### DNC.DL.01
+
+| TC_ID    | DNC.DL.01  |
+|----------|-------------|
+| **Purpose** | Directional Light needs to be rotated to match the morning and evening duration of the game to ensure a day-night cycle. |
+| **Requirements** | 3.7.2 |
+| **Priority** | High |
+| **Dependency** | None |
+| **Procedure** | Directional Light rotates to mimic sun movement. |
+
+### DNC.DL.02
+
+| TC_ID    | DNC.DL.02  |
+|----------|-------------|
+| **Purpose** | In the day and night cycle, the base color of Directional Light should be suitable for this cycle. |
+| **Requirements** | 3.2.4 |
+| **Priority** | Medium |
+| **Dependency** | None |
+| **Procedure** | The color of light changes according to time. |
+
+
+
+
 
 
 

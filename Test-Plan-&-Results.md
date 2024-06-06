@@ -13,11 +13,11 @@ _Department of Computer Engineering, Çankaya University_
 
 # 1. Introduction
 
-## Overview
+## 1.1. Overview
 
 This test aims to measure the Night Keepers game's gameplay mechanics, in-game balance, optimization and the level of enjoyment that players will get from the game.
 
-## Scope
+## 1.2. Scope
 
 This testing document covers all major aspects of the "Night Keepers" game, including but not limited to:
 
@@ -27,7 +27,7 @@ This testing document covers all major aspects of the "Night Keepers" game, incl
 * Performance: Load times, frame rates, and responsiveness across different hardware configurations.
 * Functionality: Ensuring all game features work as intended, including resource gathering, unit production, and day-night transitions.
 
-## Terminology
+## 1.3. Terminology
 
 | Acronym | Definition            |
 |---------|-----------------------|

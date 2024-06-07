@@ -27,6 +27,8 @@
 > * [Project Demo Video](https://www.youtube.com/watch?v=LDlVeoMXcQI)
 >
 > * [Test Plan & Results](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Test-Plan-&-Results)
+>
+> * [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Night-Keepers/wiki/Project-Poster)
 
 ## Team Members
 >

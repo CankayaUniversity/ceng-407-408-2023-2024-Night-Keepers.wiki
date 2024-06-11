@@ -65,6 +65,7 @@ This testing document covers all major aspects of the "Night Keepers" game, incl
 | SQ      | Shaders Quality       |
 | UB      | Upgrade Building      |
 | UNB     | Unlock Building       |
+| RP      | Research Point        |
 
 # 2. Features To Be Tested
 

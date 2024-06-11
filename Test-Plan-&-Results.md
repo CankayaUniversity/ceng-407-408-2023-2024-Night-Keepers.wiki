@@ -206,9 +206,21 @@ Interface that temporarily halts gameplay, providing players with options such a
 | UI.PM.01   | 3.3.4        | H        | Tested pause button to stop the game.                                  |
 | UI.PM.02   | 3.3.4        | H        | Tested pause button to open the menu.                                  |
 
-6.4. Research Control (REC)
-6.4.1. Subfeatures to be tested
-6.4.1.1. 
+## 6.4. Research Control (REC)
+### 6.4.1. Subfeatures to be tested
+6.4.1.1. Research Point (REC.RP)
+
+Research points are used to unlock new buildings and upgrades.
+
+6.4.1.2. Unlock Building (REC.UNB)
+
+Unlocks new building types.
+
+6.4.1.3. Upgrade Building (REC.UB)
+
+Upgrades existing buildings.
+
+### 6.4.2. Test Cases
 
 | TC ID     | Requirements | Priority | Scenario Description                                  |
 |-----------|--------------|----------|------------------------------------------------------|
